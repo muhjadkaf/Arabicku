@@ -1,0 +1,1710 @@
+{
+ "skema": "rumah-lam-alur-2",
+ "stickers": [
+  {
+   "id": "S001A001_NO",
+   "jenis": "nomor-ayat",
+   "surah": 1,
+   "ayat": 1,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "١",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S001A001W001P00001",
+   "surah": 1,
+   "ayat": 1,
+   "kata": 1,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "بِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍سْمِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Dengan nama",
+   "eng": "In the name",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "بِسْمِ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "اسْم",
+    "akar": "سمو",
+    "status": "majrur",
+    "tag": [
+     "M",
+     "GEN"
+    ],
+    "segmen": [
+     {
+      "teks": "بِ",
+      "pos": "P",
+      "tag": [
+       "P",
+       "PREF"
+      ]
+     },
+     {
+      "teks": "سْمِ",
+      "pos": "N",
+      "tag": [
+       "M",
+       "GEN"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A001W002P00002",
+   "surah": 1,
+   "ayat": 1,
+   "kata": 2,
+   "bg": "coklat",
+   "shape": "daun",
+   "ar": [
+    {
+     "text": "ٱللَّهِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Allah",
+   "eng": "Allah",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "ٱللَّهِ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "اللَّه",
+    "akar": "أله",
+    "status": "majrur",
+    "tag": [
+     "PN",
+     "GEN"
+    ],
+    "segmen": [
+     {
+      "teks": "ٱللَّهِ",
+      "pos": "N",
+      "tag": [
+       "PN",
+       "GEN"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A001W003P00003",
+   "surah": 1,
+   "ayat": 1,
+   "kata": 3,
+   "bg": "coklat",
+   "shape": "daun",
+   "ar": [
+    {
+     "text": "ٱل‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍رَّحْمَٰنِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Maha Pengasih",
+   "eng": "The Most Gracious",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "ٱلرَّحْمَٰنِ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "رَحْمٰن",
+    "akar": "رحم",
+    "status": "majrur",
+    "tag": [
+     "MS",
+     "GEN",
+     "ADJ"
+    ],
+    "segmen": [
+     {
+      "teks": "ٱل",
+      "pos": "P",
+      "tag": [
+       "DET",
+       "PREF"
+      ]
+     },
+     {
+      "teks": "رَّحْمَٰنِ",
+      "pos": "N",
+      "tag": [
+       "MS",
+       "GEN",
+       "ADJ"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A001W004P00004",
+   "surah": 1,
+   "ayat": 1,
+   "kata": 4,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱل‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍رَّحِيمِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Maha Penyayang",
+   "eng": "The Most Merciful",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "ٱلرَّحِيمِ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "رَحِيم",
+    "akar": "رحم",
+    "status": "majrur",
+    "tag": [
+     "MS",
+     "GEN",
+     "ADJ"
+    ],
+    "segmen": [
+     {
+      "teks": "ٱل",
+      "pos": "P",
+      "tag": [
+       "DET",
+       "PREF"
+      ]
+     },
+     {
+      "teks": "رَّحِيمِ",
+      "pos": "N",
+      "tag": [
+       "MS",
+       "GEN",
+       "ADJ"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A002_NO",
+   "jenis": "nomor-ayat",
+   "surah": 1,
+   "ayat": 2,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٢",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S001A002W001P00005",
+   "surah": 1,
+   "ayat": 2,
+   "kata": 1,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱلْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍حَمْدُ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Segala puji",
+   "eng": "All praise",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "ٱلْحَمْدُ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "حَمْد",
+    "akar": "حمد",
+    "status": "marfu",
+    "tag": [
+     "M",
+     "NOM"
+    ],
+    "segmen": [
+     {
+      "teks": "ٱلْ",
+      "pos": "P",
+      "tag": [
+       "DET",
+       "PREF"
+      ]
+     },
+     {
+      "teks": "حَمْدُ",
+      "pos": "N",
+      "tag": [
+       "M",
+       "NOM"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A002W002P00006",
+   "surah": 1,
+   "ayat": 2,
+   "kata": 2,
+   "bg": "coklat",
+   "shape": "daun",
+   "ar": [
+    {
+     "text": "لِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍لَّهِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "bagi Allah",
+   "eng": "to Allah",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "لِلَّهِ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "اللَّه",
+    "akar": "أله",
+    "status": "majrur",
+    "tag": [
+     "PN",
+     "GEN"
+    ],
+    "segmen": [
+     {
+      "teks": "لِ",
+      "pos": "P",
+      "tag": [
+       "P",
+       "PREF"
+      ]
+     },
+     {
+      "teks": "لَّهِ",
+      "pos": "N",
+      "tag": [
+       "PN",
+       "GEN"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A002W003P00007",
+   "surah": 1,
+   "ayat": 2,
+   "kata": 3,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "رَبِّ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Tuhan",
+   "eng": "Lord",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "رَبِّ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "رَبّ",
+    "akar": "ربب",
+    "status": "majrur",
+    "tag": [
+     "M",
+     "GEN"
+    ],
+    "segmen": [
+     {
+      "teks": "رَبِّ",
+      "pos": "N",
+      "tag": [
+       "M",
+       "GEN"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A002W004P00008",
+   "surah": 1,
+   "ayat": 2,
+   "kata": 4,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱلْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍عَٰلَمِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍ينَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "seluruh alam",
+   "eng": "the worlds",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "ٱلْعَٰلَمِينَ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "عالَم",
+    "akar": "علم",
+    "status": "majrur",
+    "tag": [
+     "MP",
+     "GEN"
+    ],
+    "segmen": [
+     {
+      "teks": "ٱلْ",
+      "pos": "P",
+      "tag": [
+       "DET",
+       "PREF"
+      ]
+     },
+     {
+      "teks": "عَٰلَمِينَ",
+      "pos": "N",
+      "tag": [
+       "MP",
+       "GEN"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A003_NO",
+   "jenis": "nomor-ayat",
+   "surah": 1,
+   "ayat": 3,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٣",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S001A003W001P00009",
+   "surah": 1,
+   "ayat": 3,
+   "kata": 1,
+   "bg": "coklat",
+   "shape": "daun",
+   "ar": [
+    {
+     "text": "ٱل‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍رَّحْمَٰنِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Maha Pengasih",
+   "eng": "The Most Gracious",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "ٱلرَّحْمَٰنِ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "رَحْمٰن",
+    "akar": "رحم",
+    "status": "majrur",
+    "tag": [
+     "MS",
+     "GEN",
+     "ADJ"
+    ],
+    "segmen": [
+     {
+      "teks": "ٱل",
+      "pos": "P",
+      "tag": [
+       "DET",
+       "PREF"
+      ]
+     },
+     {
+      "teks": "رَّحْمَٰنِ",
+      "pos": "N",
+      "tag": [
+       "MS",
+       "GEN",
+       "ADJ"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A003W002P00010",
+   "surah": 1,
+   "ayat": 3,
+   "kata": 2,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱل‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍رَّحِيمِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Maha Penyayang",
+   "eng": "The Most Merciful",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "ٱلرَّحِيمِ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "رَحِيم",
+    "akar": "رحم",
+    "status": "majrur",
+    "tag": [
+     "MS",
+     "GEN",
+     "ADJ"
+    ],
+    "segmen": [
+     {
+      "teks": "ٱل",
+      "pos": "P",
+      "tag": [
+       "DET",
+       "PREF"
+      ]
+     },
+     {
+      "teks": "رَّحِيمِ",
+      "pos": "N",
+      "tag": [
+       "MS",
+       "GEN",
+       "ADJ"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A004_NO",
+   "jenis": "nomor-ayat",
+   "surah": 1,
+   "ayat": 4,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٤",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S001A004W001P00011",
+   "surah": 1,
+   "ayat": 4,
+   "kata": 1,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "مَٰلِكِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Pemilik",
+   "eng": "Master",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "مَٰلِكِ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "مالِك",
+    "akar": "ملك",
+    "status": "majrur",
+    "tag": [
+     "ACT_PCPL",
+     "VF:1",
+     "M",
+     "GEN"
+    ],
+    "segmen": [
+     {
+      "teks": "مَٰلِكِ",
+      "pos": "N",
+      "tag": [
+       "ACT_PCPL",
+       "VF:1",
+       "M",
+       "GEN"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A004W002P00012",
+   "surah": 1,
+   "ayat": 4,
+   "kata": 2,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "يَوْمِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "hari",
+   "eng": "Day of",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "يَوْمِ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "يَوْم",
+    "akar": "يوم",
+    "status": "majrur",
+    "tag": [
+     "M",
+     "GEN"
+    ],
+    "segmen": [
+     {
+      "teks": "يَوْمِ",
+      "pos": "N",
+      "tag": [
+       "M",
+       "GEN"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A004W003P00013",
+   "surah": 1,
+   "ayat": 4,
+   "kata": 3,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱل‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍دِّينِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Pembalasan",
+   "eng": "Judgement",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "ٱلدِّينِ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "دِين",
+    "akar": "دين",
+    "status": "majrur",
+    "tag": [
+     "M",
+     "GEN"
+    ],
+    "segmen": [
+     {
+      "teks": "ٱل",
+      "pos": "P",
+      "tag": [
+       "DET",
+       "PREF"
+      ]
+     },
+     {
+      "teks": "دِّينِ",
+      "pos": "N",
+      "tag": [
+       "M",
+       "GEN"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A005_NO",
+   "jenis": "nomor-ayat",
+   "surah": 1,
+   "ayat": 5,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٥",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S001A005W001P00014",
+   "surah": 1,
+   "ayat": 5,
+   "kata": 1,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "إِيَّا",
+     "type": "text",
+     "color": "hijau"
+    },
+    {
+     "text": "كَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Hanya kepada-Mu",
+   "eng": "You alone",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "إِيَّاكَ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "إِيّا",
+    "akar": null,
+    "status": "mabni",
+    "tag": [
+     "PRON",
+     "2MS"
+    ],
+    "segmen": [
+     {
+      "teks": "إِيَّاكَ",
+      "pos": "N",
+      "tag": [
+       "PRON",
+       "2MS"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A005W002P00015",
+   "surah": 1,
+   "ayat": 5,
+   "kata": 2,
+   "bg": "ungu",
+   "ar": [
+    {
+     "text": "نَ‍",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    },
+    {
+     "text": "‍عْبُدُ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "kami menyembah",
+   "eng": "we worship",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "نَعْبُدُ",
+    "grup": "fiil mudhari",
+    "pos": "V",
+    "lemma": "عَبَدَ",
+    "akar": "عبد",
+    "status": "marfu",
+    "tag": [
+     "IMPF",
+     "VF:1",
+     "1P",
+     "MOOD:IND"
+    ],
+    "segmen": [
+     {
+      "teks": "نَعْبُدُ",
+      "pos": "V",
+      "tag": [
+       "IMPF",
+       "VF:1",
+       "1P",
+       "MOOD:IND"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": "نَ"
+   }
+  },
+  {
+   "id": "S001A005W003P00016",
+   "surah": 1,
+   "ayat": 5,
+   "kata": 3,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "إِيَّا",
+     "type": "text",
+     "color": "hijau"
+    },
+    {
+     "text": "كَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dan hanya kepada-Mu",
+   "eng": "and You alone",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "وَإِيَّاكَ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "إِيّا",
+    "akar": null,
+    "status": "mabni",
+    "tag": [
+     "PRON",
+     "2MS"
+    ],
+    "segmen": [
+     {
+      "teks": "وَ",
+      "pos": "P",
+      "tag": [
+       "CONJ",
+       "PREF"
+      ]
+     },
+     {
+      "teks": "إِيَّاكَ",
+      "pos": "N",
+      "tag": [
+       "PRON",
+       "2MS"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A005W004P00017",
+   "surah": 1,
+   "ayat": 5,
+   "kata": 4,
+   "bg": "ungu",
+   "ar": [
+    {
+     "text": "نَ‍",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    },
+    {
+     "text": "‍سْتَعِينُ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "kami memohon pertolongan",
+   "eng": "we ask for help",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "نَسْتَعِينُ",
+    "grup": "fiil mudhari",
+    "pos": "V",
+    "lemma": "اسْتَعِينُ",
+    "akar": "عون",
+    "status": "marfu",
+    "tag": [
+     "IMPF",
+     "VF:10",
+     "1P",
+     "MOOD:IND"
+    ],
+    "segmen": [
+     {
+      "teks": "نَسْتَعِينُ",
+      "pos": "V",
+      "tag": [
+       "IMPF",
+       "VF:10",
+       "1P",
+       "MOOD:IND"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": "نَ"
+   }
+  },
+  {
+   "id": "S001A006_NO",
+   "jenis": "nomor-ayat",
+   "surah": 1,
+   "ayat": 6,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٦",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S001A006W001P00018",
+   "surah": 1,
+   "ayat": 6,
+   "kata": 1,
+   "bg": "ungu",
+   "ar": [
+    {
+     "text": "ٱهْدِ",
+     "type": "text",
+     "color": "merah"
+    },
+    {
+     "text": "نَا",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "Tunjukilah kami",
+   "eng": "Guide us",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "ٱهْدِنَا",
+    "grup": "fiil amr",
+    "pos": "V",
+    "lemma": "هَدَى",
+    "akar": "هدي",
+    "status": "amr",
+    "tag": [
+     "IMPV",
+     "VF:1",
+     "2MS"
+    ],
+    "segmen": [
+     {
+      "teks": "ٱهْدِ",
+      "pos": "V",
+      "tag": [
+       "IMPV",
+       "VF:1",
+       "2MS"
+      ]
+     },
+     {
+      "teks": "نَا",
+      "pos": "N",
+      "tag": [
+       "PRON",
+       "SUFF",
+       "1P"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A006W002P00019",
+   "surah": 1,
+   "ayat": 6,
+   "kata": 2,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱل‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍صِّرَٰطَ",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "jalan",
+   "eng": "the path",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "ٱلصِّرَٰطَ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "صِراط",
+    "akar": "صرط",
+    "status": "manshub",
+    "tag": [
+     "M",
+     "ACC"
+    ],
+    "segmen": [
+     {
+      "teks": "ٱل",
+      "pos": "P",
+      "tag": [
+       "DET",
+       "PREF"
+      ]
+     },
+     {
+      "teks": "صِّرَٰطَ",
+      "pos": "N",
+      "tag": [
+       "M",
+       "ACC"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A006W003P00020",
+   "surah": 1,
+   "ayat": 6,
+   "kata": 3,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱلْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍مُسْتَقِيمَ",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "yang lurus",
+   "eng": "the straight",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "ٱلْمُسْتَقِيمَ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "مُسْتَقِيم",
+    "akar": "قوم",
+    "status": "manshub",
+    "tag": [
+     "ACT_PCPL",
+     "VF:10",
+     "M",
+     "ACC",
+     "ADJ"
+    ],
+    "segmen": [
+     {
+      "teks": "ٱلْ",
+      "pos": "P",
+      "tag": [
+       "DET",
+       "PREF"
+      ]
+     },
+     {
+      "teks": "مُسْتَقِيمَ",
+      "pos": "N",
+      "tag": [
+       "ACT_PCPL",
+       "VF:10",
+       "M",
+       "ACC",
+       "ADJ"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A007_NO",
+   "jenis": "nomor-ayat",
+   "surah": 1,
+   "ayat": 7,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٧",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S001A007W001P00021",
+   "surah": 1,
+   "ayat": 7,
+   "kata": 1,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "صِرَٰطَ",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "jalan",
+   "eng": "the path of",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "صِرَٰطَ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "صِراط",
+    "akar": "صرط",
+    "status": "manshub",
+    "tag": [
+     "M",
+     "ACC"
+    ],
+    "segmen": [
+     {
+      "teks": "صِرَٰطَ",
+      "pos": "N",
+      "tag": [
+       "M",
+       "ACC"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A007W002P00022",
+   "surah": 1,
+   "ayat": 7,
+   "kata": 2,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "ٱل‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "ـَّذِينَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    }
+   ],
+   "ind": "orang-orang yang",
+   "eng": "those who",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle",
+    "warna"
+   ],
+   "_fitur": {
+    "teks": "ٱلَّذِينَ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "الَّذِي",
+    "akar": null,
+    "status": "mabni",
+    "tag": [
+     "REL",
+     "MP"
+    ],
+    "segmen": [
+     {
+      "teks": "ٱلَّذِينَ",
+      "pos": "N",
+      "tag": [
+       "REL",
+       "MP"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   },
+   "_ragu": [
+    {
+     "jenis": "mahall",
+     "alasan": "tanpa tag kasus: warna bergantung mahall"
+    }
+   ]
+  },
+  {
+   "id": "S001A007W003P00023",
+   "surah": 1,
+   "ayat": 7,
+   "kata": 3,
+   "bg": "abu",
+   "ar": [
+    {
+     "text": "أَنْعَمْ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍تَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Engkau beri nikmat",
+   "eng": "You have favored",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "أَنْعَمْتَ",
+    "grup": "fiil madhi",
+    "pos": "V",
+    "lemma": "أَنْعَمَ",
+    "akar": "نعم",
+    "status": "madhi",
+    "tag": [
+     "PERF",
+     "VF:4",
+     "2MS"
+    ],
+    "segmen": [
+     {
+      "teks": "أَنْعَمْ",
+      "pos": "V",
+      "tag": [
+       "PERF",
+       "VF:4",
+       "2MS"
+      ]
+     },
+     {
+      "teks": "تَ",
+      "pos": "N",
+      "tag": [
+       "PRON",
+       "SUFF",
+       "2MS"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A007W005P00025",
+   "surah": 1,
+   "ayat": 7,
+   "kata": 5,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "عَلَيْ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍هِمْ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    },
+    {
+     "text": "غَيْرِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "bukan",
+   "eng": "not",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "غَيْرِ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "غَيْر",
+    "akar": "غير",
+    "status": "majrur",
+    "tag": [
+     "M",
+     "GEN"
+    ],
+    "segmen": [
+     {
+      "teks": "غَيْرِ",
+      "pos": "N",
+      "tag": [
+       "M",
+       "GEN"
+      ]
+     }
+    ],
+    "prefiks_gabung": [
+     "عَلَيْهِمْ"
+    ],
+    "tanpa_sambung": [
+     1
+    ],
+    "mudhoroah": null
+   },
+   "_ragu": [
+    {
+     "jenis": "perlu_ahli",
+     "alasan": "awalan gabung عَلَيْهِمْ: cek terjemah keseluruhan frase"
+    },
+    {
+     "jenis": "perlu_ahli",
+     "alasan": "terjemah lama عَلَيْهِمْ: atas mereka / upon them; cek terjemah keseluruhan frase"
+    }
+   ]
+  },
+  {
+   "id": "S001A007W006P00026",
+   "surah": 1,
+   "ayat": 7,
+   "kata": 6,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱلْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍مَغْضُوبِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dimurkai",
+   "eng": "those who earned anger",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "ٱلْمَغْضُوبِ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "مَغْضُوب",
+    "akar": "غضب",
+    "status": "majrur",
+    "tag": [
+     "PASS_PCPL",
+     "VF:1",
+     "M",
+     "GEN"
+    ],
+    "segmen": [
+     {
+      "teks": "ٱلْ",
+      "pos": "P",
+      "tag": [
+       "DET",
+       "PREF"
+      ]
+     },
+     {
+      "teks": "مَغْضُوبِ",
+      "pos": "N",
+      "tag": [
+       "PASS_PCPL",
+       "VF:1",
+       "M",
+       "GEN"
+      ]
+     }
+    ],
+    "prefiks_gabung": [],
+    "tanpa_sambung": [],
+    "mudhoroah": null
+   }
+  },
+  {
+   "id": "S001A007W009P00029",
+   "surah": 1,
+   "ayat": 7,
+   "kata": 9,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "عَلَيْ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍هِمْ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    },
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "لَا",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "ٱل‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍ضَّآلِّ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍ينَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "orang-orang yang sesat",
+   "eng": "those who are astray",
+   "_isi_ai": [
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "ٱلضَّآلِّينَ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "ضالّ",
+    "akar": "ضلل",
+    "status": "majrur",
+    "tag": [
+     "ACT_PCPL",
+     "VF:1",
+     "MP",
+     "GEN"
+    ],
+    "segmen": [
+     {
+      "teks": "ٱل",
+      "pos": "P",
+      "tag": [
+       "DET",
+       "PREF"
+      ]
+     },
+     {
+      "teks": "ضَّآلِّينَ",
+      "pos": "N",
+      "tag": [
+       "ACT_PCPL",
+       "VF:1",
+       "MP",
+       "GEN"
+      ]
+     }
+    ],
+    "prefiks_gabung": [
+     "عَلَيْهِمْ",
+     "وَلَا"
+    ],
+    "tanpa_sambung": [
+     1,
+     3
+    ],
+    "mudhoroah": null
+   },
+   "_ragu": [
+    {
+     "jenis": "perlu_ahli",
+     "alasan": "awalan gabung عَلَيْهِمْ وَلَا: cek terjemah keseluruhan frase"
+    },
+    {
+     "jenis": "perlu_ahli",
+     "alasan": "terjemah lama عَلَيْهِمْ: atas mereka / upon them; cek terjemah keseluruhan frase"
+    },
+    {
+     "jenis": "perlu_ahli",
+     "alasan": "terjemah lama وَلَا: dan bukan / and not; cek terjemah keseluruhan frase"
+    }
+   ]
+  }
+ ]
+}

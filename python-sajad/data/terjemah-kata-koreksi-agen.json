@@ -1,0 +1,297 @@
+{
+ "S001A007W005P00025": {
+  "ind": "bukan atas mereka",
+  "eng": "not upon them",
+  "alasan": "Awalan gabung عَلَيْهِمْ ikut terkemas; terjemah hanya 'bukan/not' menghilangkan 'atas mereka/upon them'."
+ },
+ "S001A007W009P00029": {
+  "ind": "dan bukan orang-orang yang sesat",
+  "eng": "and not those who are astray",
+  "alasan": "Gabungan وَلَا diterjemahkan sebagai 'dan orang-orang yang sesat'; '& not' hilang sehingga maknanya jadi kebalikan."
+ },
+ "S002A002W004P00034": {
+  "ind": "tidak ada keraguan",
+  "eng": "no doubt",
+  "alasan": "Prefiks gabung لَا (negasi) dibuang, sehingga 'لا ريب' jadi 'keraguan/doubt'."
+ },
+ "S002A002W006P00036": {
+  "ind": "petunjuk di dalamnya",
+  "eng": "guidance in it",
+  "alasan": "Awalan gabung فِيهِ ('di dalamnya/in it') tidak diterjemahkan."
+ },
+ "S002A004W004P00049": {
+  "ind": "diturunkan kepadamu",
+  "eng": "revealed to you",
+  "alasan": "Frasa gabung belakang إِلَيْكَ hilang; kartu hanya memuat 'Diturunkan/has been revealed'."
+ },
+ "S002A005W003P00060": {
+  "ind": "atas petunjuk",
+  "eng": "upon guidance",
+  "alasan": "Prefiks gabung عَلَىٰ ('atas/upon') tidak ikut diterjemahkan."
+ },
+ "S002A005W005P00062": {
+  "ind": "dari Tuhan mereka",
+  "eng": "from their Lord",
+  "alasan": "Awalan gabung مِّن ('dari/from') dibuang dari terjemah."
+ },
+ "S010A004W008P26346": {
+  "ind": "sesungguhnya Dia memulai",
+  "eng": "indeed He begins",
+  "alasan": "Gabungan إِنَّهُۥ menghasilkan pengulangan kata ganti: 'Dia Dia'/'He He'."
+ },
+ "S010A007W002P26405": {
+  "ind": "sesungguhnya orang-orang yang",
+  "eng": "indeed those who",
+  "alasan": "Prefiks gabung إِنَّ ('sesungguhnya/indeed') tidak diterjemahkan."
+ },
+ "S010A017W006P26588": {
+  "ind": "atas Allah",
+  "eng": "upon Allah",
+  "alasan": "Locale gabung عَلَىٱللَّهِ hanya diterjemahkan 'Allah', kata depannya hilang."
+ },
+ "S010A017W013P26595": {
+  "ind": "sesungguhnya ia tidak beruntung",
+  "eng": "indeed he will not succeed",
+  "alasan": "Terjemah Inggris 'Indeed not will succeed' tidak gramatikal dan kata gantinya hilang."
+ },
+ "S010A018W007P26603": {
+  "ind": "tidak membahayakan mereka",
+  "eng": "does not harm them",
+  "alasan": "Indonesia memakai 'kepadamu', padahal akhiran -هُمْ adalah 'mereka/them'."
+ },
+ "S010A020W003P26645": {
+  "ind": "mengapa tidak diturunkan kepadanya",
+  "eng": "why was it not revealed to him",
+  "alasan": "أُنزِلَ gabung belakang hanya jadi 'Diturunkan'; لَوْلَا (mengapa tidak) dan عَلَيْهِ ikut hilang."
+ },
+ "S010A024W026P26772": {
+  "ind": "bahwasanya mereka mampu",
+  "eng": "that they have power",
+  "alasan": "أَنَّهُمْ menghasilkan pengulangan 'mereka mereka'."
+ },
+ "S010A027W012P26828": {
+  "ind": "dari Allah",
+  "eng": "from Allah",
+  "alasan": "Prefiks gabung مِّنَ ('dari/from') tidak diterjemahkan."
+ },
+ "S010A029W007P26868": {
+  "ind": "jika kami",
+  "eng": "if we were",
+  "alasan": "إِنْ di sini berarti 'jika/if', bukan 'bahwa/that'."
+ },
+ "S010A033W010P26935": {
+  "ind": "bahwa mereka tidak beriman",
+  "eng": "that they will not believe",
+  "alasan": "Gabungan أَنَّهُمْ لَا hanya jadi 'Beriman/believe'; negasi dan 'bahwa' hilang, maknanya terbalik."
+ },
+ "S010A037W018P27016": {
+  "ind": "tidak ada keraguan",
+  "eng": "no doubt",
+  "alasan": "Awalan gabung لَا dibuang, sehingga 'لا ريب' jadi 'keraguan/doubt'."
+ },
+ "S010A055W003P27261": {
+  "ind": "ketahuilah, sesungguhnya bagi Allah",
+  "eng": "indeed, to Allah",
+  "alasan": "Gabungan أَلَآ إِنَّ ('ketahuilah, sesungguhnya') hilang dari kedua terjemah."
+ },
+ "S010A059W019P27322": {
+  "ind": "atau atas Allah",
+  "eng": "or upon Allah",
+  "alasan": "أَمْ عَلَىٱللَّهِ diterjemahkan hanya 'Allah'; 'atau/or' dan 'atas/upon' hilang."
+ },
+ "S010A062W009P27393": {
+  "ind": "atas mereka dan tidak mereka",
+  "eng": "upon them and not they",
+  "alasan": "Gabungan عَلَيْهِمْ وَلَا hanya jadi 'Mereka/they'; 'upon them' dan negasi hilang."
+ },
+ "S010A066W019P27442": {
+  "ind": "jika mereka mengikuti",
+  "eng": "if they follow",
+  "alasan": "إِنْ ('jika/if') salah diterjemah 'tidak/not'."
+ },
+ "S010A067W012P27460": {
+  "ind": "sesungguhnya pada itu",
+  "eng": "indeed in that",
+  "alasan": "إِنَّ فِي ذَٰلِكَ bukan 'Kitab ini/That Book'; terjemah tidak sesuai teks Arab kartu."
+ },
+ "S010A068W016P27479": {
+  "ind": "jika di sisi kalian",
+  "eng": "if you have",
+  "alasan": "إِنْ عِندَكُم berarti 'jika di sisi kalian/if you have', bukan 'tidak/not'."
+ },
+ "S010A096W008P27906": {
+  "ind": "mereka tidak beriman",
+  "eng": "they do not believe",
+  "alasan": "لَا يُؤْمِنُونَ negasinya hilang; 'Beriman/believe' adalah makna kebalikan."
+ },
+ "S010A102W002P27980": {
+  "ind": "maka apakah mereka menunggu",
+  "eng": "then do they wait",
+  "alasan": "فَهَلْ adalah pertanyaan; Indonesia 'maka tidaklah mereka menunggu' membalik makna."
+ },
+ "S012A002W002P30035": {
+  "ind": "sesungguhnya Kami menurunkannya",
+  "eng": "indeed We sent it down",
+  "alasan": "إِنَّآ menghasilkan pengulangan 'Kami Kami'/'We We'."
+ },
+ "S012A002W006P30039": {
+  "ind": "agar kalian menggunakan akal",
+  "eng": "so that you may understand",
+  "alasan": "لَّعَلَّكُمْ menghasilkan pengulangan 'kalian kalian'."
+ },
+ "S012A004W007P30062": {
+  "ind": "sesungguhnya aku melihat",
+  "eng": "indeed I saw",
+  "alasan": "إِنِّى menghasilkan pengulangan 'aku aku'/'I I'."
+ },
+ "S012A013W003P30184": {
+  "ind": "sesungguhnya hal itu menyedihkanku",
+  "eng": "indeed it saddens me",
+  "alasan": "إِنِّى لَيَحْزُنُنِىٓ menghasilkan 'aku ... ku'/'[I] it ... me' yang ganda."
+ },
+ "S012A017W004P30228": {
+  "ind": "sesungguhnya kami pergi",
+  "eng": "indeed we went",
+  "alasan": "إِنَّا menghasilkan 'kami kami'/'we [we]' dan ada salah ketik 'sesunguhnya'."
+ },
+ "S012A031W026P30487": {
+  "ind": "apa ini",
+  "eng": "what is this",
+  "alasan": "مَا هَٰذَا adalah pertanyaan 'apa ini', bukan 'bukanlah ini/not this'."
+ },
+ "S012A036W025P30575": {
+  "ind": "sesungguhnya kami melihatmu",
+  "eng": "indeed we see you",
+  "alasan": "إِنَّا menghasilkan pengulangan 'kami kami'/'we [we]'."
+ },
+ "S012A046W022P30772": {
+  "ind": "supaya mereka mengetahui",
+  "eng": "so that they may know",
+  "alasan": "لَعَلَّهُمْ menghasilkan pengulangan 'mereka mereka'."
+ },
+ "S012A059W011P30956": {
+  "ind": "tidakkah kamu melihat",
+  "eng": "do you not see",
+  "alasan": "أَلَا تَرَوْنَ adalah pertanyaan; 'tidaklah kamu lihat'/'Do not you see' salah bentuk."
+ },
+ "S012A069W010P31141": {
+  "ind": "sesungguhnya aku",
+  "eng": "indeed I am",
+  "alasan": "إِنِّىٓ أَنَا۠ menghasilkan pengulangan 'aku aku'/'I [I] am'."
+ },
+ "S012A076W023P31231": {
+  "ind": "kecuali jika Dia menghendaki",
+  "eng": "except if He wills",
+  "alasan": "Terjemah Inggris menyisipkan 'Allah' yang tidak ada pada teks Arab kartu."
+ },
+ "S012A083W016P31374": {
+  "ind": "sesungguhnya Dia",
+  "eng": "indeed He",
+  "alasan": "إِنَّهُۥ هُوَ menghasilkan 'Indeed, He He'."
+ },
+ "S012A096W012P31549": {
+  "ind": "bukankah aku telah berkata",
+  "eng": "did I not say",
+  "alasan": "أَلَمْ أَقُل adalah pertanyaan; 'tidaklah aku katakan' salah bentuk."
+ },
+ "S012A098W007P31572": {
+  "ind": "sesungguhnya Dia",
+  "eng": "indeed He",
+  "alasan": "إِنَّهُۥ هُوَ menghasilkan 'Dia Dia'/'He He'."
+ },
+ "S012A102W005P31660": {
+  "ind": "Kami wahyukan kepadamu",
+  "eng": "We reveal to you",
+  "alasan": "Akhiran إِلَيْكَ berarti 'kepadamu/to you', bukan 'kepadaku/to me'."
+ },
+ "S014A001W003P32661": {
+  "ind": "Kami turunkan kepadamu",
+  "eng": "We have revealed to you",
+  "alasan": "Frasa gabung belakang إِلَيْكَ ditambahkan sehingga 'kepadanya kepadamu'; kata ganti pertama juga salah."
+ },
+ "S014A005W017P32740": {
+  "ind": "sesungguhnya pada itu",
+  "eng": "indeed in that",
+  "alasan": "إِنَّ فِي ذَٰلِكَ diterjemahkan 'Kitab ini/That Book', tidak sesuai teks."
+ },
+ "S014A009W027P32821": {
+  "ind": "sesungguhnya kami mengingkari",
+  "eng": "indeed we disbelieve",
+  "alasan": "إِنَّا menghasilkan pengulangan 'kami kami'/'we [we]'."
+ },
+ "S014A016W002P32943": {
+  "ind": "di belakangnya",
+  "eng": "behind him",
+  "alasan": "وَرَآئِهِۦ berarti 'belakangnya/behind him', bukan 'Ahead' di bahasa Inggris."
+ },
+ "S014A020W002P33002": {
+  "ind": "dan itu bukan",
+  "eng": "and that is not",
+  "alasan": "وَمَا ذَٰلِكَ bukan 'Kitab ini/That Book'; terjemah diambil dari kartu lain."
+ },
+ "S014A022W035P33074": {
+  "ind": "sesungguhnya aku mengingkari",
+  "eng": "indeed I deny",
+  "alasan": "إِنِّى menghasilkan pengulangan 'aku aku'."
+ },
+ "S014A025W012P33127": {
+  "ind": "agar mereka mengambil pelajaran",
+  "eng": "so that they may remember",
+  "alasan": "لَعَلَّهُمْ menghasilkan 'mereka mereka' dan tanda miring 'ingat/mengambil pelajaran'."
+ },
+ "S014A036W003P33272": {
+  "ind": "sesungguhnya mereka telah menyesatkan",
+  "eng": "indeed they led astray",
+  "alasan": "إِنَّهُنَّ menghasilkan pengulangan 'mereka mereka'."
+ },
+ "S014A038W003P33313": {
+  "ind": "sesungguhnya Engkau mengetahui",
+  "eng": "indeed You know",
+  "alasan": "إِنَّكَ menghasilkan pengulangan 'Engkau Engkau'/'You You'."
+ },
+ "S014A050W003P33462": {
+  "ind": "dari ter",
+  "eng": "of tar",
+  "alasan": "قَطِرَان adalah ter/getah panas, bukan 'kuningan yang panas'."
+ },
+ "S047A002W009P65362": {
+  "ind": "atas Muhammad",
+  "eng": "upon Muhammad",
+  "alasan": "Terjemah Inggris memakai 'to', padahal عَلَىٰ berarti 'atas/upon'."
+ },
+ "S047A002W013P65366": {
+  "ind": "dari Tuhan mereka",
+  "eng": "from their Lord",
+  "alasan": "Awalan gabung مِّن ('dari/from') tidak diterjemahkan."
+ },
+ "S047A004W013P65402": {
+  "ind": "maka ada karunia",
+  "eng": "then either a favor",
+  "alasan": "مَنًّا berarti 'karunia/favor', bukan 'kebebasan'."
+ },
+ "S047A004W025P65414": {
+  "ind": "pasti Dia menuntut balasan dari mereka",
+  "eng": "surely He took retribution from them",
+  "alasan": "لَانْتَصَرَ dari mereka berarti 'mengambil balasan', bukan 'tidak menolong'."
+ },
+ "S047A009W003P65452": {
+  "ind": "karena mereka membenci",
+  "eng": "because they hated",
+  "alasan": "بِأَنَّهُمْ menghasilkan pengulangan 'mereka mereka'/'they [they]'."
+ },
+ "S047A010W002P65459": {
+  "ind": "apakah mereka tidak bepergian",
+  "eng": "have they not traveled",
+  "alasan": "أَفَلَمْ adalah pertanyaan; 'apakah maka tidak mereka berjalan' kacau dan 'Do not they' salah bentuk."
+ },
+ "S047A018W002P65609": {
+  "ind": "maka apakah mereka menunggu",
+  "eng": "then do they wait",
+  "alasan": "فَهَلْ adalah pertanyaan; 'maka tidaklah mereka menunggu' membalik makna."
+ },
+ "S047A024W002P65694": {
+  "ind": "apakah mereka tidak merenungkan",
+  "eng": "do they not ponder",
+  "alasan": "أَفَلَا adalah pertanyaan; 'apakah maka tidak mereka memperhatikan' kacau dan 'Then do not they' salah bentuk."
+ }
+}

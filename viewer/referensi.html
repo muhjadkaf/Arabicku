@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rumah Lam — Indeks Referensi</title>
+  <link rel="preload" href="fonts/NotoNaskhArabic-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="referensi.css">
+</head>
+<body class="mode-guru">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">ل</div>
+      <div>
+        <h1>Rumah Lam <span>Indeks Referensi</span></h1>
+        <p>Kosakata, kalimat, dan pola dari tujuh dataset yang sudah dikodifikasi</p>
+      </div>
+    </div>
+    <div class="brand-note"><a class="ref-back" href="index.html">← Beranda</a> · <a class="ref-back" href="peta-v24.html">Peta Kata v2.4</a></div>
+  </header>
+
+  <section class="toolbar" aria-label="Pencarian dan filter">
+    <label>Cari
+      <input id="cari" type="search" placeholder="Contoh: على, ل, لا, lam, ali, S001A007" autocomplete="off">
+    </label>
+    <label>Dataset <select id="filterDataset"></select></label>
+    <label>Pola <select id="filterPola"></select></label>
+    <label>Warna pill <select id="filterFill"></select></label>
+    <label>Status <select id="filterStatus"></select></label>
+    <div class="segmented" role="group" aria-label="Bagian indeks">
+      <button type="button" data-tab="pola" class="active">Pola &amp; Diskusi</button>
+      <button type="button" data-tab="kosakata">Kosakata</button>
+      <button type="button" data-tab="kalimat">Kalimat</button>
+    </div>
+    <div class="lang-control">
+      <span>Bahasa</span>
+      <div class="segmented lang-toggle" id="langToggle" role="group" aria-label="Tampilkan bahasa"></div>
+    </div>
+    <span id="hitung" class="badge">—</span>
+  </section>
+
+  <main class="ref-main">
+    <section class="ref-list-wrap">
+      <div class="ref-head">
+        <strong id="refJudul">Pola &amp; Diskusi</strong>
+        <span id="refPetunjuk">Pilih satu pola untuk melihat penjelasan dan contoh dari dataset.</span>
+      </div>
+      <div id="daftar" class="ref-list"></div>
+    </section>
+    <aside class="ref-side">
+      <section class="panel ref-detail" id="detail">
+        <div class="empty">Pilih satu entri untuk melihat rincian, contoh kartu, dan tautan ke Peta Kata.</div>
+      </section>
+    </aside>
+  </main>
+
+  <script src="referensi-data.js"></script>
+  <script src="lang.js"></script>
+  <script src="arabic.js"></script>
+  <script src="referensi.js"></script>
+</body>
+</html>

@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peta Kata — Rumah Lam</title>
+<meta name="description" content="Arab itu bukan tembok pemisah. Ia rumah hidup. Jelajah simbol kata, warna, kepingan, misi, dan paket di Peta Kata Rumah Lam.">
+<meta property="og:title" content="Peta Kata — Rumah Lam">
+<meta property="og:description" content="Arab itu bukan tembok pemisah. Ia rumah hidup.">
+<meta property="og:site_name" content="Rumah Lam">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lam.lokal.or.id/peta-baru.html">
+<link rel="canonical" href="https://lam.lokal.or.id/peta-baru.html">
+<meta name="twitter:card" content="summary">
+<style>
+  :root{
+    --coklat:#B57810;
+    --ungu:#E1BEE7;
+    --abu:#9E9E9E;
+    --kuning:#FFE600;
+    --hijau:#03FF13;
+    --merah:#FF0606;
+    --pill:#FFFFFF;
+    --dasar:#17110C;
+    --panel:#241B14;
+    --panel-2:#2E2319;
+    --tulis:#F6EFE6;
+    --tulis-redup:#D8CDBE;
+    --garis:#5A4633;
+    --arab:'Amiri','Noto Naskh Arabic',serif;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--dasar);
+    color:var(--tulis);
+    font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  a{color:inherit}
+  button,input{font:inherit}
+  button{cursor:pointer}
+  [hidden]{display:none !important}
+  .wrap{width:min(1500px,calc(100% - 32px));margin-inline:auto}
+  .skip{
+    position:absolute;left:12px;top:-80px;z-index:100;
+    background:var(--kuning);color:#150D04;padding:10px 16px;border-radius:0 0 10px 10px;font-weight:700;
+  }
+  .skip:focus{top:0}
+  :focus-visible{outline:3px solid var(--kuning);outline-offset:3px;border-radius:6px}
+
+  /* Header */
+  .site-header{
+    background:linear-gradient(180deg,#2B1F15,#1D150F);
+    border-bottom:2px solid var(--coklat);
+  }
+  .header-inner{padding:18px 0 14px;display:grid;gap:12px}
+  .brand-row{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .brand{font-weight:800;font-size:1.35rem;letter-spacing:.02em;text-decoration:none}
+  .brand-sub{color:var(--abu);font-size:.82rem}
+  .tagline{margin:0;font-size:clamp(1.15rem,2.2vw,1.7rem);font-weight:750;color:#FFF6E8}
+  .tagline::before{content:"“";color:var(--kuning)}
+  .tagline::after{content:"”";color:var(--kuning)}
+  nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
+  nav a{
+    display:inline-flex;align-items:center;gap:6px;
+    padding:7px 11px;border:1px solid var(--garis);border-radius:999px;
+    text-decoration:none;font-size:.9rem;background:#1A130D;
+  }
+  nav a:hover{background:#35281B}
+  nav a[aria-current="page"]{background:var(--kuning);color:#150D04;border-color:var(--kuning);font-weight:700}
+  nav a[aria-disabled="true"]{color:var(--abu);border-style:dashed}
+  nav a small{font-size:.7rem;color:var(--abu)}
+  nav a[aria-disabled="true"] small{color:#C7BBD0}
+
+  /* Intro + pencarian */
+  .intro{padding:26px 0 20px;max-width:960px}
+  .eyebrow{margin:0 0 6px;color:var(--kuning);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.78rem}
+  h1{margin:0 0 8px;font-size:clamp(1.6rem,3vw,2.4rem);line-height:1.2}
+  .lead{margin:0 0 18px;color:var(--tulis-redup);max-width:72ch}
+  .cari-form{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .cari-form label{font-weight:700}
+  .cari-form input{
+    flex:1 1 280px;min-width:0;padding:11px 14px;border-radius:10px;
+    border:2px solid var(--garis);background:#100C08;color:var(--tulis);
+  }
+  .cari-form input::placeholder{color:#A99B8B}
+  .tombol{
+    border:2px solid var(--garis);background:#382A1C;color:var(--tulis);
+    padding:10px 14px;border-radius:10px;font-weight:650;
+  }
+  .tombol:hover{background:#4A3724}
+  .tombol.utama{background:var(--kuning);color:#150D04;border-color:var(--kuning)}
+  .tombol.utama:hover{background:#FFEF55}
+  .tombol.kecil{padding:6px 10px;font-size:.82rem}
+  .pesan{margin:10px 0 0;min-height:1.5em;color:var(--tulis-redup)}
+  .pesan.peringatan{color:var(--merah);font-weight:700}
+  .pesan.baik{color:var(--hijau)}
+  .tips{margin:6px 0 0;color:var(--abu);font-size:.88rem}
+  .chip{
+    border:1px dashed var(--garis);background:transparent;color:var(--tulis-redup);
+    border-radius:999px;padding:2px 9px;font-size:.82rem;
+  }
+  .chip:hover{border-color:var(--kuning);color:var(--kuning)}
+
+  /* Tiga panel */
+  .layout{
+    display:grid;
+    grid-template-columns:minmax(320px,1.08fr) minmax(320px,.92fr) minmax(340px,1fr);
+    gap:16px;align-items:start;padding-bottom:36px;
+  }
+  .panel{
+    background:var(--panel);border:1px solid var(--garis);border-radius:16px;
+    padding:16px;min-width:0;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  }
+  .panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+  .panel-head h2{margin:0;font-size:1.1rem}
+  .hint{color:var(--abu);font-size:.78rem}
+  .badge{
+    display:inline-block;padding:4px 10px;border-radius:999px;
+    font-size:.78rem;font-weight:750;white-space:nowrap;
+  }
+  .badge.verified{background:var(--hijau);color:#062106;border:2px solid #0B6B12}
+  .badge.contoh{background:var(--ungu);color:#2E1235;border:2px solid #F3E1F6}
+
+  /* Peta */
+  .breadcrumb{
+    font-size:.85rem;color:var(--tulis-redup);background:#150F0A;
+    border:1px solid var(--garis);border-radius:9px;padding:8px 10px;margin-bottom:10px;
+  }
+  .breadcrumb b{color:var(--kuning);font-weight:700}
+  .map-tools{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+  #peta{
+    width:100%;height:auto;display:block;background:#19120C;
+    border:1px solid var(--garis);border-radius:12px;touch-action:none;
+  }
+  #map-bg{fill:transparent;cursor:grab}
+  #map-bg:active{cursor:grabbing}
+  .sambung{fill:none;stroke:var(--kuning);stroke-width:3;stroke-dasharray:8 6}
+  .sambung-hijau{fill:none;stroke:var(--hijau);stroke-width:3;stroke-dasharray:5 7;opacity:.85}
+  .lingkaran-pengaruh{fill:rgba(3,255,19,.07);stroke:var(--hijau);stroke-width:3}
+  .lingkaran-amil{fill:rgba(255,230,0,.06);stroke:var(--kuning);stroke-width:3}
+  .label-peta{fill:var(--abu);font-size:14px}
+  .label-hijau{fill:var(--hijau)}
+  .label-kuning{fill:var(--kuning)}
+  .simpul{cursor:pointer}
+  .simpul .bentuk{fill:var(--coklat);stroke:var(--pill);stroke-width:3}
+  .simpul:hover .bentuk{fill:#D48B1C}
+  .simpul[aria-pressed="true"] .bentuk{fill:#8A5A08;stroke:var(--kuning);stroke-width:5}
+  .simpul:focus-visible{outline:none}
+  .simpul:focus-visible .bentuk{stroke:var(--kuning);stroke-width:5;filter:drop-shadow(0 0 6px #FFE600)}
+  .teks-simpul{
+    font-family:var(--arab);font-size:29px;text-anchor:middle;dominant-baseline:middle;
+    paint-order:stroke fill;stroke:#2A1605;stroke-width:1.1px;
+  }
+  .teks-simpul.hijau{fill:var(--hijau)}
+  .teks-simpul.kuning{fill:var(--kuning)}
+  .keterangan-simpul{fill:var(--tulis-redup);font-size:12px;text-anchor:middle}
+  .legend{margin:10px 0 0;color:var(--abu);font-size:.8rem}
+
+  /* Kartu hidup */
+  .mode-switch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-bottom:12px}
+  .mode-switch button{
+    border:1px solid var(--garis);background:#19120C;color:var(--tulis-redup);
+    border-radius:8px;padding:7px 8px;font-size:.8rem;text-align:left;
+  }
+  .mode-switch button[aria-pressed="true"]{background:var(--ungu);color:#2E1235;border-color:#F3E1F6;font-weight:750}
+  .kartu{
+    width:100%;aspect-ratio:4/3;max-height:420px;margin-inline:auto;
+    display:flex;flex-direction:column;overflow:hidden;position:relative;
+    background:var(--coklat);border:3px solid var(--pill);border-radius:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,.35);
+  }
+  .baris{display:flex;align-items:center;justify-content:center;position:relative;min-height:0;padding:6px 14px}
+  .baris.ind{flex:0 0 25%;border-bottom:1px solid rgba(255,255,255,.35)}
+  .baris.ar{flex:0 0 50%;border-bottom:1px solid rgba(255,255,255,.35)}
+  .baris.eng{flex:0 0 25%}
+  .baris .teks{font-weight:750;color:#150D04;text-align:center}
+  .baris-label{
+    position:absolute;left:12px;top:8px;font-size:.66rem;font-weight:800;
+    letter-spacing:.08em;color:#150D04;background:rgba(255,255,255,.75);
+    border-radius:5px;padding:1px 6px;
+  }
+  .baris.ind .teks,.baris.eng .teks{font-size:clamp(.9rem,1.5vw,1.15rem);letter-spacing:.01em}
+  .baris .arti-sembunyi{color:#3A2408;font-size:.78rem;font-style:italic;opacity:.85}
+  .arabic-wrap{
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--arab);font-size:clamp(2.1rem,6.4vw,3.6rem);line-height:1.1;
+    direction:rtl;unicode-bidi:isolate;
+  }
+  .arabic-wrap .token.text{paint-order:stroke fill;-webkit-text-stroke:.7px #3A2408;text-shadow:0 1px 0 #3A2408}
+  .arabic-wrap .token.text.warna-hijau{color:var(--hijau)}
+  .arabic-wrap .token.text.warna-kuning{color:var(--kuning)}
+  .arabic-wrap .token.text.netral{color:#150D04;-webkit-text-stroke:0;text-shadow:none}
+  .token.pill{
+    display:inline-block;background:var(--kuning);color:#150D04;
+    border:2px solid var(--pill);border-radius:999px;
+    padding:0 .12em;margin-inline:.04em;line-height:1.25;
+  }
+  .lingkaran-kartu{
+    position:absolute;left:14px;top:50%;transform:translateY(-50%);
+    width:26px;height:26px;border-radius:50%;border:3px solid var(--pill);
+    box-shadow:0 0 0 2px #3A2408;
+  }
+  .lingkaran-kartu.hijau{background:var(--hijau)}
+  .lingkaran-kartu.kuning{background:var(--kuning)}
+  .label-lingkaran{
+    position:absolute;left:10px;bottom:6px;font-size:.68rem;color:#150D04;font-weight:750;
+  }
+  .kartu.mentah{
+    background:var(--abu);border-color:#E8E8E8;display:block;padding:14px;
+  }
+  .mentah-title{font-weight:800;color:#141414;margin:0 0 8px}
+  .mentah-list{margin:0;padding-left:18px;color:#141414;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.82rem}
+  .mentah-list li{margin-bottom:4px;word-break:break-word}
+  .mode-note{min-height:1.4em;margin:8px 0;color:var(--tulis-redup);font-size:.84rem}
+  .cta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .cta-grid .tombol{font-size:.85rem}
+
+  /* Relasi */
+  .tabs{display:flex;flex-wrap:wrap;gap:5px;border-bottom:1px solid var(--garis);padding-bottom:8px;margin-bottom:12px}
+  .tabs button{
+    border:1px solid transparent;background:transparent;color:var(--abu);
+    padding:6px 8px;border-radius:8px;font-size:.82rem;
+  }
+  .tabs button:hover{color:var(--tulis);background:#33271B}
+  .tabs button[aria-selected="true"]{background:var(--ungu);color:#2E1235;font-weight:750;border-color:#F3E1F6}
+  #rel-content h3{margin:0 0 8px;font-size:1rem;color:var(--kuning)}
+  #rel-content p{margin:0 0 10px;color:var(--tulis-redup)}
+  #rel-content ul{margin:0 0 10px;padding-left:20px;color:var(--tulis-redup)}
+  #rel-content li{margin-bottom:6px}
+  #rel-content code{background:#150F0A;padding:2px 6px;border-radius:5px;color:var(--kuning);font-size:.85em}
+  .ar-inline{font-family:var(--arab);font-size:1.5rem;color:var(--kuning)}
+  .ar-inline.hijau{color:var(--hijau)}
+  .kotak{
+    border-left:4px solid var(--coklat);background:#1A130D;padding:10px 12px;border-radius:0 8px 8px 0;
+  }
+  .kotak.ringan{border-left-color:var(--ungu)}
+  .kutipan{margin:8px 0 0;font-style:italic;color:#FFF3D6}
+  .teg-segera{font-size:.72rem;color:#D5C7DF;border:1px dashed var(--ungu);border-radius:999px;padding:1px 7px;margin-left:6px}
+  .pendamping{margin-top:14px;border:1px solid var(--ungu);border-radius:12px;padding:12px;background:#2A1F2C}
+  .pendamping h3{margin:0 0 6px;font-size:.95rem;color:#F3E1F6}
+  .pendamping p{margin:0;color:#FFF3D6}
+
+ footer{border-top:1px solid var(--garis);padding:18px 0 30px;color:var(--abu);font-size:.84rem}
+
+ /* Modal + toast */
+  dialog{
+    width:min(560px,calc(100% - 28px));border:2px solid var(--kuning);border-radius:16px;
+    background:var(--panel);color:var(--tulis);padding:20px;
+  }
+  dialog::backdrop{background:rgba(5,4,3,.78)}
+  dialog h2{margin:0 0 12px;font-size:1.25rem}
+  .tutup{float:right;border:1px solid var(--garis);background:#19120C;color:var(--tulis);border-radius:8px;padding:4px 10px}
+  .langkah{padding-left:22px;margin:0 0 14px}
+  .langkah li{margin-bottom:10px}
+  .langkah b{color:var(--kuning)}
+  .langkah p{margin:2px 0 0;color:var(--tulis-redup)}
+  dialog blockquote{border-left:4px solid var(--ungu);margin:0 0 14px;padding:8px 12px;background:#1A130D;font-style:italic}
+  #toast{
+    position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);
+    max-width:min(560px,calc(100% - 28px));
+    background:var(--kuning);color:#150D04;border:2px solid #150D04;border-radius:12px;
+    padding:11px 16px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.5);
+    opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:90;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+
+  @media (max-width:900px){
+    .layout{grid-template-columns:1fr}
+    #peta{max-height:none}
+    .kartu{max-height:none}
+    .header-inner{padding-top:14px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    #toast{transition:none}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#konten">Lewati ke konten</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="brand-row">
+      <a class="brand" href="rumah.html">Rumah Lam</a>
+      <span class="brand-sub">Metode Lisanun Arabiyun Mubin · Peta Kata</span>
+    </div>
+    <p class="tagline">Arab itu bukan tembok pemisah. Ia rumah hidup.</p>
+    <nav aria-label="Navigasi utama">
+      <ul>
+        <li><a href="rumah.html">Beranda</a></li>
+        <li><a href="peta-baru.html" aria-current="page">Peta Kata</a></li>
+        <li><a href="#" aria-disabled="true" data-segera="Paket">Paket <small>segera</small></a></li>
+        <li><a href="#" aria-disabled="true" data-segera="Kisah">Kisah <small>segera</small></a></li>
+        <li><a href="#" aria-disabled="true" data-segera="Catatan">Catatan <small>segera</small></a></li>
+        <li><a href="#" aria-disabled="true" data-segera="Demo">Demo <small>segera</small></a></li>
+        <li><a href="#" aria-disabled="true" data-segera="Kontak">Kontak <small>segera</small></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="konten" class="wrap">
+  <section class="intro" aria-labelledby="judul">
+    <p class="eyebrow">Peta Kata · Pintu Cara</p>
+    <h1 id="judul">Di sini kata tidak berdiri sendiri.</h1>
+    <p class="lead">Ia punya tetangga, warna, kepingan, rumah, dan cerita. Klik sebuah kata, lalu ikuti warnanya. Kalau bingung, Syekh Lam hanya berkata: <em>cari yang warnanya cocok.</em></p>
+
+    <form class="cari-form" id="cari-form" role="search">
+      <label for="cari">Cari simpul</label>
+      <input id="cari" name="cari" type="search" autocomplete="off" spellcheck="false"
+             placeholder="Arab berharakat atau Latin: دَارٌ · dengan nama · lelaki">
+      <button class="tombol utama" type="submit">Cari</button>
+    </form>
+    <p class="pesan" id="pesan-cari" role="status" aria-live="polite">Coba tekan Tab untuk memilih simpul, lalu Enter atau Spasi untuk membukanya.</p>
+    <p class="tips">Contoh:
+      <button class="chip" type="button" data-query="بِسْمِ">بِسْمِ</button>
+      <button class="chip" type="button" data-query="dengan nama">dengan nama</button>
+      <button class="chip" type="button" data-query="lelaki">lelaki</button>
+      <button class="chip" type="button" data-query="بسم">بسم (tanpa harakat)</button>
+    </p>
+  </section>
+
+  <div class="layout">
+    <!-- KIRI: PETA -->
+    <section class="panel" aria-labelledby="map-title">
+      <div class="panel-head">
+        <h2 id="map-title">Peta</h2>
+        <span class="hint">Klik · Tab + Enter/Spasi · geser peta</span>
+      </div>
+      <nav class="breadcrumb" id="breadcrumb" aria-label="Jalur jelajah">Rumah › Pintu Cara › Pos Al-Qari’ › <b>رَجُلٌ</b></nav>
+      <div class="map-tools">
+        <button class="tombol kecil" type="button" id="zoom-in" aria-label="Perbesar peta">Perbesar +</button>
+        <button class="tombol kecil" type="button" id="zoom-out" aria-label="Perkecil peta">Perkecil −</button>
+        <button class="tombol kecil" type="button" id="kembali-pintu">Kembali ke pintu</button>
+      </div>
+
+      <svg id="peta" viewBox="0 0 660 300" role="group" aria-label="Peta tiga simpul kata: رَجُلٌ dengan lingkaran hijau, بِسْمِ dengan amil kuning ke ٱللَّهِ">
+        <rect id="map-bg" x="0" y="0" width="660" height="300"></rect>
+
+        <!-- lingkaran pengaruh hijau di sekitar رَجُلٌ -->
+        <circle class="lingkaran-pengaruh" cx="135" cy="112" r="66"></circle>
+        <text class="label-peta label-hijau" x="135" y="30" text-anchor="middle">lingkaran hijau</text>
+        <text class="label-peta label-hijau" x="135" y="205" text-anchor="middle">cari varian hijau</text>
+
+        <!-- jembatan amil kuning: بِسْمِ → ٱللَّهِ -->
+        <path class="sambung" d="M 330 188 Q 425 120 520 112"></path>
+        <path class="sambung" d="M 508 101 L 522 112 L 507 121" stroke-linecap="round" stroke-linejoin="round"></path>
+        <text class="label-peta label-kuning" x="428" y="137" text-anchor="middle">amil kuning</text>
+
+        <text class="label-peta" x="330" y="265" text-anchor="middle">Pintu Cara · gimnasium bahasa</text>
+
+        <g class="simpul" data-node="rajul" tabindex="0" role="button" aria-pressed="true" aria-label="Simpul رَجُلٌ, lelaki, lingkaran hijau">
+          <title>رَجُلٌ — lelaki / man — Contoh naskah §1.7</title>
+          <rect class="bentuk" x="55" y="77" width="160" height="70" rx="16"></rect>
+          <text class="teks-simpul hijau" x="135" y="112" dir="rtl" lang="ar">رَجُلٌ</text>
+          <text class="keterangan-simpul" x="135" y="166">lelaki / man</text>
+        </g>
+
+        <g class="simpul" data-node="bismi" tabindex="0" role="button" aria-pressed="false" aria-label="Simpul بِسْمِ, dengan nama, lingkaran kuning">
+          <title>بِسْمِ — Dengan nama / In the name — Terverifikasi · Jalur A</title>
+          <circle class="lingkaran-amil" cx="330" cy="188" r="62"></circle>
+          <rect class="bentuk" x="250" y="153" width="160" height="70" rx="16"></rect>
+          <text class="teks-simpul kuning" x="330" y="188" dir="rtl" lang="ar">بِسْمِ</text>
+          <text class="keterangan-simpul" x="330" y="242">Dengan nama / In the name</text>
+        </g>
+
+        <g class="simpul" data-node="allah" tabindex="0" role="button" aria-pressed="false" aria-label="Simpul ٱللَّهِ, Allah, dipengaruhi oleh بِسْمِ, kuning">
+          <title>ٱللَّهِ — Allah — Terverifikasi · Jalur A</title>
+          <circle class="lingkaran-amil" cx="520" cy="112" r="52"></circle>
+          <rect class="bentuk" x="447" y="77" width="146" height="70" rx="16"></rect>
+          <text class="teks-simpul kuning" x="520" y="112" dir="rtl" lang="ar">ٱللَّهِ</text>
+          <text class="keterangan-simpul" x="520" y="166">Allah · dipengaruhi</text>
+        </g>
+      </svg>
+      <p class="legend">Warna = alat belajar, bukan fatwa. Hijau mengikuti lingkaran hijau; kuning mengikuti amil kuning. Peta menjaga, bukan memerintah urutan.</p>
+    </section>
+
+    <!-- TENGAH: KARTU HIDUP -->
+    <section class="panel" aria-labelledby="card-title">
+      <div class="panel-head">
+        <h2 id="card-title">Kartu hidup</h2>
+        <span class="badge contoh" id="card-badge">Contoh naskah §1.7</span>
+      </div>
+      <div class="mode-switch" id="mode-switch" role="group" aria-label="Jenis kartu">
+        <button type="button" data-mode="lengkap" aria-pressed="true">Lengkap</button>
+        <button type="button" data-mode="tanpa-harakat" aria-pressed="false">Tanpa Harakat</button>
+        <button type="button" data-mode="tanpa-harakat-arti" aria-pressed="false">Tanpa Harakat Tanpa Arti</button>
+        <button type="button" data-mode="tanpa-arti-bentuk" aria-pressed="false">Tanpa Arti tanpa Bentuk Dalam</button>
+        <button type="button" data-mode="text-biasa" aria-pressed="false">Text Biasa</button>
+        <button type="button" data-mode="tanpa-kodefikasi" aria-pressed="false">Tanpa kodefikasi</button>
+      </div>
+
+      <div class="kartu" id="kartu" aria-live="polite"></div>
+      <p class="mode-note" id="mode-note"></p>
+
+      <div class="cta-grid">
+        <button class="tombol utama" type="button" id="cta-misi">Coba misi ini</button>
+        <button class="tombol" type="button" id="cta-binder">Simpan ke binder</button>
+        <button class="tombol" type="button" id="cta-pendamping">Bacakan pendamping</button>
+        <button class="tombol" type="button" id="cta-paket">Lihat di paket</button>
+      </div>
+    </section>
+
+    <!-- KANAN: RELASI -->
+    <section class="panel" aria-labelledby="rel-title">
+      <div class="panel-head">
+        <h2 id="rel-title">Relasi</h2>
+        <span class="badge contoh" id="rel-badge">Contoh naskah §1.7</span>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Varian · Pengaruh · Kepingan · Wazan · Kisah · Paket · Catatan">
+        <button type="button" role="tab" data-tab="varian" aria-selected="true" aria-controls="rel-content" tabindex="0">Varian</button>
+        <button type="button" role="tab" data-tab="pengaruh" aria-selected="false" aria-controls="rel-content" tabindex="-1">Pengaruh</button>
+        <button type="button" role="tab" data-tab="kepingan" aria-selected="false" aria-controls="rel-content" tabindex="-1">Kepingan</button>
+        <button type="button" role="tab" data-tab="wazan" aria-selected="false" aria-controls="rel-content" tabindex="-1">Wazan</button>
+        <button type="button" role="tab" data-tab="kisah" aria-selected="false" aria-controls="rel-content" tabindex="-1">Kisah</button>
+        <button type="button" role="tab" data-tab="paket" aria-selected="false" aria-controls="rel-content" tabindex="-1">Paket</button>
+        <button type="button" role="tab" data-tab="catatan" aria-selected="false" aria-controls="rel-content" tabindex="-1">Catatan</button>
+      </div>
+      <div id="rel-content" role="tabpanel" tabindex="0" aria-live="polite"></div>
+      <aside class="pendamping" id="pendamping" hidden aria-live="polite">
+        <h3>Pendamping · Syekh Lam</h3>
+        <p id="pendamping-teks"></p>
+      </aside>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">Rumah Lam · Metode Lisanun Arabiyun Mubin · Peta Kata adalah pratinjau mandiri yang dibuka dari <code>file://</code>. Sumber: naskah Bab 1 §1.7 dan S001 Jalur A (Tanzil + QAC). Halaman paket/kisah/catatan/demo/kontak sedang disiapkan.</div>
+</footer>
+
+<dialog id="misi-dialog" aria-labelledby="misi-title">
+  <button class="tutup" type="button" id="misi-tutup" aria-label="Tutup naskah misi">Tutup</button>
+  <h2 id="misi-title">Satu misi per sesi</h2>
+  <ol class="langkah">
+    <li><b>1 · Latar</b><p id="misi-latar"></p></li>
+    <li><b>2 · Suasana</b><p id="misi-suasana"></p></li>
+    <li><b>3 · Satu misi</b><p id="misi-satu"></p></li>
+    <li><b>4 · Binder</b><p id="misi-binder"></p></li>
+  </ol>
+  <blockquote>Syekh Lam: “Coba cari yang warnanya cocok.”</blockquote>
+  <button class="tombol utama" type="button" id="misi-simpan">Simpan ke binder digital (pratinjau)</button>
+</dialog>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* Token S001 persis: U+0628 U+0650 U+200D  +  U+200D U+0633 U+0652 U+0645 U+0650 */
+  var TOKEN_PILL = '\u0628\u0650\u200D';
+  var TOKEN_TEXT = '\u200D\u0633\u0652\u0645\u0650';
+
+  var KUTIPAN = 'Coba cari yang warnanya cocok.';
+
+  var NODES = {
+    rajul: {
+      key:'rajul',
+      label:'رَجُلٌ',
+      id:'Contoh naskah §1.7 · Jilid 1',
+      ind:'lelaki', eng:'man',
+      badge:'Contoh naskah §1.7', badgeKind:'contoh',
+      circle:'hijau',
+      tokens:[
+        {type:'text', text:'رَجُل', color:'hijau'},
+        {type:'pill', text:'\u064C', fill:'kuning', color:'hijau'}
+      ],
+      plain:'رَجُلٌ', bare:'رجل',
+      pos:'Al-Qari’ · Membaca harakat',
+      misi:'M-01.07', misiTeks:'Cari varian رَجُلٌ yang tulisannya hijau, lalu cocokkan dengan lingkaran hijau.',
+      adegan:'AD-DAPUR', adeganNama:'Dapur',
+      suasana:'Pendamping menyiapkan meja dapur: satu stiker رَجُلٌ dan satu lingkaran hijau sudah tergeletak. Aturan belum dijelaskan.',
+      paket:['A1 Stiker Starter'],
+      relasi:'cari varian hijau',
+      pengaruh:'Lingkaran hijau memberi pengaruh; warna tulisan ikut hijau.',
+      kepingan:'Tanwin \u064C (dammatan) melekat di akhir kata — kepingan yang bisa dicari di varian hijau.',
+      wazan:'Belum tersedia untuk contoh ini. Jilid 3 belum membuka wazan untuk رَجُلٌ di §1.7.',
+      kisah:'Dari Bab 3 · AD-DAPUR: “Meja dapur sudah disiapkan. Di atasnya ada tumpukan stiker kata dan beberapa lingkaran kecil. Lingkaran hijau paling mudah ditemukan hari ini…” Kalau belum cocok, murid mencopot lalu mencari lagi — warnanya yang berbicara.',
+      catatan:'Ini contoh dari naskah asli Bab 1 §1.7, bukan entri Jalur A/B. Karena itu statusnya tidak ditulis “terverifikasi”. Warna adalah alat belajar, bukan fatwa.',
+      tatangga:'Belum ada tetangga yang dicatat untuk contoh ini.'
+    },
+    bismi: {
+      key:'bismi',
+      label:'بِسْمِ',
+      id:'S001A001W001P00001',
+      ind:'Dengan nama', eng:'In the name',
+      badge:'Terverifikasi · Jalur A', badgeKind:'verified',
+      circle:'kuning',
+      tokens:[
+        {type:'pill', text:TOKEN_PILL, fill:'kuning'},
+        {type:'text', text:TOKEN_TEXT, color:'kuning'}
+      ],
+      plain:'بِسْمِ', bare:'بسم',
+      pos:'Al-Qari’ · Membaca harakat',
+      misi:'M-01.07', misiTeks:'Temukan pill kuning بِـ dan text kuning سْمِ, lalu ikuti amilnya ke ٱللَّهِ.',
+      adegan:'AD-RUMAH', adeganNama:'Rumah',
+      suasana:'Satu kartu Juz 30 diletakkan di meja rumah. Murid melihat warna lebih dulu, arti menyusul kemudian.',
+      paket:["Kartu Al-Qur'an Juz 30",'Binder Lemari (A2)'],
+      relasi:'amil → ٱللَّهِ',
+      pengaruh:'Circle kuning; amil ke S001A001W002P00002 (ٱللَّهِ). I’rab: majrur: mudhaf, dijarkan oleh bi.',
+      kepingan:'Pill kuning بِـ menyatu dengan teks — kepingan awalan yang melekat, bukan stiker terpisah.',
+      wazan:'Tidak tersedia (null) pada entri S001.',
+      kisah:'Dari Bab 3 · AD-RUMAH: “Pintunya terbuka. Tidak ada yang diminta mengetuk lebih dulu, dan tidak ada yang diminta menunjukkan bahwa ia sudah pandai.” Di ambang pintu Syekh Lam menyapa; murid lalu mengikuti warna kuning dari بِسْمِ ke ٱللَّهِ. Naskah Tanzil tetap apa adanya.',
+      catatan:'Jalur A: Tanzil Uthmani → QAC → alur_qac.py → keputusan pemilik. Harakat naskah tidak pernah diubah. Status: terverifikasi.',
+      tatangga:'S001A001W002P00002 · ٱللَّهِ · diikarkan-oleh · kuning'
+    },
+    allah: {
+      key:'allah',
+      label:'ٱللَّهِ',
+      id:'S001A001W002P00002',
+      ind:'Allah', eng:'Allah',
+      badge:'Terverifikasi · Jalur A', badgeKind:'verified',
+      circle:'kuning',
+      tokens:[{type:'text', text:'ٱللَّهِ', color:'kuning'}],
+      plain:'ٱللَّهِ', bare:'ٱلله',
+      pos:'Al-Qari’ · Membaca harakat',
+      misi:'M-01.07', misiTeks:'Baca ٱللَّهِ setelah بِسْمِ dan cocokkan warna kuningnya dengan amil sebelumnya.',
+      adegan:'AD-RUMAH', adeganNama:'Rumah',
+      suasana:'Pendamping memanggil tetangga kata: “Siapa yang warnanya sama dengan بِسْمِ?”',
+      paket:["Kartu Al-Qur'an Juz 30"],
+      relasi:'dipengaruhi oleh بِسْمِ',
+      pengaruh:'Dipengaruhi oleh amil S001A001W001P00001 (بِسْمِ). I’rab: majrur: mudhaf ilaih.',
+      kepingan:'Tidak ada kepingan yang tercatat untuk entri ini.',
+      wazan:'Tidak tersedia (null) pada entri S001.',
+      kisah:'Dari Bab 3 · AD-RUMAH: tetangga langsung dari بِسْمِ dalam ayat pertama. Pendamping bertanya, “Siapa yang warnanya sama dengan بِسْمِ?” — baru setelah itu arti disebut singkat.',
+      catatan:'Jalur A, status terverifikasi. Warna kuning mengikuti amil; warna tetap alat belajar, bukan fatwa.',
+      tatangga:'S001A001W001P00001 · بِسْمِ · amil · kuning'
+    }
+  };
+
+  var state = { node:'rajul', mode:'lengkap', tab:'varian', via:'' };
+
+  var el = {
+    kartu:document.getElementById('kartu'),
+    modeNote:document.getElementById('mode-note'),
+    badgeCard:document.getElementById('card-badge'),
+    badgeRel:document.getElementById('rel-badge'),
+    breadcrumb:document.getElementById('breadcrumb'),
+    rel:document.getElementById('rel-content'),
+    pesan:document.getElementById('pesan-cari'),
+    cari:document.getElementById('cari'),
+    pendamping:document.getElementById('pendamping'),
+    pendampingTeks:document.getElementById('pendamping-teks'),
+    toast:document.getElementById('toast'),
+    dialog:document.getElementById('misi-dialog'),
+    svg:document.getElementById('peta')
+  };
+
+  var HARAKAT = /[\u064B-\u0652\u0670\u0640]/g;
+  function tanpaHarakat(s){ return s.replace(HARAKAT,''); }
+  function adaHarakat(s){ return /[\u064B-\u0652\u0670]/.test(s); }
+  function adaArab(s){ return /[\u0600-\u06FF]/.test(s); }
+  function norm(s){ return s.normalize('NFKC').replace(/[\u200C\u200D\u0640]/g,'').trim(); }
+  function esc(s){ return String(s).replace(/[&<>"']/g,function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+  });}
+
+  var toastTimer;
+  function toast(pesan){
+    el.toast.textContent = pesan;
+    el.toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ el.toast.classList.remove('show'); }, 3400);
+  }
+
+  function setBadge(node){
+    var kelas = 'badge ' + (node.badgeKind === 'verified' ? 'verified' : 'contoh');
+    el.badgeCard.className = kelas;
+    el.badgeCard.textContent = node.badge;
+    el.badgeRel.className = kelas;
+    el.badgeRel.textContent = node.badge;
+  }
+
+  function setBreadcrumb(node, via){
+    var bagian = ['Rumah','Pintu Cara','Pos Al-Qari’'];
+    if (via) bagian.push(via);
+    bagian.push(node.label);
+    el.breadcrumb.innerHTML = bagian.map(function(b,i){
+      return i === bagian.length-1 ? '<b>' + esc(b) + '</b>' : esc(b);
+    }).join(' › ');
+  }
+
+  /* ---- Renderer kartu: preview = ekspor = WYSIWYG ---- */
+  var MODE_NOTE = {
+    lengkap:'Lengkap: IND 25 · AR 50 · ENG 25, pill kuning, lingkaran warna, harakat utuh.',
+    'tanpa-harakat':'Harakat disembunyikan pada pratinjau ini; naskah asli tidak diubah.',
+    'tanpa-harakat-arti':'Harakat dan arti disembunyikan; bentuk Arab tetap tampil.',
+    'tanpa-arti-bentuk':'Arti dan bentuk dalam (pill) disembunyikan; harakat tetap tampil.',
+    'text-biasa':'Text biasa: tanpa pill, tanpa lingkaran, tanpa kode warna, tanpa arti.',
+    'tanpa-kodefikasi':'Tanpa kodefikasi: data ditampilkan apa adanya sebagai teks, tanpa warna penanda.'
+  };
+
+  function renderKartu(){
+    var n = NODES[state.node];
+    var m = state.mode;
+    setBadge(n);
+    el.modeNote.textContent = MODE_NOTE[m];
+
+    if (m === 'tanpa-kodefikasi'){
+      el.kartu.className = 'kartu mentah';
+      el.kartu.innerHTML =
+        '<p class="mentah-title">Data tanpa kodefikasi</p>' +
+        '<ul class="mentah-list">' +
+          '<li>id: ' + esc(n.id) + '</li>' +
+          '<li>label: ' + esc(n.plain) + '</li>' +
+          '<li>ind: ' + esc(n.ind) + ' / eng: ' + esc(n.eng) + '</li>' +
+          '<li>ar: ' + n.tokens.map(function(t){ return esc(t.type + ':' + t.text); }).join(' | ') + '</li>' +
+          '<li>circle: ' + esc(n.circle) + '</li>' +
+          '<li>status: ' + esc(n.badge) + '</li>' +
+          '<li>amil/tetangga: ' + esc(n.tatangga) + '</li>' +
+        '</ul>';
+      return;
+    }
+
+    var tanpaH = (m === 'tanpa-harakat' || m === 'tanpa-harakat-arti');
+    var tanpaArti = (m === 'tanpa-harakat-arti' || m === 'tanpa-arti-bentuk' || m === 'text-biasa');
+    var tanpaPill = (m === 'tanpa-arti-bentuk' || m === 'text-biasa');
+    var netral = (m === 'text-biasa');
+    var lingkaran = (m === 'text-biasa') ? '' :
+      '<span class="lingkaran-kartu ' + n.circle + '" aria-hidden="true"></span>' +
+      '<span class="label-lingkaran">lingkaran ' + n.circle + '</span>';
+
+    var tokenHtml = n.tokens.map(function(t){
+      var isi = tanpaH ? tanpaHarakat(t.text) : t.text;
+      if (!isi || (t.type === 'pill' && tanpaPill)) return '';
+      if (t.type === 'pill'){
+        return '<span class="token pill" dir="rtl" lang="ar">' + esc(isi) + '</span>';
+      }
+      var warna = netral ? 'netral' : 'warna-' + (t.color || 'kuning');
+      return '<span class="token text ' + warna + '" dir="rtl" lang="ar">' + esc(isi) + '</span>';
+    }).join('');
+
+    var artiHtml = function(kind, teks){
+      if (tanpaArti) return '<span class="arti-sembunyi">arti disembunyikan di Jilid 1</span>';
+      return '<span class="teks">' + esc(teks) + '</span>';
+    };
+
+    el.kartu.className = 'kartu';
+    el.kartu.innerHTML =
+      '<div class="baris ind"><span class="baris-label">IND 25</span>' + artiHtml('ind', n.ind.toUpperCase()) + '</div>' +
+      '<div class="baris ar"><span class="baris-label">AR 50</span>' + lingkaran +
+        '<div class="arabic-wrap">' + tokenHtml + '</div>' +
+      '</div>' +
+      '<div class="baris eng"><span class="baris-label">ENG 25</span>' + artiHtml('eng', n.eng.toUpperCase()) + '</div>';
+  }
+
+  /* ---- Panel relasi ---- */
+  function daftar(items){
+    return '<ul>' + items.map(function(x){ return '<li>' + x + '</li>'; }).join('') + '</ul>';
+  }
+  function relIsi(n, tab){
+    switch(tab){
+      case 'varian':
+        return '<h3>Varian</h3>' +
+          '<p>Latar coklat <code>#B57810</code>. Warna tulisan mengikuti lingkaran: ' +
+          '<span class="ar-inline ' + (n.circle === 'hijau' ? 'hijau' : '') + '" dir="rtl" lang="ar">' + esc(n.plain) + '</span> · ' + esc(n.circle) + '.</p>' +
+          daftar([
+            'Token: ' + n.tokens.map(function(t){ return '<code>' + esc(t.type) + ':' + esc(t.text) + '</code>'; }).join(' + '),
+            'Lingkaran: <code>' + esc(n.circle) + '</code>',
+            'Arti tercetak: IND “' + esc(n.ind) + '” · ENG “' + esc(n.eng) + '”'
+          ]) +
+          '<p class="kutipan">Warna = alat belajar, bukan fatwa.</p>';
+      case 'pengaruh':
+        return '<h3>Pengaruh · lingkaran amil</h3>' +
+          '<div class="kotak"><p>' + esc(n.pengaruh) + '</p></div>' +
+          '<p>Tetangga: <code>' + esc(n.tatangga) + '</code></p>' +
+          (n.key === 'bismi' ? '<p><button class="tombol kecil" type="button" data-pergi="allah" data-via="amil kuning">Ikuti amil ke ٱللَّهِ →</button></p>' : '') +
+          (n.key === 'allah' ? '<p><button class="tombol kecil" type="button" data-pergi="bismi" data-via="kembali ke amil">Kembali ke بِسْمِ →</button></p>' : '');
+      case 'kepingan':
+        return '<h3>Kepingan menempel</h3><p>' + esc(n.kepingan) + '</p>' +
+          '<p>Pill memakai border putih di atas latar kuning.</p>';
+      case 'wazan':
+        return '<h3>Wazan · Jilid 3</h3><p>' + esc(n.wazan) + '</p>' +
+          '<p class="kutipan">Pola dikenali lewat pengulangan bentuk dan warna sebelum dijelaskan sebagai istilah.</p>';
+      case 'kisah':
+        return '<h3>Kisah · adegan ' + esc(n.adegan) + '</h3>' +
+          '<p>Adegan: ' + esc(n.adeganNama) + '. ' + esc(n.suasana) + '</p>' +
+          '<div class="kotak ringan"><p class="kutipan">“' + esc(KUTIPAN) + '” — Syekh Lam</p></div>' +
+          '<p>' + esc(n.kisah) + '</p>';
+      case 'paket':
+        return '<h3>Paket yang memuat kata ini</h3>' +
+          daftar(n.paket.map(function(p){ return '<span class="ar-inline" style="font-size:1rem">' + esc(p) + '</span><span class="teg-segera">segera</span>'; })) +
+          '<p>Halaman paket sedang disiapkan; tombol “Lihat di paket” hanya menampilkan pratinjau, bukan tautan kosong.</p>';
+      case 'catatan':
+        return '<h3>Catatan kejujuran</h3><p>' + esc(n.catatan) + '</p>' +
+          daftar(['Sumber data: ' + esc(n.id), 'Status tampil: ' + esc(n.badge), 'Teks gundul ditolak; tidak ada tashkeel otomatis di v1.']);
+      default:
+        return '';
+    }
+  }
+  function renderRel(){
+    el.rel.setAttribute('aria-labelledby','tab-' + state.tab);
+    el.rel.innerHTML = relIsi(NODES[state.node], state.tab);
+  }
+
+  /* ---- Seleksi simpul ---- */
+  function pilih(key, via, pesan){
+    if (!NODES[key]) return;
+    state.node = key;
+    state.via = via || '';
+    var n = NODES[key];
+    document.querySelectorAll('.simpul').forEach(function(g){
+      g.setAttribute('aria-pressed', String(g.getAttribute('data-node') === key));
+    });
+    setBadge(n);
+    setBreadcrumb(n, state.via);
+    renderKartu();
+    renderRel();
+    if (pesan) {
+      el.pesan.className = 'pesan baik';
+      el.pesan.textContent = pesan;
+    } else {
+      el.pesan.className = 'pesan';
+      el.pesan.textContent = 'Memilih ' + n.label + ' · ' + n.badge + '. Tekan Tab untuk berpindah, Enter/Spasi untuk memilih.';
+    }
+  }
+
+  document.querySelectorAll('.simpul').forEach(function(g){
+    g.addEventListener('click', function(){ pilih(g.getAttribute('data-node'),''); });
+    g.addEventListener('keydown', function(ev){
+      if (ev.key === 'Enter' || ev.key === ' ' || ev.key === 'Spacebar'){
+        ev.preventDefault();
+        pilih(g.getAttribute('data-node'),'');
+      }
+    });
+  });
+
+  /* ---- Pencarian ---- */
+  var LATIN = {
+    'dengan nama':'bismi', 'in the name':'bismi', 'bismi':'bismi', 'بِسْمِ':'bismi',
+    'lelaki':'rajul', 'laki laki':'rajul', 'man':'rajul', 'rajul':'rajul',
+    'allah':'allah'
+  };
+  var ARAB_BARE = {};
+  Object.keys(NODES).forEach(function(k){ ARAB_BARE[NODES[k].bare] = k; });
+
+  function cari(q){
+    var bersih = norm(q);
+    if (!bersih){ el.pesan.className='pesan peringatan'; el.pesan.textContent='Ketik dulu kata yang dicari.'; return; }
+    if (adaArab(bersih)){
+      if (!adaHarakat(bersih)){
+        el.pesan.className = 'pesan peringatan';
+        el.pesan.textContent = 'Lengkapi harakat dulu, ya.';
+        return;
+      }
+      var kunci = norm(tanpaHarakat(bersih));
+      if (ARAB_BARE[kunci]) { pilih(ARAB_BARE[kunci],'', 'Ditemukan: ' + NODES[ARAB_BARE[kunci]].label); }
+      else {
+        el.pesan.className = 'pesan peringatan';
+        el.pesan.textContent = 'Simpul dengan harakat itu belum ada di peta ini.';
+      }
+      return;
+    }
+    var latin = bersih.toLowerCase().replace(/\s+/g,' ');
+    if (LATIN[latin]) { pilih(LATIN[latin],'', 'Ditemukan: ' + NODES[LATIN[latin]].label); }
+    else {
+      el.pesan.className = 'pesan peringatan';
+      el.pesan.textContent = 'Belum ada simpul untuk “' + latin + '”. Coba “dengan nama” atau “lelaki”.';
+    }
+  }
+
+  document.getElementById('cari-form').addEventListener('submit', function(ev){
+    ev.preventDefault(); cari(el.cari.value);
+  });
+  document.querySelectorAll('.chip').forEach(function(b){
+    b.addEventListener('click', function(){
+      el.cari.value = b.getAttribute('data-query'); cari(el.cari.value);
+    });
+  });
+
+  /* ---- Toggle enam jenis kartu ---- */
+  document.querySelectorAll('#mode-switch button').forEach(function(b){
+    b.addEventListener('click', function(){
+      state.mode = b.getAttribute('data-mode');
+      document.querySelectorAll('#mode-switch button').forEach(function(x){
+        x.setAttribute('aria-pressed', String(x === b));
+      });
+      renderKartu();
+    });
+  });
+
+  /* ---- Tab relasi ---- */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  function aktifTab(tab, fokus){
+    state.tab = tab;
+    tabs.forEach(function(t){
+      var on = t.getAttribute('data-tab') === tab;
+      t.setAttribute('aria-selected', String(on));
+      t.setAttribute('tabindex', on ? '0' : '-1');
+      if (on && fokus) t.focus();
+      if (on) t.id = 'tab-' + tab;
+    });
+    renderRel();
+  }
+  tabs.forEach(function(t, i){
+    t.addEventListener('click', function(){ aktifTab(t.getAttribute('data-tab'), false); });
+    t.addEventListener('keydown', function(ev){
+      var n = null;
+      if (ev.key === 'ArrowRight') n = (i+1) % tabs.length;
+      if (ev.key === 'ArrowLeft') n = (i-1+tabs.length) % tabs.length;
+      if (ev.key === 'Home') n = 0;
+      if (ev.key === 'End') n = tabs.length-1;
+      if (n !== null){ ev.preventDefault(); aktifTab(tabs[n].getAttribute('data-tab'), true); }
+    });
+  });
+
+  el.rel.addEventListener('click', function(ev){
+    var b = ev.target.closest('[data-pergi]');
+    if (b) pilih(b.getAttribute('data-pergi'), b.getAttribute('data-via'), 'Jelajah mengikuti relasi: ' + b.getAttribute('data-via') + '.');
+  });
+
+  /* ---- CTA ---- */
+  function bukaMisi(){
+    var n = NODES[state.node];
+    document.getElementById('misi-title').textContent = 'Satu misi per sesi · ' + n.label;
+    document.getElementById('misi-latar').textContent = 'Adegan ' + n.adegan + ' (' + n.adeganNama + '). Ambil satu kartu ' + n.label + ', lalu tempel di tempatnya.';
+    document.getElementById('misi-suasana').textContent = n.suasana;
+    document.getElementById('misi-satu').textContent = n.misi + ' — ' + n.misiTeks;
+    document.getElementById('misi-binder').textContent = 'Tempel hasil di binder digital (pratinjau), lalu sebutkan warnanya. Satu misi per sesi.';
+    if (typeof el.dialog.showModal === 'function') el.dialog.showModal();
+    else el.dialog.setAttribute('open','');
+  }
+  document.getElementById('cta-misi').addEventListener('click', bukaMisi);
+  document.getElementById('misi-tutup').addEventListener('click', function(){
+    if (typeof el.dialog.close === 'function') el.dialog.close();
+    else el.dialog.removeAttribute('open');
+  });
+  el.dialog.addEventListener('click', function(ev){
+    if (ev.target === el.dialog && typeof el.dialog.close === 'function') el.dialog.close();
+  });
+  function simpanBinder(){ toast('Tersimpan di binder digital (pratinjau)'); }
+  document.getElementById('cta-binder').addEventListener('click', simpanBinder);
+  document.getElementById('misi-simpan').addEventListener('click', simpanBinder);
+  document.getElementById('cta-paket').addEventListener('click', function(){
+    var n = NODES[state.node];
+    toast('Tautan paket: ' + n.paket.join(' · ') + ' — halaman paket segera hadir.');
+  });
+  document.getElementById('cta-pendamping').addEventListener('click', function(){
+    var n = NODES[state.node];
+    el.pendampingTeks.textContent = '“' + KUTIPAN + '” — Syekh Lam. Di ' + n.adeganNama + ', pendamping cukup menyiapkan medan: ' + n.relasi + '.';
+    el.pendamping.hidden = false;
+    aktifTab('kisah', false);
+    el.pendamping.scrollIntoView({block:'nearest'});
+  });
+
+  /* ---- Tautan "segera" ---- */
+  document.querySelectorAll('a[aria-disabled="true"]').forEach(function(a){
+    a.addEventListener('click', function(ev){
+      ev.preventDefault();
+      toast('Halaman ' + a.getAttribute('data-segera') + ' segera hadir. Belum ada tautan kosong di sini.');
+    });
+  });
+
+  /* ---- Zoom & geser peta ringan ---- */
+  var vb = {x:0,y:0,w:660,h:300};
+  function terapkanVB(){ el.svg.setAttribute('viewBox', vb.x + ' ' + vb.y + ' ' + vb.w + ' ' + vb.h); }
+  document.getElementById('zoom-in').addEventListener('click', function(){
+    vb.w = Math.max(330, vb.w * 0.82); vb.h = vb.w * (300/660);
+    vb.x += (660 - vb.w)/2 * 0.06; vb.y += (300 - vb.h)/2 * 0.06; terapkanVB();
+  });
+  document.getElementById('zoom-out').addEventListener('click', function(){
+    vb.w = Math.min(660, vb.w * 1.22); vb.h = vb.w * (300/660);
+    vb.x = Math.min(0, vb.x - 6); vb.y = Math.min(0, vb.y - 3);
+    if (vb.w >= 660){ vb.x = 0; vb.y = 0; } terapkanVB();
+  });
+  var bg = document.getElementById('map-bg');
+  var dragging = false, awal = null;
+  bg.addEventListener('pointerdown', function(ev){
+    dragging = true; awal = {x:ev.clientX,y:ev.clientY,vx:vb.x,vy:vb.y};
+    bg.setPointerCapture(ev.pointerId);
+  });
+  bg.addEventListener('pointermove', function(ev){
+    if (!dragging || !awal) return;
+    var skala = vb.w / Math.max(1, el.svg.clientWidth);
+    vb.x = awal.vx - (ev.clientX - awal.x) * skala;
+    vb.y = awal.vy - (ev.clientY - awal.y) * skala;
+    terapkanVB();
+  });
+  bg.addEventListener('pointerup', function(){ dragging = false; awal = null; });
+  bg.addEventListener('pointercancel', function(){ dragging = false; awal = null; });
+  document.getElementById('kembali-pintu').addEventListener('click', function(){
+    vb = {x:0,y:0,w:660,h:300}; terapkanVB();
+    pilih('rajul','', 'Kembali ke pintu: Rumah › Pintu Cara › رَجُلٌ.');
+  });
+
+  /* ---- Awal ---- */
+  aktifTab('varian', false);
+  pilih('rajul','','');
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,7514 @@
+[
+ {
+  "id": "S014A001W001P32659",
+  "ind": "Alif Lam Ra'",
+  "eng": "Alif Laam Ra",
+  "amil": null,
+  "irab": "huruf muqaththa'ah: mabni",
+  "circle": null,
+  "circles": [],
+  "catatan": "jumlah kata beda dengan Tanzil: cek teks",
+  "needs_review": true
+ },
+ {
+  "id": "S014A001W002P32660",
+  "ind": "kitab",
+  "eng": "A Book",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "jumlah kata beda dengan Tanzil: cek teks",
+  "needs_review": true
+ },
+ {
+  "id": "S014A001W003P32661",
+  "ind": "Kami turunkan kepadamu",
+  "eng": "We have revealed to you",
+  "amil": "S014A001W003P32661",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "frasa gabung إِلَيْكَ: cek terjemah keseluruhan frase; terjemah lama إِلَيْكَ: Kepadamu / to you; cek terjemah keseluruhan frase; jumlah kata beda dengan Tanzil: cek teks",
+  "needs_review": true
+ },
+ {
+  "id": "S014A001W005P32663",
+  "ind": "keluar",
+  "eng": "so that you may bring out",
+  "amil": "S014A001W005P32663",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "jumlah kata beda dengan Tanzil: cek teks",
+  "needs_review": true
+ },
+ {
+  "id": "S014A001W006P32664",
+  "ind": "manusia",
+  "eng": "the mankind",
+  "amil": "S014A001W005P32663",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "jumlah kata beda dengan Tanzil: cek teks",
+  "needs_review": true
+ },
+ {
+  "id": "S014A001W008P32666",
+  "ind": "dari gelap",
+  "eng": "from the darkness[es]",
+  "amil": "S014A001W008P32666",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِنَ: cek terjemah keseluruhan frase; jumlah kata beda dengan Tanzil: cek teks",
+  "needs_review": true
+ },
+ {
+  "id": "S014A001W010P32668",
+  "ind": "ke cahaya",
+  "eng": "to the light",
+  "amil": "S014A001W010P32668",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung إِلَى: cek terjemah keseluruhan frase; jumlah kata beda dengan Tanzil: cek teks",
+  "needs_review": true
+ },
+ {
+  "id": "S014A001W011P32669",
+  "ind": "dengan izin",
+  "eng": "by the permission",
+  "amil": "S014A001W011P32669",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "jumlah kata beda dengan Tanzil: cek teks",
+  "needs_review": true
+ },
+ {
+  "id": "S014A001W012P32670",
+  "ind": "Tuhan mereka",
+  "eng": "(of) their Lord",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "jumlah kata beda dengan Tanzil: cek teks",
+  "needs_review": true
+ },
+ {
+  "id": "S014A001W014P32672",
+  "ind": "kepada jalan",
+  "eng": "to the Path",
+  "amil": "S014A001W014P32672",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung إِلَىٰ: cek terjemah keseluruhan frase; jumlah kata beda dengan Tanzil: cek teks",
+  "needs_review": true
+ },
+ {
+  "id": "S014A001W015P32673",
+  "ind": "Maha Kuasa",
+  "eng": "(of) the All-Mighty",
+  "amil": "S014A001W014P32672",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti; jumlah kata beda dengan Tanzil: cek teks",
+  "needs_review": true
+ },
+ {
+  "id": "S014A001W016P32674",
+  "ind": "Maha Terpuji",
+  "eng": "the Praiseworthy",
+  "amil": "S014A001W015P32673",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti; jumlah kata beda dengan Tanzil: cek teks",
+  "needs_review": true
+ },
+ {
+  "id": "S014A002W001P32675",
+  "ind": "Allah",
+  "eng": "Allah",
+  "amil": null,
+  "irab": "majrur: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A002W002P32676",
+  "ind": "yang",
+  "eng": "(is) the One",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A002W003P32677",
+  "ind": "bagiNya",
+  "eng": "to Him (belongs)",
+  "amil": "S014A002W003P32677",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A002W006P32680",
+  "ind": "apa di langit(jamak)",
+  "eng": "whatever (is) in the heavens",
+  "amil": "S014A002W006P32680",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مَا فِى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A002W009P32683",
+  "ind": "dan apa di bumi",
+  "eng": "and whatever (is) in the earth",
+  "amil": "S014A002W009P32683",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung وَمَا فِى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A002W010P32684",
+  "ind": "dan kecelakaan",
+  "eng": "And woe",
+  "amil": "S014A002W009P32683",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A002W011P32685",
+  "ind": "bagi orang-orang kafir",
+  "eng": "to the disbelievers",
+  "amil": "S014A002W011P32685",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A002W013P32687",
+  "ind": "dari siksaan",
+  "eng": "from the punishment",
+  "amil": "S014A002W013P32687",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِنْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A002W014P32688",
+  "ind": "sangat pedih",
+  "eng": "severe",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A003W001P32689",
+  "ind": "orang-orang yang",
+  "eng": "those who",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A003W002P32690",
+  "ind": "lebih menyukai",
+  "eng": "love more",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A003W003P32691",
+  "ind": "kehidupan",
+  "eng": "the life",
+  "amil": "S014A003W002P32690",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A003W004P32692",
+  "ind": "dunia",
+  "eng": "(of) the world",
+  "amil": "S014A003W003P32691",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A003W006P32694",
+  "ind": "atas akhirat",
+  "eng": "than the Hereafter",
+  "amil": "S014A003W006P32694",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung عَلَى: cek terjemah keseluruhan frase; tanda/harakat beda dengan Tanzil: cek naskah",
+  "needs_review": true
+ },
+ {
+  "id": "S014A003W007P32695",
+  "ind": "dan mereka menghalang-halangi",
+  "eng": "and hinder",
+  "amil": "S014A003W006P32694",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A003W009P32697",
+  "ind": "dari jalan",
+  "eng": "from (the) Path",
+  "amil": "S014A003W009P32697",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung عَن: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A003W010P32698",
+  "ind": "Allah",
+  "eng": "Allah",
+  "amil": null,
+  "irab": "majrur: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A003W011P32699",
+  "ind": "dan mereka menginginkannya",
+  "eng": "and seek in it",
+  "amil": "S014A003W010P32698",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A003W012P32700",
+  "ind": "bengkok",
+  "eng": "crookedness",
+  "amil": "S014A003W011P32699",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A003W013P32701",
+  "ind": "Mereka itulah",
+  "eng": "Those",
+  "amil": null,
+  "irab": "mabni: isyarah",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; isyarah tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A003W015P32703",
+  "ind": "dalam kesesatan",
+  "eng": "[in] (are) far astray",
+  "amil": "S014A003W015P32703",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung فِى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A003W016P32704",
+  "ind": "jauh",
+  "eng": "(are) far astray",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A004W002P32706",
+  "ind": "dan tidak Kami mengutus",
+  "eng": "And not We sent",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung وَمَآ: cek terjemah keseluruhan frase; terjemah lama وَمَآ: Dan apa yang / and what; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A004W004P32708",
+  "ind": "dari seorang Rasul",
+  "eng": "any Messenger",
+  "amil": "S014A004W004P32708",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِن: cek terjemah keseluruhan frase; terjemah lama مِن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A004W006P32710",
+  "ind": "melainkan dengan lisan/bahasa",
+  "eng": "except with the language",
+  "amil": "S014A004W006P32710",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung إِلَّا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A004W007P32711",
+  "ind": "kaumnya",
+  "eng": "(of) his people",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A004W008P32712",
+  "ind": "agar ia menjelaskan",
+  "eng": "so that he might make clear",
+  "amil": "S014A004W008P32712",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A004W009P32713",
+  "ind": "kepada mereka",
+  "eng": "for them",
+  "amil": "S014A004W009P32713",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A004W010P32714",
+  "ind": "maka/lalu menyesatkan",
+  "eng": "Then Allah lets go astray",
+  "amil": "S014A004W009P32713",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A004W011P32715",
+  "ind": "Allah",
+  "eng": "Then Allah lets go astray",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A004W012P32716",
+  "ind": "siapa",
+  "eng": "whom",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A004W013P32717",
+  "ind": "Dia kehendaki",
+  "eng": "He wills",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A004W014P32718",
+  "ind": "dan Dia memberi petunjuk",
+  "eng": "and guides",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A004W015P32719",
+  "ind": "siapa",
+  "eng": "whom",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A004W016P32720",
+  "ind": "Dia kehendaki",
+  "eng": "He wills",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A004W017P32721",
+  "ind": "dan Dia",
+  "eng": "And He",
+  "amil": "S014A004W016P32720",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti; i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A004W018P32722",
+  "ind": "Maha Perkasa",
+  "eng": "(is) the All-Mighty",
+  "amil": "S014A004W017P32721",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A004W019P32723",
+  "ind": "Maha Bijaksana",
+  "eng": "the All-Wise",
+  "amil": "S014A004W018P32722",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A005W002P32725",
+  "ind": "dan sesungguhnya Kami telah mengutus",
+  "eng": "And verily We sent",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung وَلَقَدْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A005W003P32726",
+  "ind": "Musa",
+  "eng": "Musa",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "nama diri: periksa mamnu' min as-sharf (daun atau kotak)",
+  "needs_review": true
+ },
+ {
+  "id": "S014A005W004P32727",
+  "ind": "dengan ayat-ayat Kami",
+  "eng": "with Our Signs",
+  "amil": "S014A005W004P32727",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A005W006P32729",
+  "ind": "agar keluarkanlah",
+  "eng": "that Bring out",
+  "amil": null,
+  "irab": "fi'il amr: perintah",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "awalan gabung أَنْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A005W007P32730",
+  "ind": "kaummu",
+  "eng": "your people",
+  "amil": "S014A005W006P32729",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A005W009P32732",
+  "ind": "dari kegelapan",
+  "eng": "from the darkness[es]",
+  "amil": "S014A005W009P32732",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِنَ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A005W011P32734",
+  "ind": "kepada cahaya terang",
+  "eng": "to the light",
+  "amil": "S014A005W011P32734",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung إِلَى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A005W012P32735",
+  "ind": "dan ingatkanlah mereka",
+  "eng": "And remind them",
+  "amil": "S014A005W011P32734",
+  "irab": "fi'il amr: perintah",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A005W013P32736",
+  "ind": "dengan hari-hari",
+  "eng": "of the days",
+  "amil": "S014A005W013P32736",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A005W014P32737",
+  "ind": "Allah",
+  "eng": "Allah",
+  "amil": null,
+  "irab": "majrur: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A005W017P32740",
+  "ind": "sesungguhnya pada itu",
+  "eng": "indeed in that",
+  "amil": "S014A005W017P32740",
+  "irab": "mabni: isyarah",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; isyarah tanpa tag kasus: warna bergantung mahall; awalan gabung إِنَّ فِى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A005W018P32741",
+  "ind": "sungguh tanda-tanda",
+  "eng": "surely (are) the signs",
+  "amil": "S014A005W017P32740",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti; tanda/harakat beda dengan Tanzil: cek naskah",
+  "needs_review": true
+ },
+ {
+  "id": "S014A005W019P32742",
+  "ind": "bagi tiap-tiap",
+  "eng": "for everyone",
+  "amil": "S014A005W019P32742",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A005W020P32743",
+  "ind": "orang yang sabar",
+  "eng": "patient",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A005W021P32744",
+  "ind": "yang banyak bersyukur",
+  "eng": "and thankful",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A006W001P32745",
+  "ind": "dan ketika",
+  "eng": "And when",
+  "amil": null,
+  "irab": "mabni: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A006W002P32746",
+  "ind": "berkata",
+  "eng": "said",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A006W003P32747",
+  "ind": "Musa",
+  "eng": "Musa",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "nama diri: periksa mamnu' min as-sharf (daun atau kotak)",
+  "needs_review": true
+ },
+ {
+  "id": "S014A006W004P32748",
+  "ind": "kepada kaumnya",
+  "eng": "to his people",
+  "amil": "S014A006W004P32748",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A006W005P32749",
+  "ind": "ingatlah",
+  "eng": "Remember",
+  "amil": null,
+  "irab": "fi'il amr: perintah",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A006W006P32750",
+  "ind": "nikmat",
+  "eng": "(the) Favor of Allah",
+  "amil": "S014A006W005P32749",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A006W007P32751",
+  "ind": "Allah",
+  "eng": "Allah",
+  "amil": null,
+  "irab": "majrur: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A006W009P32753",
+  "ind": "atas kalian ketika",
+  "eng": "upon you when",
+  "amil": "S014A006W009P32753",
+  "irab": "mabni: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall; awalan gabung عَلَيْكُمْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A006W010P32754",
+  "ind": "Dia menyelamatkan kamu",
+  "eng": "He saved you",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A006W012P32756",
+  "ind": "dari keluarga/pengikut",
+  "eng": "from (the) people",
+  "amil": "S014A006W012P32756",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِّنْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A006W013P32757",
+  "ind": "Fir'aun",
+  "eng": "(of) Firaun",
+  "amil": null,
+  "irab": "manshub: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "nama diri: periksa mamnu' min as-sharf (daun atau kotak)",
+  "needs_review": true
+ },
+ {
+  "id": "S014A006W014P32758",
+  "ind": "mereka menimpakan kalian",
+  "eng": "they were afflicting you",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A006W015P32759",
+  "ind": "seburuk-buruk",
+  "eng": "(with) evil",
+  "amil": "S014A006W014P32758",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A006W016P32760",
+  "ind": "siksaan",
+  "eng": "torment",
+  "amil": "S014A006W015P32759",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A006W017P32761",
+  "ind": "dan mereka menyembelih",
+  "eng": "and were slaughtering",
+  "amil": "S014A006W016P32760",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A006W018P32762",
+  "ind": "anak-anak laki-laki kalian",
+  "eng": "your sons",
+  "amil": "S014A006W017P32761",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A006W019P32763",
+  "ind": "dan mereka membiarkan hidup",
+  "eng": "and letting live",
+  "amil": "S014A006W018P32762",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A006W020P32764",
+  "ind": "anak-anak perempuanmu",
+  "eng": "your women",
+  "amil": "S014A006W019P32763",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A006W022P32766",
+  "ind": "dan pada yang demikian itu",
+  "eng": "And in that",
+  "amil": "S014A006W022P32766",
+  "irab": "mabni: isyarah",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; isyarah tanpa tag kasus: warna bergantung mahall; awalan gabung وَفِى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A006W023P32767",
+  "ind": "cobaan",
+  "eng": "(was) a trial",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A006W025P32769",
+  "ind": "dari Tuhan kalian",
+  "eng": "from your Lord",
+  "amil": "S014A006W025P32769",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِّن: cek terjemah keseluruhan frase; terjemah lama مِّن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A006W026P32770",
+  "ind": "yang besar",
+  "eng": "great",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A007W001P32771",
+  "ind": "ketika",
+  "eng": "And when",
+  "amil": null,
+  "irab": "mabni: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A007W002P32772",
+  "ind": "memaklumkan",
+  "eng": "proclaimed",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A007W003P32773",
+  "ind": "Tuhan kalian",
+  "eng": "your Lord",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A007W005P32775",
+  "ind": "sesungguhnya jika kamu bersyukur",
+  "eng": "If you are thankful",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung لَئِن: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A007W006P32776",
+  "ind": "pasti Aku akan menambahkan kepadamu",
+  "eng": "surely I will increase you",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "kepingan EMPH bukan dhamir: pecahan belum diatur",
+  "needs_review": true
+ },
+ {
+  "id": "S014A007W008P32778",
+  "ind": "dan sesungguhnya jika kamu mengingkari",
+  "eng": "but if you are ungrateful",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung وَلَئِن: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A007W010P32780",
+  "ind": "sesungguhnya azabKu",
+  "eng": "indeed My punishment",
+  "amil": "S014A007W010P32780",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung إِنَّ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A007W011P32781",
+  "ind": "sungguh sangat keras/pedih",
+  "eng": "(is) surely severe",
+  "amil": "S014A007W010P32780",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A008W001P32782",
+  "ind": "dan berkata",
+  "eng": "And said",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A008W002P32783",
+  "ind": "Musa",
+  "eng": "Musa",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "nama diri: periksa mamnu' min as-sharf (daun atau kotak)",
+  "needs_review": true
+ },
+ {
+  "id": "S014A008W004P32785",
+  "ind": "jika kamu  mengingkari",
+  "eng": "If you disbelieve",
+  "amil": "S014A008W004P32785",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "awalan gabung إِن: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A008W005P32786",
+  "ind": "kamu",
+  "eng": "you",
+  "amil": null,
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A008W006P32787",
+  "ind": "dan orang",
+  "eng": "and whoever",
+  "amil": "S014A008W005P32786",
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti; i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A008W008P32789",
+  "ind": "di bumi",
+  "eng": "(is) in the earth",
+  "amil": "S014A008W008P32789",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung فِى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A008W009P32790",
+  "ind": "semuanya",
+  "eng": "all",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A008W011P32792",
+  "ind": "maka sesungguhnya Allah",
+  "eng": "then indeed Allah",
+  "amil": "S014A008W011P32792",
+  "irab": "manshub: nama diri",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "awalan gabung فَإِنَّ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A008W012P32793",
+  "ind": "Maha Kaya",
+  "eng": "certainly (is) Free of need",
+  "amil": "S014A008W011P32792",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A008W013P32794",
+  "ind": "Maha Tetap",
+  "eng": "Praiseworthy",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A009W002P32796",
+  "ind": "apakah tidak/belum datang kepadamu",
+  "eng": "Has not come to you",
+  "amil": "S014A009W002P32796",
+  "irab": "majzum: fi'il mudhari'",
+  "circle": "merah",
+  "circles": [
+   "merah"
+  ],
+  "catatan": "awalan gabung أَلَمْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A009W003P32797",
+  "ind": "berita",
+  "eng": "(the) news",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A009W004P32798",
+  "ind": "orang-orang yang",
+  "eng": "those who",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A009W006P32800",
+  "ind": "dari sebelum kalian",
+  "eng": "(were) before you",
+  "amil": "S014A009W006P32800",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِن: cek terjemah keseluruhan frase; terjemah lama مِن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A009W007P32801",
+  "ind": "kaum",
+  "eng": "the people",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A009W008P32802",
+  "ind": "Nuh",
+  "eng": "of Nuh",
+  "amil": null,
+  "irab": "majrur: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "nama diri: periksa mamnu' min as-sharf (daun atau kotak)",
+  "needs_review": true
+ },
+ {
+  "id": "S014A009W009P32803",
+  "ind": "dan 'Ad",
+  "eng": "and Aad",
+  "amil": "S014A009W008P32802",
+  "irab": "majrur: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti; nama diri: periksa mamnu' min as-sharf (daun atau kotak)",
+  "needs_review": true
+ },
+ {
+  "id": "S014A009W010P32804",
+  "ind": "dan Samud",
+  "eng": "and Thamud",
+  "amil": "S014A009W009P32803",
+  "irab": "majrur: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A009W011P32805",
+  "ind": "Dan orang-orang yang",
+  "eng": "And those who",
+  "amil": "S014A009W010P32804",
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti; i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A009W013P32807",
+  "ind": "dari sesudah mereka",
+  "eng": "(were) after them",
+  "amil": "S014A009W013P32807",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِنۢ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A009W015P32809",
+  "ind": "tidak mengetahui mereka",
+  "eng": "None knows them",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung لَا: cek terjemah keseluruhan frase; terjemah lama لَا: Tidak ada / No; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A009W017P32811",
+  "ind": "selain Allah",
+  "eng": "except Allah",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung إِلَّا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A009W018P32812",
+  "ind": "telah datang kepada mereka",
+  "eng": "Came to them",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A009W019P32813",
+  "ind": "Rasul-Rasul mereka",
+  "eng": "their Messengers",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A009W020P32814",
+  "ind": "dengan bukti-bukti nyata",
+  "eng": "with clear proofs",
+  "amil": "S014A009W020P32814",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A009W021P32815",
+  "ind": "lalu mereka menutupkan",
+  "eng": "but they returned",
+  "amil": "S014A009W020P32814",
+  "irab": "fi'il madhi",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A009W022P32816",
+  "ind": "tangan mereka",
+  "eng": "their hands",
+  "amil": "S014A009W021P32815",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A009W024P32818",
+  "ind": "ke dalam mulut mereka",
+  "eng": "in their mouths",
+  "amil": "S014A009W024P32818",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung فِىٓ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A009W025P32819",
+  "ind": "dan mereka berkata",
+  "eng": "and they said",
+  "amil": "S014A009W024P32818",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A009W027P32821",
+  "ind": "sesungguhnya kami mengingkari",
+  "eng": "indeed we disbelieve",
+  "amil": "S014A009W027P32821",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung إِنَّا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A009W028P32822",
+  "ind": "Kepada apa yang",
+  "eng": "in what",
+  "amil": "S014A009W028P32822",
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A009W029P32823",
+  "ind": "kamu disuruh/diutus",
+  "eng": "you have been sent",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A009W030P32824",
+  "ind": "dengannya",
+  "eng": "with [it]",
+  "amil": "S014A009W030P32824",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A009W033P32827",
+  "ind": "dan sesungguhnya kami sungguh dalam keragu-raguan",
+  "eng": "and indeed, we (are) surely in doubt",
+  "amil": "S014A009W033P32827",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung وَإِنَّا لَفِى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A009W034P32828",
+  "ind": "terhadap apa",
+  "eng": "about what",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; kata majemuk (2 stem) tidak diatur panduan; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A009W035P32829",
+  "ind": "kamu menyeru kami",
+  "eng": "you invite us",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A009W037P32831",
+  "ind": "kepadanya menggelisahkan",
+  "eng": "to it suspicious",
+  "amil": "S014A009W037P32831",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung إِلَيْهِ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A010W001P32832",
+  "ind": "berkata",
+  "eng": "Said",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A010W002P32833",
+  "ind": "Rasul-Rasul mereka",
+  "eng": "their Messengers",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A010W004P32835",
+  "ind": "Allah",
+  "eng": "Allah",
+  "amil": "S014A010W004P32835",
+  "irab": "majrur: nama diri",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung أَفِى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A010W005P32836",
+  "ind": "keragu-raguan",
+  "eng": "any doubt",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A010W006P32837",
+  "ind": "Pencipta",
+  "eng": "(the) Creator",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A010W007P32838",
+  "ind": "langit(jamak)",
+  "eng": "(of) the heavens",
+  "amil": "S014A010W006P32837",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A010W008P32839",
+  "ind": "dan bumi",
+  "eng": "and the earth",
+  "amil": "S014A010W007P32838",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A010W009P32840",
+  "ind": "Dia menyeru kamu",
+  "eng": "He invites you",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A010W010P32841",
+  "ind": "untuk memberi ampunan",
+  "eng": "so that He may forgive",
+  "amil": "S014A010W010P32841",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A010W011P32842",
+  "ind": "bagi kalian",
+  "eng": "for you",
+  "amil": "S014A010W011P32842",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A010W013P32844",
+  "ind": "dari dosa-dosamu",
+  "eng": "[of] your sins",
+  "amil": "S014A010W013P32844",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِّن: cek terjemah keseluruhan frase; terjemah lama مِّن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A010W014P32845",
+  "ind": "dan Dia menangguhkan kamu",
+  "eng": "and give you respite",
+  "amil": "S014A010W013P32844",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A010W016P32847",
+  "ind": "sampai waktu",
+  "eng": "for a term",
+  "amil": "S014A010W016P32847",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung إِلَىٰٓ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A010W017P32848",
+  "ind": "ditentukan",
+  "eng": "appointed",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A010W018P32849",
+  "ind": "mereka berkata",
+  "eng": "They said",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A010W020P32851",
+  "ind": "tidak lain kamu",
+  "eng": "Not you",
+  "amil": null,
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; awalan gabung إِنْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A010W022P32853",
+  "ind": "hanyalah manusia",
+  "eng": "(are) but a human",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung إِلَّا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A010W023P32854",
+  "ind": "seperti kami",
+  "eng": "like us",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A010W024P32855",
+  "ind": "kamu menghendaki",
+  "eng": "you wish",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A010W026P32857",
+  "ind": "akan kamu menghalang-halangi kami",
+  "eng": "to hinder us",
+  "amil": "S014A010W026P32857",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "awalan gabung أَن: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A010W027P32858",
+  "ind": "dari apa",
+  "eng": "from what",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; kata majemuk (2 stem) tidak diatur panduan; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A010W028P32859",
+  "ind": "adalah",
+  "eng": "used to",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A010W029P32860",
+  "ind": "menyembah",
+  "eng": "worship",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A010W030P32861",
+  "ind": "nenek moyang kami",
+  "eng": "our forefathers",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A010W031P32862",
+  "ind": "karena itu datangkan kepada kami",
+  "eng": "So bring us",
+  "amil": "S014A010W030P32861",
+  "irab": "fi'il amr: perintah",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A010W032P32863",
+  "ind": "dengan bukti",
+  "eng": "an authority",
+  "amil": "S014A010W032P32863",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A010W033P32864",
+  "ind": "yang nyata",
+  "eng": "clear",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A011W001P32865",
+  "ind": "berkata",
+  "eng": "Said",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A011W002P32866",
+  "ind": "kepada mereka",
+  "eng": "to them",
+  "amil": "S014A011W002P32866",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A011W003P32867",
+  "ind": "Rasul-Rasul  mereka",
+  "eng": "their Messengers",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A011W005P32869",
+  "ind": "jika kami",
+  "eng": "Not we (are)",
+  "amil": null,
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; awalan gabung إِن: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A011W007P32871",
+  "ind": "hanyalah manusia",
+  "eng": "but a human",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung إِلَّا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A011W008P32872",
+  "ind": "seperti kamu",
+  "eng": "like you",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A011W010P32874",
+  "ind": "akan tetapi Allah",
+  "eng": "but Allah",
+  "amil": "S014A011W010P32874",
+  "irab": "manshub: nama diri",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "awalan gabung وَلَٰكِنَّ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A011W011P32875",
+  "ind": "memberi karunia atas/kepada",
+  "eng": "bestows His Grace on",
+  "amil": "S014A011W011P32875",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "frasa gabung عَلَىٰ: cek terjemah keseluruhan frase; terjemah lama عَلَىٰ: Di atas / upon; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A011W013P32877",
+  "ind": "siapa",
+  "eng": "whom",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A011W014P32878",
+  "ind": "Dia kehendaki",
+  "eng": "He wills",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A011W016P32880",
+  "ind": "dari/diantara hamba-hambaNya",
+  "eng": "of His slaves",
+  "amil": "S014A011W016P32880",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِنْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A011W018P32882",
+  "ind": "dan tidaklah adalah",
+  "eng": "And not is",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung وَمَا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A011W019P32883",
+  "ind": "bagi kami",
+  "eng": "for us",
+  "amil": "S014A011W019P32883",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A011W021P32885",
+  "ind": "akan mendatangkan kepadamu",
+  "eng": "that we bring you",
+  "amil": "S014A011W021P32885",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "awalan gabung أَن: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A011W022P32886",
+  "ind": "dengan bukti",
+  "eng": "an authority",
+  "amil": "S014A011W022P32886",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A011W024P32888",
+  "ind": "melainkan dengan izin",
+  "eng": "except by the permission of Allah",
+  "amil": "S014A011W024P32888",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung إِلَّا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A011W025P32889",
+  "ind": "Allah",
+  "eng": "Allah",
+  "amil": null,
+  "irab": "majrur: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A011W027P32891",
+  "ind": "Allah",
+  "eng": "Allah",
+  "amil": "S014A011W027P32891",
+  "irab": "majrur: nama diri",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung وَعَلَى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A011W028P32892",
+  "ind": "maka hendaknya bertawakkal",
+  "eng": "so let put (their) trust",
+  "amil": "S014A011W028P32892",
+  "irab": "majzum: fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A011W029P32893",
+  "ind": "orang-orang yang beriman",
+  "eng": "the believers",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A012W001P32894",
+  "ind": "dan mengapa",
+  "eng": "And what",
+  "amil": null,
+  "irab": "mabni: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A012W002P32895",
+  "ind": "kami",
+  "eng": "(is) for us",
+  "amil": "S014A012W002P32895",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A012W004P32897",
+  "ind": "tidak akan kami bertawakkal",
+  "eng": "that not we put our trust",
+  "amil": "S014A012W004P32897",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "kata majemuk (2 stem) tidak diatur panduan; awalan gabung أَلَّا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A012W006P32899",
+  "ind": "Allah",
+  "eng": "Allah",
+  "amil": "S014A012W006P32899",
+  "irab": "majrur: nama diri",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung عَلَى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A012W008P32901",
+  "ind": "dan/padahal sesungguhnya Dia telah memberi petunjuk",
+  "eng": "while certainly He has guided us",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "awalan gabung وَقَدْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A012W009P32902",
+  "ind": "jalan kami",
+  "eng": "to our ways",
+  "amil": "S014A012W008P32901",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A012W010P32903",
+  "ind": "dan sungguh kami akan bersabar atas",
+  "eng": "And surely we will bear with patience on",
+  "amil": "S014A012W010P32903",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "kepingan EMPH bukan dhamir: pecahan belum diatur; frasa gabung عَلَىٰ: cek terjemah keseluruhan frase; terjemah lama عَلَىٰ: Di atas / upon; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A012W012P32905",
+  "ind": "apa",
+  "eng": "what",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A012W013P32906",
+  "ind": "kamu menyakiti kami",
+  "eng": "harm you may cause us",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A012W015P32908",
+  "ind": "Allah",
+  "eng": "Allah",
+  "amil": "S014A012W015P32908",
+  "irab": "majrur: nama diri",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung وَعَلَى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A012W016P32909",
+  "ind": "hendaknya bertawakkal/berserah diri",
+  "eng": "so let put (their) trust",
+  "amil": "S014A012W016P32909",
+  "irab": "majzum: fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A012W017P32910",
+  "ind": "orang-orang yang bertawakkal",
+  "eng": "the ones who put (their) trust",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A013W001P32911",
+  "ind": "dan berkata",
+  "eng": "And said",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A013W002P32912",
+  "ind": "orang-orang yang",
+  "eng": "those who",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A013W003P32913",
+  "ind": "kafir/ingkar",
+  "eng": "disbelieved",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A013W004P32914",
+  "ind": "kepada Rasul-Rasul mereka",
+  "eng": "to their Messengers",
+  "amil": "S014A013W004P32914",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A013W005P32915",
+  "ind": "sungguh kami akan mengusir kamu",
+  "eng": "Surely we will drive you out",
+  "amil": "S014A013W004P32914",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti; kepingan EMPH bukan dhamir: pecahan belum diatur",
+  "needs_review": true
+ },
+ {
+  "id": "S014A013W007P32917",
+  "ind": "dari bumi/negeri kami",
+  "eng": "of our land",
+  "amil": "S014A013W007P32917",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِّنْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A013W009P32919",
+  "ind": "atau kamu akan kembali",
+  "eng": "or surely you should return",
+  "amil": "S014A013W007P32917",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti; kepingan EMPH bukan dhamir: pecahan belum diatur; awalan gabung أَوْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A013W011P32921",
+  "ind": "dalam/pada agama kami",
+  "eng": "to our religion",
+  "amil": "S014A013W011P32921",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung فِى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A013W012P32922",
+  "ind": "maka wahyukan kepada mereka",
+  "eng": "So inspired to them",
+  "amil": "S014A013W012P32922",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "frasa gabung إِلَيْهِمْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A013W014P32924",
+  "ind": "Tuhan mereka",
+  "eng": "their Lord",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A013W015P32925",
+  "ind": "sungguh Kami akan membinasakan",
+  "eng": "We will surely destroy",
+  "amil": "S014A013W014P32924",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "pengikut: cek amil yang diikuti; kepingan EMPH bukan dhamir: pecahan belum diatur",
+  "needs_review": true
+ },
+ {
+  "id": "S014A013W016P32926",
+  "ind": "orang-orang yang zalim",
+  "eng": "the wrongdoers",
+  "amil": "S014A013W015P32925",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A014W001P32927",
+  "ind": "dan sungguh Kami akan menempatkan kamu",
+  "eng": "And surely We will make you dwell",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "kepingan EMPH bukan dhamir: pecahan belum diatur",
+  "needs_review": true
+ },
+ {
+  "id": "S014A014W002P32928",
+  "ind": "bumi/negeri",
+  "eng": "(in) the land",
+  "amil": "S014A014W001P32927",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A014W004P32930",
+  "ind": "dari sesudah mereka",
+  "eng": "after them",
+  "amil": "S014A014W004P32930",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِنۢ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A014W005P32931",
+  "ind": "Kitab ini",
+  "eng": "That Book",
+  "amil": null,
+  "irab": "mabni: isyarah",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; isyarah tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A014W006P32932",
+  "ind": "bagi orang",
+  "eng": "(is) for whoever",
+  "amil": "S014A014W006P32932",
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A014W007P32933",
+  "ind": "takut",
+  "eng": "fears",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A014W008P32934",
+  "ind": "hadiratKu",
+  "eng": "standing before Me",
+  "amil": "S014A014W007P32933",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A014W009P32935",
+  "ind": "dan takut",
+  "eng": "and fears",
+  "amil": "S014A014W008P32934",
+  "irab": "fi'il madhi",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A014W010P32936",
+  "ind": "ancamanKu",
+  "eng": "My Threat",
+  "amil": "S014A014W009P32935",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A015W001P32937",
+  "ind": "dan mereka mohon kemenangan",
+  "eng": "And they sought victory",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A015W002P32938",
+  "ind": "dan binasalah",
+  "eng": "and disappointed",
+  "amil": "S014A015W001P32937",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A015W003P32939",
+  "ind": "semua",
+  "eng": "every",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A015W004P32940",
+  "ind": "orang yang sewenang-wenang",
+  "eng": "tyrant",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A015W005P32941",
+  "ind": "keras kepala",
+  "eng": "obstinate",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A016W002P32943",
+  "ind": "di belakangnya",
+  "eng": "behind him",
+  "amil": "S014A016W002P32943",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِّن: cek terjemah keseluruhan frase; terjemah lama مِّن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A016W003P32944",
+  "ind": "jahanam",
+  "eng": "(is) Hell",
+  "amil": null,
+  "irab": "marfu': nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "nama diri: periksa mamnu' min as-sharf (daun atau kotak)",
+  "needs_review": true
+ },
+ {
+  "id": "S014A016W004P32945",
+  "ind": "dan dia akan diberi minum",
+  "eng": "and he will be made to drink",
+  "amil": "S014A016W003P32944",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A016W006P32947",
+  "ind": "dari/dengan air",
+  "eng": "of water",
+  "amil": "S014A016W006P32947",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِن: cek terjemah keseluruhan frase; terjemah lama مِن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A016W007P32948",
+  "ind": "nanah",
+  "eng": "purulent",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A017W001P32949",
+  "ind": "dia menghirupnya",
+  "eng": "He will sip it",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A017W003P32951",
+  "ind": "dan tidak hampir",
+  "eng": "but not he will be near",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung وَلَا: cek terjemah keseluruhan frase; terjemah lama وَلَا: dan bukan / and not; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A017W004P32952",
+  "ind": "dia menelannya",
+  "eng": "(to) swallowing it",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A017W005P32953",
+  "ind": "dan datang kepadanya",
+  "eng": "And will come to him",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A017W006P32954",
+  "ind": "maut/kematian",
+  "eng": "the death",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A017W008P32956",
+  "ind": "dari segenap",
+  "eng": "from every",
+  "amil": "S014A017W008P32956",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِن: cek terjemah keseluruhan frase; terjemah lama مِن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A017W009P32957",
+  "ind": "tempat/penjuru",
+  "eng": "side",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A017W011P32959",
+  "ind": "dan tidaklah dia",
+  "eng": "but not he",
+  "amil": null,
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; awalan gabung وَمَا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A017W012P32960",
+  "ind": "dengan yang mati",
+  "eng": "will die",
+  "amil": "S014A017W012P32960",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A017W014P32962",
+  "ind": "dan dari belakangnya",
+  "eng": "And ahead of him",
+  "amil": "S014A017W014P32962",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung وَمِن: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A017W015P32963",
+  "ind": "azab",
+  "eng": "(is) a punishment",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A017W016P32964",
+  "ind": "keras/berat",
+  "eng": "harsh",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A018W001P32965",
+  "ind": "perumpamaan",
+  "eng": "(The) example",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A018W002P32966",
+  "ind": "orang-orang yang",
+  "eng": "those who",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A018W003P32967",
+  "ind": "kafir/ingkar",
+  "eng": "disbelieve",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A018W004P32968",
+  "ind": "dengan/kepada Tuhan mereka",
+  "eng": "in their Lord",
+  "amil": "S014A018W004P32968",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A018W005P32969",
+  "ind": "amalan-amalan mereka",
+  "eng": "their deeds",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A018W006P32970",
+  "ind": "seperti abu",
+  "eng": "(are) like ashes",
+  "amil": "S014A018W006P32970",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A018W007P32971",
+  "ind": "meniup keras",
+  "eng": "blows furiously",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A018W008P32972",
+  "ind": "dengannya",
+  "eng": "on it",
+  "amil": "S014A018W008P32972",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A018W009P32973",
+  "ind": "angin",
+  "eng": "the wind",
+  "amil": "S014A018W008P32972",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A018W011P32975",
+  "ind": "pada hari",
+  "eng": "in a day",
+  "amil": "S014A018W011P32975",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung فِى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A018W012P32976",
+  "ind": "musim angin kencang",
+  "eng": "stormy",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A018W014P32978",
+  "ind": "tidak mereka dapat",
+  "eng": "No control (they have)",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung لَّا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A018W015P32979",
+  "ind": "dari pada",
+  "eng": "of what",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; kata majemuk (2 stem) tidak diatur panduan; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A018W016P32980",
+  "ind": "mereka usahakan",
+  "eng": "they have earned",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A018W018P32982",
+  "ind": "atas sesuatu/sedikitpun",
+  "eng": "on anything",
+  "amil": "S014A018W018P32982",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung عَلَىٰ: cek terjemah keseluruhan frase; terjemah lama عَلَىٰ: Di atas / upon; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A018W019P32983",
+  "ind": "Kitab ini",
+  "eng": "That Book",
+  "amil": null,
+  "irab": "mabni: isyarah",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; isyarah tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A018W020P32984",
+  "ind": "dia/adalah",
+  "eng": "[it]",
+  "amil": null,
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A018W021P32985",
+  "ind": "kesesatan",
+  "eng": "(is) the straying",
+  "amil": "S014A018W020P32984",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A018W022P32986",
+  "ind": "yang jauh",
+  "eng": "far",
+  "amil": "S014A018W021P32985",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A019W002P32988",
+  "ind": "tidakkah kamu perhatikan",
+  "eng": "Do not you see",
+  "amil": "S014A019W002P32988",
+  "irab": "majzum: fi'il mudhari'",
+  "circle": "merah",
+  "circles": [
+   "merah"
+  ],
+  "catatan": "awalan gabung أَلَمْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A019W004P32990",
+  "ind": "bahwa sesungguhnya Allah",
+  "eng": "that Allah",
+  "amil": "S014A019W004P32990",
+  "irab": "manshub: nama diri",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "awalan gabung أَنَّ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A019W005P32991",
+  "ind": "menciptakan",
+  "eng": "created",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A019W006P32992",
+  "ind": "langit(jamak)",
+  "eng": "the heavens",
+  "amil": "S014A019W005P32991",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A019W007P32993",
+  "ind": "dan bumi",
+  "eng": "and the earth",
+  "amil": "S014A019W006P32992",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A019W008P32994",
+  "ind": "dengan benar",
+  "eng": "in truth",
+  "amil": "S014A019W008P32994",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A019W010P32996",
+  "ind": "jika Dia  menghendaki",
+  "eng": "If He wills",
+  "amil": "S014A019W010P32996",
+  "irab": "majzum: fi'il mudhari'",
+  "circle": "merah",
+  "circles": [
+   "merah"
+  ],
+  "catatan": "awalan gabung إِن: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A019W011P32997",
+  "ind": "Dia menghilangkan/membinasakan kamu",
+  "eng": "He can remove you",
+  "amil": "S014A019W010P32996",
+  "irab": "majzum: fi'il mudhari'",
+  "circle": "merah",
+  "circles": [
+   "merah"
+  ],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A019W012P32998",
+  "ind": "dan dia mendatangkan/mengganti",
+  "eng": "and bring",
+  "amil": "S014A019W011P32997",
+  "irab": "majzum: fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A019W013P32999",
+  "ind": "dengan makhluk",
+  "eng": "a creation",
+  "amil": "S014A019W013P32999",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A019W014P33000",
+  "ind": "yang baru",
+  "eng": "new",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A020W002P33002",
+  "ind": "dan itu bukan",
+  "eng": "and that is not",
+  "amil": null,
+  "irab": "mabni: isyarah",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; isyarah tanpa tag kasus: warna bergantung mahall; awalan gabung وَمَا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A020W004P33004",
+  "ind": "Allah",
+  "eng": "Allah",
+  "amil": "S014A020W004P33004",
+  "irab": "majrur: nama diri",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung عَلَى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A020W005P33005",
+  "ind": "dengan sukar/berat",
+  "eng": "great",
+  "amil": "S014A020W005P33005",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A021W001P33006",
+  "ind": "dan mereka menghadap/menampakkan",
+  "eng": "And they will come forth",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A021W002P33007",
+  "ind": "bagi Allah",
+  "eng": "to Allah",
+  "amil": "S014A021W002P33007",
+  "irab": "majrur: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A021W003P33008",
+  "ind": "semuanya",
+  "eng": "all together",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A021W004P33009",
+  "ind": "maka/lalu berkata",
+  "eng": "then will say",
+  "amil": "S014A021W003P33008",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A021W005P33010",
+  "ind": "orang-orang yang lemah",
+  "eng": "the weak",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A021W006P33011",
+  "ind": "kepada orang-orang yang",
+  "eng": "to those who",
+  "amil": "S014A021W006P33011",
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall; ٱلَّذِي setelah awalan: lam sebagai pill putih",
+  "needs_review": true
+ },
+ {
+  "id": "S014A021W007P33012",
+  "ind": "(mereka)sombong",
+  "eng": "were arrogant",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A021W009P33014",
+  "ind": "sesungguhnya kami adalah kami",
+  "eng": "Indeed we we were",
+  "amil": "S014A021W009P33014",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung إِنَّا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A021W010P33015",
+  "ind": "bagi kalian",
+  "eng": "your",
+  "amil": "S014A021W010P33015",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A021W011P33016",
+  "ind": "pengikut",
+  "eng": "followers",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A021W013P33018",
+  "ind": "maka apakah kamu",
+  "eng": "so can you (be)",
+  "amil": null,
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; awalan gabung فَهَلْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A021W014P33019",
+  "ind": "melepaskan",
+  "eng": "the one who avails",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A021W017P33022",
+  "ind": "dari kami dari azab",
+  "eng": "us from (the) punishment",
+  "amil": "S014A021W017P33022",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung عَنَّا مِنْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A021W018P33023",
+  "ind": "Allah",
+  "eng": "Allah",
+  "amil": null,
+  "irab": "majrur: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A021W020P33025",
+  "ind": "dari sesuatu/sedikitpun",
+  "eng": "anything",
+  "amil": "S014A021W020P33025",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِن: cek terjemah keseluruhan frase; terjemah lama مِن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A021W021P33026",
+  "ind": "mereka berkata/menjawab",
+  "eng": "They will say",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A021W023P33028",
+  "ind": "seandainya memberi petunjuk kepada kami",
+  "eng": "If Allah had guided us",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung لَوْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A021W024P33029",
+  "ind": "Allah",
+  "eng": "Allah had guided us",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A021W025P33030",
+  "ind": "niscaya kami dapat memberi petunjuk padamu",
+  "eng": "surely we would have guided you",
+  "amil": "S014A021W024P33029",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A021W026P33031",
+  "ind": "sama saja",
+  "eng": "(It is) same",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A021W028P33033",
+  "ind": "atas/bagi kami kami mengeluh",
+  "eng": "for us whether we show intolerance",
+  "amil": "S014A021W028P33033",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung عَلَيْنَآ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A021W030P33035",
+  "ind": "atau kami bersabar",
+  "eng": "or we are patient",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung أَمْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A021W032P33037",
+  "ind": "tidak ada bagi kami",
+  "eng": "not (is) for us",
+  "amil": "S014A021W032P33037",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; awalan gabung مَا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A021W034P33039",
+  "ind": "dari tempat berlari",
+  "eng": "any place of escape",
+  "amil": "S014A021W034P33039",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِن: cek terjemah keseluruhan frase; terjemah lama مِن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W001P33040",
+  "ind": "dan berkata",
+  "eng": "And will say",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A022W002P33041",
+  "ind": "syaitan",
+  "eng": "the Shaitaan",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "nama diri: periksa mamnu' min as-sharf (daun atau kotak)",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W003P33042",
+  "ind": "tatkala",
+  "eng": "when",
+  "amil": null,
+  "irab": "mabni: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W004P33043",
+  "ind": "diputuskan",
+  "eng": "has been decided",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A022W005P33044",
+  "ind": "perkata/hukuman",
+  "eng": "the matter",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A022W007P33046",
+  "ind": "sesungguhnya Allah",
+  "eng": "Indeed Allah",
+  "amil": "S014A022W007P33046",
+  "irab": "manshub: nama diri",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "awalan gabung إِنَّ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W008P33047",
+  "ind": "telah menjanjikan kepadamu",
+  "eng": "promised you",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A022W009P33048",
+  "ind": "janji",
+  "eng": "a promise",
+  "amil": "S014A022W008P33047",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A022W010P33049",
+  "ind": "benar",
+  "eng": "(of) truth",
+  "amil": "S014A022W009P33048",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W011P33050",
+  "ind": "dan aku menjanjikan kepadamu",
+  "eng": "And I promised you",
+  "amil": "S014A022W010P33049",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W012P33051",
+  "ind": "lalu Aku menyalahi kepadamu",
+  "eng": "but I betrayed you",
+  "amil": "S014A022W011P33050",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W014P33053",
+  "ind": "dan tidak ada",
+  "eng": "But not I had",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung وَمَا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W015P33054",
+  "ind": "bagiku",
+  "eng": "I had",
+  "amil": "S014A022W015P33054",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W018P33057",
+  "ind": "atas kalian dari kekuasaan",
+  "eng": "over you any authority",
+  "amil": "S014A022W018P33057",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung عَلَيْكُم مِّن: cek terjemah keseluruhan frase; terjemah lama مِّن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W021P33060",
+  "ind": "melainkan akan aku menyeru kamu",
+  "eng": "except that I invited you",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung إِلَّآ أَن: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W022P33061",
+  "ind": "lalu kamu memperkenankan",
+  "eng": "and you responded",
+  "amil": "S014A022W021P33060",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W023P33062",
+  "ind": "bagiku",
+  "eng": "to me",
+  "amil": "S014A022W023P33062",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W025P33064",
+  "ind": "maka jangan kamu mencela aku",
+  "eng": "So (do) not blame me",
+  "amil": "S014A022W025P33064",
+  "irab": "majzum: fi'il mudhari'",
+  "circle": "merah",
+  "circles": [
+   "merah"
+  ],
+  "catatan": "awalan gabung فَلَا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W026P33065",
+  "ind": "dan celalah",
+  "eng": "but blame",
+  "amil": "S014A022W025P33064",
+  "irab": "fi'il amr: perintah",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W027P33066",
+  "ind": "diri kalian sendiri",
+  "eng": "yourselves",
+  "amil": "S014A022W026P33065",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A022W029P33068",
+  "ind": "tidaklah aku",
+  "eng": "Not (can) I",
+  "amil": null,
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; awalan gabung مَّآ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W030P33069",
+  "ind": "dengan menolong kamu",
+  "eng": "(be) your helper",
+  "amil": "S014A022W030P33069",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "dhamir setelah isim fa'il/mashdar: mudhaf ilaih atau maf'ul?",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W032P33071",
+  "ind": "tidaklah kamu",
+  "eng": "and not you (can)",
+  "amil": null,
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; awalan gabung وَمَآ: cek terjemah keseluruhan frase; terjemah lama وَمَآ: Dan apa yang / and what; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W033P33072",
+  "ind": "dengan menolong aku",
+  "eng": "(be) my helper",
+  "amil": "S014A022W033P33072",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A022W035P33074",
+  "ind": "sesungguhnya aku mengingkari",
+  "eng": "indeed I deny",
+  "amil": "S014A022W035P33074",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung إِنِّى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W036P33075",
+  "ind": "Kepada apa yang",
+  "eng": "in what",
+  "amil": "S014A022W036P33075",
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W037P33076",
+  "ind": "kamu mempersekutukanku",
+  "eng": "your association of me (with Allah)",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A022W039P33078",
+  "ind": "dari dahulu",
+  "eng": "before",
+  "amil": "S014A022W039P33078",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِن: cek terjemah keseluruhan frase; terjemah lama مِن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W041P33080",
+  "ind": "sesungguhnya orang-orang yang zalim",
+  "eng": "Indeed the wrongdoers",
+  "amil": "S014A022W041P33080",
+  "irab": "manshub: isim",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "awalan gabung إِنَّ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W042P33081",
+  "ind": "bagi mereka",
+  "eng": "for them",
+  "amil": "S014A022W042P33081",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A022W043P33082",
+  "ind": "azab/siksaan",
+  "eng": "(is) a punishment",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A022W044P33083",
+  "ind": "pedih",
+  "eng": "painful",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A023W001P33084",
+  "ind": "dan dimasukkan",
+  "eng": "And will be admitted",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A023W002P33085",
+  "ind": "orang-orang yang",
+  "eng": "those who",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A023W003P33086",
+  "ind": "(mereka)beriman",
+  "eng": "believed",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A023W004P33087",
+  "ind": "dan mereka beramal",
+  "eng": "and did",
+  "amil": "S014A023W003P33086",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A023W005P33088",
+  "ind": "kebajikan/saleh",
+  "eng": "righteous deeds",
+  "amil": "S014A023W004P33087",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A023W006P33089",
+  "ind": "sorga",
+  "eng": "(to) Gardens",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A023W007P33090",
+  "ind": "mengalir",
+  "eng": "flows",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A023W009P33092",
+  "ind": "dari bawahnya",
+  "eng": "from underneath it",
+  "amil": "S014A023W009P33092",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِن: cek terjemah keseluruhan frase; terjemah lama مِن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A023W010P33093",
+  "ind": "sungai-sungai",
+  "eng": "the rivers",
+  "amil": "S014A023W009P33092",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A023W011P33094",
+  "ind": "mereka kekal",
+  "eng": "(will) abide forever",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A023W013P33096",
+  "ind": "di dalamnya dengan ijin",
+  "eng": "in it by the permission",
+  "amil": "S014A023W013P33096",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung فِيهَا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A023W014P33097",
+  "ind": "Tuhan mereka",
+  "eng": "(of) their Lord",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A023W015P33098",
+  "ind": "penghormatan mereka",
+  "eng": "their greetings",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "dhamir setelah isim fa'il/mashdar: mudhaf ilaih atau maf'ul?",
+  "needs_review": true
+ },
+ {
+  "id": "S014A023W017P33100",
+  "ind": "didalamnya salam/sejahtera",
+  "eng": "therein (will be) peace",
+  "amil": "S014A023W017P33100",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung فِيهَا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A024W002P33102",
+  "ind": "tidakkah kamu perhatikan",
+  "eng": "Do not you see",
+  "amil": "S014A024W002P33102",
+  "irab": "majzum: fi'il mudhari'",
+  "circle": "merah",
+  "circles": [
+   "merah"
+  ],
+  "catatan": "awalan gabung أَلَمْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A024W003P33103",
+  "ind": "bagaimana",
+  "eng": "how",
+  "amil": null,
+  "irab": "mabni: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A024W004P33104",
+  "ind": "membuat",
+  "eng": "Allah sets forth",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A024W005P33105",
+  "ind": "Allah",
+  "eng": "Allah sets forth",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A024W006P33106",
+  "ind": "perumpamaan",
+  "eng": "the example",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A024W007P33107",
+  "ind": "kalimat",
+  "eng": "a word",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A024W008P33108",
+  "ind": "yang baik",
+  "eng": "good",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A024W009P33109",
+  "ind": "seperti pohon",
+  "eng": "(is) like a tree",
+  "amil": "S014A024W009P33109",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A024W010P33110",
+  "ind": "yang baik",
+  "eng": "good",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A024W011P33111",
+  "ind": "akarnya",
+  "eng": "its root",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A024W012P33112",
+  "ind": "kokoh",
+  "eng": "(is) firm",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A024W013P33113",
+  "ind": "dan cabangnya",
+  "eng": "and its branches",
+  "amil": "S014A024W012P33112",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A024W015P33115",
+  "ind": "di langit",
+  "eng": "(are) in the sky",
+  "amil": "S014A024W015P33115",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung فِى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A025W001P33116",
+  "ind": "(pohon itu)memberikan",
+  "eng": "Giving",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A025W002P33117",
+  "ind": "makanannya/buahnya",
+  "eng": "its fruit",
+  "amil": "S014A025W001P33116",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A025W003P33118",
+  "ind": "setiap",
+  "eng": "all",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A025W004P33119",
+  "ind": "masa/musim",
+  "eng": "time",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A025W005P33120",
+  "ind": "dengan ijin",
+  "eng": "by the permission",
+  "amil": "S014A025W005P33120",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A025W006P33121",
+  "ind": "Tuhannya",
+  "eng": "of its Lord",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A025W007P33122",
+  "ind": "dan membuat",
+  "eng": "And Allah sets forth",
+  "amil": "S014A025W006P33121",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A025W008P33123",
+  "ind": "Allah",
+  "eng": "And Allah sets forth",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A025W009P33124",
+  "ind": "perumpamaan-perumpamaan",
+  "eng": "the examples",
+  "amil": "S014A025W008P33123",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A025W010P33125",
+  "ind": "bagi manusia",
+  "eng": "for mankind",
+  "amil": "S014A025W010P33125",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A025W012P33127",
+  "ind": "agar mereka mengambil pelajaran",
+  "eng": "so that they may remember",
+  "amil": "S014A025W012P33127",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung لَعَلَّهُمْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A026W001P33128",
+  "ind": "dan perumpamaan",
+  "eng": "And (the) example",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A026W002P33129",
+  "ind": "kalimat",
+  "eng": "(of) a word",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A026W003P33130",
+  "ind": "jelek",
+  "eng": "evil",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A026W004P33131",
+  "ind": "seperti pohon",
+  "eng": "(is) like a tree",
+  "amil": "S014A026W004P33131",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A026W005P33132",
+  "ind": "jelek",
+  "eng": "evil",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A026W006P33133",
+  "ind": "dicabut",
+  "eng": "uprooted",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A026W008P33135",
+  "ind": "dari atas permukaan",
+  "eng": "from the surface",
+  "amil": "S014A026W008P33135",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِن: cek terjemah keseluruhan frase; terjemah lama مِن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A026W009P33136",
+  "ind": "bumi",
+  "eng": "(of) the earth",
+  "amil": "S014A026W008P33135",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A026W011P33138",
+  "ind": "tidak ada baginya",
+  "eng": "not for it",
+  "amil": "S014A026W011P33138",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; awalan gabung مَا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A026W013P33140",
+  "ind": "dari ketetapan/tegak",
+  "eng": "(is) any stability",
+  "amil": "S014A026W013P33140",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِن: cek terjemah keseluruhan frase; terjemah lama مِن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A027W001P33141",
+  "ind": "meneguhkan",
+  "eng": "Allah keeps firm",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A027W002P33142",
+  "ind": "Allah",
+  "eng": "Allah keeps firm",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A027W003P33143",
+  "ind": "orang-orang yang",
+  "eng": "those who",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A027W004P33144",
+  "ind": "beriman",
+  "eng": "believe",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A027W005P33145",
+  "ind": "dengan ucapan",
+  "eng": "with the firm word",
+  "amil": "S014A027W005P33145",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A027W006P33146",
+  "ind": "tetap teguh",
+  "eng": "with the firm word",
+  "amil": "S014A027W005P33145",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A027W008P33148",
+  "ind": "dalam kehidupan",
+  "eng": "in the life",
+  "amil": "S014A027W008P33148",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung فِى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A027W009P33149",
+  "ind": "dunia",
+  "eng": "(of) the world",
+  "amil": "S014A027W008P33148",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A027W011P33151",
+  "ind": "dan di akhirat",
+  "eng": "and in the Hereafter",
+  "amil": "S014A027W011P33151",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung وَفِى: cek terjemah keseluruhan frase; tanda/harakat beda dengan Tanzil: cek naskah",
+  "needs_review": true
+ },
+ {
+  "id": "S014A027W012P33152",
+  "ind": "dan menyesatkan",
+  "eng": "And Allah lets go astray",
+  "amil": "S014A027W011P33151",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A027W013P33153",
+  "ind": "Allah",
+  "eng": "And Allah lets go astray",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A027W014P33154",
+  "ind": "orang-orang yang zalim",
+  "eng": "the wrongdoers",
+  "amil": "S014A027W013P33153",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A027W015P33155",
+  "ind": "dan berbuat",
+  "eng": "And Allah does",
+  "amil": "S014A027W014P33154",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A027W016P33156",
+  "ind": "Allah",
+  "eng": "And Allah does",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A027W017P33157",
+  "ind": "apa",
+  "eng": "what",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A027W018P33158",
+  "ind": "Dia kehendaki",
+  "eng": "He wills",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A028W002P33160",
+  "ind": "tidakkah kamu perhatikan kepada",
+  "eng": "Have not you seen [to]",
+  "amil": "S014A028W002P33160",
+  "irab": "majzum: fi'il mudhari'",
+  "circle": "merah",
+  "circles": [
+   "merah"
+  ],
+  "catatan": "awalan gabung أَلَمْ: cek terjemah keseluruhan frase; frasa gabung إِلَى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A028W004P33162",
+  "ind": "orang-orang yang",
+  "eng": "those who",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A028W005P33163",
+  "ind": "mereka menukar",
+  "eng": "(have) changed",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A028W006P33164",
+  "ind": "nikmat",
+  "eng": "(the) Favor",
+  "amil": "S014A028W005P33163",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A028W007P33165",
+  "ind": "Allah",
+  "eng": "Allah",
+  "amil": null,
+  "irab": "majrur: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A028W008P33166",
+  "ind": "kekafiran",
+  "eng": "(for) disbelief",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A028W009P33167",
+  "ind": "dan mereka menempatkan",
+  "eng": "and they led",
+  "amil": "S014A028W008P33166",
+  "irab": "fi'il madhi",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A028W010P33168",
+  "ind": "kaum mereka",
+  "eng": "their people",
+  "amil": "S014A028W009P33167",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A028W011P33169",
+  "ind": "tempat/rumah",
+  "eng": "(to the) house",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A028W012P33170",
+  "ind": "kebinasaan",
+  "eng": "(of) destruction",
+  "amil": "S014A028W011P33169",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A029W001P33171",
+  "ind": "neraka jahanam",
+  "eng": "Hell",
+  "amil": null,
+  "irab": "majrur: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A029W002P33172",
+  "ind": "mereka memasukinya",
+  "eng": "(in) it they will burn",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A029W003P33173",
+  "ind": "dan seburuk-buruk",
+  "eng": "and a wretched",
+  "amil": "S014A029W002P33172",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A029W004P33174",
+  "ind": "tempat ketetapan/kediaman",
+  "eng": "place to settle",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A030W001P33175",
+  "ind": "dan mereka menjadikan",
+  "eng": "And they set up",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A030W002P33176",
+  "ind": "bagi Allah",
+  "eng": "to Allah",
+  "amil": "S014A030W002P33176",
+  "irab": "majrur: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A030W003P33177",
+  "ind": "sekutu-sekutu",
+  "eng": "equals",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A030W004P33178",
+  "ind": "supaya mereka menyesatkan",
+  "eng": "so that they mislead",
+  "amil": "S014A030W004P33178",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A030W006P33180",
+  "ind": "dari jalanNya",
+  "eng": "from His Path",
+  "amil": "S014A030W006P33180",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung عَن: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A030W007P33181",
+  "ind": "katakanlah",
+  "eng": "Say",
+  "amil": null,
+  "irab": "fi'il amr: perintah",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A030W008P33182",
+  "ind": "bersenang-senanglah kamu",
+  "eng": "Enjoy",
+  "amil": null,
+  "irab": "fi'il amr: perintah",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A030W010P33184",
+  "ind": "maka sesungguhnya tempat kembalimu",
+  "eng": "but indeed your destination",
+  "amil": "S014A030W010P33184",
+  "irab": "manshub: isim",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "awalan gabung فَإِنَّ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A030W012P33186",
+  "ind": "kepada neraka",
+  "eng": "(is) to the Fire",
+  "amil": "S014A030W012P33186",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung إِلَى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A031W001P33187",
+  "ind": "katakanlah",
+  "eng": "Say",
+  "amil": null,
+  "irab": "fi'il amr: perintah",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A031W002P33188",
+  "ind": "kepada hamba-hambaKu",
+  "eng": "to My slaves",
+  "amil": "S014A031W002P33188",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A031W003P33189",
+  "ind": "orang-orang yang",
+  "eng": "those who",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A031W004P33190",
+  "ind": "beriman",
+  "eng": "believe",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A031W005P33191",
+  "ind": "mereka mendirikan",
+  "eng": "(to) establish",
+  "amil": "S014A031W004P33190",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A031W006P33192",
+  "ind": "Shalat",
+  "eng": "prayer",
+  "amil": "S014A031W005P33191",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A031W007P33193",
+  "ind": "dan mereka nafkahkan",
+  "eng": "and (to) spend",
+  "amil": "S014A031W006P33192",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A031W008P33194",
+  "ind": "dari/sebagian apa",
+  "eng": "from what",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; kata majemuk (2 stem) tidak diatur panduan; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A031W009P33195",
+  "ind": "Kami rezekikan kepada mereka",
+  "eng": "We have provided them",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A031W010P33196",
+  "ind": "tersembunyi",
+  "eng": "secretly",
+  "amil": "S014A031W009P33195",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A031W011P33197",
+  "ind": "dan terang-terangan",
+  "eng": "and publicly",
+  "amil": "S014A031W010P33196",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A031W013P33199",
+  "ind": "dari sebelum",
+  "eng": "before",
+  "amil": "S014A031W013P33199",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِّن: cek terjemah keseluruhan frase; terjemah lama مِّن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A031W015P33201",
+  "ind": "bahwa akan datang",
+  "eng": "[that] comes",
+  "amil": "S014A031W015P33201",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "awalan gabung أَن: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A031W016P33202",
+  "ind": "hari",
+  "eng": "a Day",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A031W018P33204",
+  "ind": "tidak jual-beli",
+  "eng": "not any trade",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung لَّا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A031W021P33207",
+  "ind": "didalamnya dan tidak persahabatan",
+  "eng": "in it and not any friendship",
+  "amil": "S014A031W021P33207",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung فِيهِ وَلَا: cek terjemah keseluruhan frase; terjemah lama فِيهِ: Di dalamnya / in it; cek terjemah keseluruhan frase; terjemah lama وَلَا: dan bukan / and not; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A032W001P33208",
+  "ind": "Allah",
+  "eng": "Allah",
+  "amil": null,
+  "irab": "marfu': nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A032W002P33209",
+  "ind": "yang",
+  "eng": "(is) the One Who",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A032W003P33210",
+  "ind": "menciptakan",
+  "eng": "created",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A032W004P33211",
+  "ind": "langit(jamak)",
+  "eng": "the heavens",
+  "amil": "S014A032W003P33210",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A032W005P33212",
+  "ind": "dan bumi",
+  "eng": "and the earth",
+  "amil": "S014A032W004P33211",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A032W006P33213",
+  "ind": "dan Dia menurunkan",
+  "eng": "and sent down",
+  "amil": "S014A032W005P33212",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A032W008P33215",
+  "ind": "dari langit",
+  "eng": "from the sky",
+  "amil": "S014A032W008P33215",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِنَ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A032W009P33216",
+  "ind": "air/hujan",
+  "eng": "water",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A032W010P33217",
+  "ind": "lalu Dia mengeluarkan",
+  "eng": "then brought forth",
+  "amil": "S014A032W009P33216",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A032W011P33218",
+  "ind": "dengannya",
+  "eng": "from it",
+  "amil": "S014A032W011P33218",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A032W013P33220",
+  "ind": "dari buah-buahan",
+  "eng": "of the fruits",
+  "amil": "S014A032W013P33220",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِنَ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A032W014P33221",
+  "ind": "rizki",
+  "eng": "(as) a provision",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A032W015P33222",
+  "ind": "bagi kalian",
+  "eng": "for you",
+  "amil": "S014A032W015P33222",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A032W016P33223",
+  "ind": "dan Dia menundukkan",
+  "eng": "and subjected",
+  "amil": "S014A032W015P33222",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A032W017P33224",
+  "ind": "bagi kalian",
+  "eng": "for you",
+  "amil": "S014A032W017P33224",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A032W018P33225",
+  "ind": "bahtera",
+  "eng": "the ships",
+  "amil": "S014A032W017P33224",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A032W019P33226",
+  "ind": "untuk berlayar/berjalan",
+  "eng": "so that they may sail",
+  "amil": "S014A032W019P33226",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A032W021P33228",
+  "ind": "di lautan",
+  "eng": "in the sea",
+  "amil": "S014A032W021P33228",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung فِى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A032W022P33229",
+  "ind": "dengan perintahNya",
+  "eng": "by His command",
+  "amil": "S014A032W022P33229",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A032W023P33230",
+  "ind": "dan Dia menundukan",
+  "eng": "and subjected",
+  "amil": "S014A032W022P33229",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A032W024P33231",
+  "ind": "bagi kalian",
+  "eng": "for you",
+  "amil": "S014A032W024P33231",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A032W025P33232",
+  "ind": "sungai-sungai",
+  "eng": "the rivers",
+  "amil": "S014A032W024P33231",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A033W001P33233",
+  "ind": "dan Dia menundukkan",
+  "eng": "And He subjected",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A033W002P33234",
+  "ind": "bagi kalian",
+  "eng": "for you",
+  "amil": "S014A033W002P33234",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A033W003P33235",
+  "ind": "matahari",
+  "eng": "the sun",
+  "amil": "S014A033W002P33234",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A033W004P33236",
+  "ind": "dan bulan",
+  "eng": "and the moon",
+  "amil": "S014A033W003P33235",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A033W005P33237",
+  "ind": "keduanya tetap beredar",
+  "eng": "both constantly pursuing their courses",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "kemungkinan mulhaq bi jam' mudzakkar salim",
+  "needs_review": true
+ },
+ {
+  "id": "S014A033W006P33238",
+  "ind": "dan Dia menundukkan",
+  "eng": "and subjected",
+  "amil": "S014A033W005P33237",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A033W007P33239",
+  "ind": "bagi kalian",
+  "eng": "for you",
+  "amil": "S014A033W007P33239",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A033W008P33240",
+  "ind": "malam",
+  "eng": "the night",
+  "amil": "S014A033W007P33239",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A033W009P33241",
+  "ind": "dan siang",
+  "eng": "and the day",
+  "amil": "S014A033W008P33240",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A034W001P33242",
+  "ind": "dan Dia memberikan kepadamu",
+  "eng": "And He gave you",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A034W003P33244",
+  "ind": "dari segala",
+  "eng": "of all",
+  "amil": "S014A034W003P33244",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِّن: cek terjemah keseluruhan frase; terjemah lama مِّن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A034W004P33245",
+  "ind": "apa",
+  "eng": "what",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A034W005P33246",
+  "ind": "kamu mohonkan kepadaNya",
+  "eng": "you asked of Him",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A034W007P33248",
+  "ind": "dan jika kamu menghitung",
+  "eng": "And if you count",
+  "amil": "S014A034W007P33248",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "awalan gabung وَإِن: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A034W008P33249",
+  "ind": "nikmat",
+  "eng": "(the) Favor of Allah",
+  "amil": "S014A034W007P33248",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A034W009P33250",
+  "ind": "Allah",
+  "eng": "Allah",
+  "amil": null,
+  "irab": "majrur: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A034W011P33252",
+  "ind": "tidak (dapat) menghitungnya",
+  "eng": "not you will (be able to) count them",
+  "amil": "S014A034W011P33252",
+  "irab": "majzum: fi'il mudhari'",
+  "circle": "merah",
+  "circles": [
+   "merah"
+  ],
+  "catatan": "awalan gabung لَا: cek terjemah keseluruhan frase; terjemah lama لَا: Tidak ada / No; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A034W013P33254",
+  "ind": "sesungguhnya manusia",
+  "eng": "Indeed the mankind",
+  "amil": "S014A034W013P33254",
+  "irab": "manshub: isim",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "awalan gabung إِنَّ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A034W014P33255",
+  "ind": "sungguh sangat zalim",
+  "eng": "(is) surely unjust",
+  "amil": "S014A034W013P33254",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A034W015P33256",
+  "ind": "sangat ingkar",
+  "eng": "(and) ungrateful",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A035W001P33257",
+  "ind": "dan ketika",
+  "eng": "And when",
+  "amil": null,
+  "irab": "mabni: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A035W002P33258",
+  "ind": "berkata",
+  "eng": "said",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A035W003P33259",
+  "ind": "Ibrahîm",
+  "eng": "Ibrahim",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "nama diri: periksa mamnu' min as-sharf (daun atau kotak)",
+  "needs_review": true
+ },
+ {
+  "id": "S014A035W004P33260",
+  "ind": "Tuhan",
+  "eng": "Lord",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A035W005P33261",
+  "ind": "jadikanlah",
+  "eng": "Make",
+  "amil": null,
+  "irab": "fi'il amr: perintah",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A035W006P33262",
+  "ind": "ini",
+  "eng": "this",
+  "amil": null,
+  "irab": "mabni: isyarah",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; isyarah tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A035W007P33263",
+  "ind": "negeri",
+  "eng": "city",
+  "amil": "S014A035W006P33262",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A035W008P33264",
+  "ind": "aman",
+  "eng": "safe",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A035W009P33265",
+  "ind": "dan jauhkan aku",
+  "eng": "and keep me away",
+  "amil": "S014A035W008P33264",
+  "irab": "fi'il amr: perintah",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A035W010P33266",
+  "ind": "dan anak-anakku",
+  "eng": "and my sons",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A035W012P33268",
+  "ind": "bahwa kami menyembah",
+  "eng": "that we worship",
+  "amil": "S014A035W012P33268",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "awalan gabung أَن: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A035W013P33269",
+  "ind": "berhala",
+  "eng": "the idols",
+  "amil": "S014A035W012P33268",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A036W001P33270",
+  "ind": "Tuhan",
+  "eng": "Lord",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A036W003P33272",
+  "ind": "sesungguhnya mereka telah menyesatkan",
+  "eng": "indeed they led astray",
+  "amil": "S014A036W003P33272",
+  "irab": "fi'il madhi",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "awalan gabung إِنَّهُنَّ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A036W004P33273",
+  "ind": "kebanyakan",
+  "eng": "many",
+  "amil": "S014A036W003P33272",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A036W006P33275",
+  "ind": "dari manusia",
+  "eng": "among the mankind",
+  "amil": "S014A036W006P33275",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِّنَ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A036W007P33276",
+  "ind": "maka barangsiapa",
+  "eng": "So whoever",
+  "amil": "S014A036W006P33275",
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti; i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A036W008P33277",
+  "ind": "mengikuti aku maka sesungguhnya dia",
+  "eng": "follows me then indeed, he",
+  "amil": "S014A036W008P33277",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "frasa gabung مِنِّى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A036W011P33280",
+  "ind": "dariku dan barang siapa",
+  "eng": "(is) of me and whoever",
+  "amil": "S014A036W011P33280",
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall; awalan gabung فَإِنَّهُۥ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A036W012P33281",
+  "ind": "mendurhakai aku",
+  "eng": "disobeys me",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A036W014P33283",
+  "ind": "maka sesungguhnya Engkau Maha Pengampun",
+  "eng": "then indeed, You (are) Oft-Forgiving",
+  "amil": "S014A036W014P33283",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung فَإِنَّكَ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A036W015P33284",
+  "ind": "Maha Penyayang",
+  "eng": "Most Merciful",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A037W001P33285",
+  "ind": "ya Tuhan kami",
+  "eng": "Our Lord",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A037W003P33287",
+  "ind": "sesungguhnya aku aku menempatkan",
+  "eng": "Indeed, I [I] have settled",
+  "amil": "S014A037W003P33287",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung إِنِّىٓ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A037W005P33289",
+  "ind": "dari anak-cucuku/keturunanku",
+  "eng": "(some) of my offsprings",
+  "amil": "S014A037W005P33289",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِن: cek terjemah keseluruhan frase; terjemah lama مِن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A037W006P33290",
+  "ind": "di lembah",
+  "eng": "in a valley",
+  "amil": "S014A037W006P33290",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A037W007P33291",
+  "ind": "bukan",
+  "eng": "not",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A037W008P33292",
+  "ind": "mempunyai",
+  "eng": "with",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A037W009P33293",
+  "ind": "tanaman",
+  "eng": "cultivation",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A037W010P33294",
+  "ind": "di sisi/di dekat",
+  "eng": "near",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A037W011P33295",
+  "ind": "rumah Engkau",
+  "eng": "Your Sacred House",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A037W012P33296",
+  "ind": "dihormati",
+  "eng": "Your Sacred House",
+  "amil": "S014A037W011P33295",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A037W013P33297",
+  "ind": "ya Tuhan kami",
+  "eng": "our Lord",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A037W014P33298",
+  "ind": "agar mereka mendirikan",
+  "eng": "That they may establish",
+  "amil": "S014A037W014P33298",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A037W015P33299",
+  "ind": "Shalat",
+  "eng": "prayer",
+  "amil": "S014A037W014P33298",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A037W016P33300",
+  "ind": "maka jadikanlah",
+  "eng": "So make",
+  "amil": "S014A037W015P33299",
+  "irab": "fi'il amr: perintah",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A037W017P33301",
+  "ind": "hati",
+  "eng": "hearts",
+  "amil": "S014A037W016P33300",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A037W019P33303",
+  "ind": "dari manusia",
+  "eng": "of the men",
+  "amil": "S014A037W019P33303",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِّنَ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A037W020P33304",
+  "ind": "cenderung kepada mereka",
+  "eng": "incline towards them",
+  "amil": "S014A037W020P33304",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "frasa gabung إِلَيْهِمْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A037W022P33306",
+  "ind": "dan beri rezkilah mereka",
+  "eng": "and provide them",
+  "amil": "S014A037W020P33304",
+  "irab": "fi'il amr: perintah",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A037W024P33308",
+  "ind": "dari buah-buahan",
+  "eng": "with the fruits",
+  "amil": "S014A037W024P33308",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِّنَ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A037W026P33310",
+  "ind": "agar mereka mereka bersyukur",
+  "eng": "so that they may be grateful",
+  "amil": "S014A037W026P33310",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung لَعَلَّهُمْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A038W001P33311",
+  "ind": "ya Tuhan kami",
+  "eng": "Our Lord",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A038W003P33313",
+  "ind": "sesungguhnya Engkau mengetahui",
+  "eng": "indeed You know",
+  "amil": "S014A038W003P33313",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung إِنَّكَ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A038W004P33314",
+  "ind": "apa",
+  "eng": "what",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A038W005P33315",
+  "ind": "kami sembunyikan",
+  "eng": "we conceal",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A038W006P33316",
+  "ind": "dan apa",
+  "eng": "and what",
+  "amil": "S014A038W005P33315",
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti; i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A038W007P33317",
+  "ind": "kami lahirkan",
+  "eng": "we proclaim",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A038W009P33319",
+  "ind": "dan tidak tersembunyi",
+  "eng": "And not (is) hidden",
+  "amil": "S014A038W009P33319",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "awalan gabung وَمَا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A038W011P33321",
+  "ind": "Allah",
+  "eng": "Allah",
+  "amil": "S014A038W011P33321",
+  "irab": "majrur: nama diri",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung عَلَى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A038W013P33323",
+  "ind": "dari sesuatu",
+  "eng": "any thing",
+  "amil": "S014A038W013P33323",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِن: cek terjemah keseluruhan frase; terjemah lama مِن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A038W015P33325",
+  "ind": "di bumi",
+  "eng": "in the earth",
+  "amil": "S014A038W015P33325",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung فِى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A038W018P33328",
+  "ind": "dan tidak di langit",
+  "eng": "and not in the heaven",
+  "amil": "S014A038W018P33328",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung وَلَا فِى: cek terjemah keseluruhan frase; terjemah lama وَلَا: dan bukan / and not; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A039W001P33329",
+  "ind": "Segala puji",
+  "eng": "All praise",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A039W002P33330",
+  "ind": "bagi Allah",
+  "eng": "to Allah",
+  "amil": "S014A039W002P33330",
+  "irab": "majrur: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A039W003P33331",
+  "ind": "yang",
+  "eng": "the One Who",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A039W004P33332",
+  "ind": "telah menganugerahkan",
+  "eng": "has granted",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A039W005P33333",
+  "ind": "kepadaku",
+  "eng": "me",
+  "amil": "S014A039W005P33333",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A039W007P33335",
+  "ind": "atas/di masa tuaku",
+  "eng": "in the old age",
+  "amil": "S014A039W007P33335",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung عَلَى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A039W008P33336",
+  "ind": "Ismail",
+  "eng": "Ishmael",
+  "amil": null,
+  "irab": "manshub: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "nama diri: periksa mamnu' min as-sharf (daun atau kotak)",
+  "needs_review": true
+ },
+ {
+  "id": "S014A039W009P33337",
+  "ind": "dan Ishak",
+  "eng": "and Isaac",
+  "amil": "S014A039W008P33336",
+  "irab": "majrur: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A039W011P33339",
+  "ind": "sesungguhnya Tuhanku",
+  "eng": "Indeed my Lord",
+  "amil": "S014A039W011P33339",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung إِنَّ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A039W012P33340",
+  "ind": "sungguh Maha Mendengar",
+  "eng": "(is) All-Hearer",
+  "amil": "S014A039W011P33339",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A039W013P33341",
+  "ind": "doa",
+  "eng": "(of) the prayer",
+  "amil": "S014A039W012P33340",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A040W001P33342",
+  "ind": "Tuhan",
+  "eng": "Lord",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A040W002P33343",
+  "ind": "jadikanlah aku",
+  "eng": "Make me",
+  "amil": null,
+  "irab": "fi'il amr: perintah",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A040W003P33344",
+  "ind": "orang yang mendirikan",
+  "eng": "an establisher",
+  "amil": "S014A040W002P33343",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A040W004P33345",
+  "ind": "sholat",
+  "eng": "(of) the prayer",
+  "amil": "S014A040W003P33344",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A040W006P33347",
+  "ind": "dan dari anak-cucuku",
+  "eng": "and from my offsprings",
+  "amil": "S014A040W006P33347",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung وَمِن: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A040W007P33348",
+  "ind": "ya Tuhan kami",
+  "eng": "Our Lord",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A040W008P33349",
+  "ind": "dan perkenankanlah",
+  "eng": "and accept",
+  "amil": "S014A040W007P33348",
+  "irab": "fi'il amr: perintah",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A040W009P33350",
+  "ind": "doaku",
+  "eng": "my prayer",
+  "amil": "S014A040W008P33349",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A041W001P33351",
+  "ind": "ya Tuhan kami",
+  "eng": "Our Lord",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A041W002P33352",
+  "ind": "ampunilah",
+  "eng": "Forgive",
+  "amil": null,
+  "irab": "fi'il amr: perintah",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A041W003P33353",
+  "ind": "aku",
+  "eng": "me",
+  "amil": "S014A041W003P33353",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A041W004P33354",
+  "ind": "dan kedua orang tuaku",
+  "eng": "and my parents",
+  "amil": "S014A041W004P33354",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A041W005P33355",
+  "ind": "dan kepada orang-orang mukmin",
+  "eng": "and the believers",
+  "amil": "S014A041W005P33355",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A041W006P33356",
+  "ind": "hari",
+  "eng": "(on) the Day",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A041W007P33357",
+  "ind": "wahai kaumku",
+  "eng": "will (be) established",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A041W008P33358",
+  "ind": "hisab/perhitungan",
+  "eng": "the account",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A042W002P33360",
+  "ind": "dan jangan kamu mengira",
+  "eng": "And (do) not think",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "kepingan EMPH bukan dhamir: pecahan belum diatur; awalan gabung وَلَا: cek terjemah keseluruhan frase; terjemah lama وَلَا: dan bukan / and not; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A042W003P33361",
+  "ind": "Allah",
+  "eng": "(that) Allah",
+  "amil": "S014A042W002P33360",
+  "irab": "manshub: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A042W004P33362",
+  "ind": "lalai",
+  "eng": "(is) unaware",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A042W005P33363",
+  "ind": "dari apa",
+  "eng": "of what",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; kata majemuk (2 stem) tidak diatur panduan; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A042W006P33364",
+  "ind": "berbuat",
+  "eng": "do",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A042W007P33365",
+  "ind": "orang-orang yang zalim",
+  "eng": "the wrongdoers",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A042W009P33367",
+  "ind": "sesungguhnya hanyalah Dia memberi tangguh pada mereka",
+  "eng": "Only He gives them respite",
+  "amil": "S014A042W009P33367",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "kata majemuk (2 stem) tidak diatur panduan; awalan gabung إِنَّمَا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A042W010P33368",
+  "ind": "bagi/sampai hari",
+  "eng": "to a Day",
+  "amil": "S014A042W010P33368",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A042W011P33369",
+  "ind": "terbuka/terbelalak padanya/pada waktu itu",
+  "eng": "will stare in it",
+  "amil": "S014A042W011P33369",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "frasa gabung فِيهِ: cek terjemah keseluruhan frase; terjemah lama فِيهِ: Di dalamnya / in it; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A042W013P33371",
+  "ind": "pandangan/mata",
+  "eng": "the eyes",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A043W001P33372",
+  "ind": "mereka bergegas",
+  "eng": "Racing ahead",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A043W002P33373",
+  "ind": "tengadah/angkat muka",
+  "eng": "raised up",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A043W003P33374",
+  "ind": "kepala mereka",
+  "eng": "their heads",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A043W005P33376",
+  "ind": "tidak berkedip kepada mereka",
+  "eng": "not returning towards them",
+  "amil": "S014A043W005P33376",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung لَا: cek terjemah keseluruhan frase; terjemah lama لَا: Tidak ada / No; cek terjemah keseluruhan frase; frasa gabung إِلَيْهِمْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A043W007P33378",
+  "ind": "ujung/mata mereka",
+  "eng": "their gaze",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A043W008P33379",
+  "ind": "dan hati mereka",
+  "eng": "and their hearts",
+  "amil": "S014A043W007P33378",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A043W009P33380",
+  "ind": "kosong",
+  "eng": "(are) empty",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A044W001P33381",
+  "ind": "dan berikanlah peringatan",
+  "eng": "And warn",
+  "amil": null,
+  "irab": "fi'il amr: perintah",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A044W002P33382",
+  "ind": "manusia",
+  "eng": "the mankind",
+  "amil": "S014A044W001P33381",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A044W003P33383",
+  "ind": "hari",
+  "eng": "(of) a Day",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A044W004P33384",
+  "ind": "datang kepada mereka",
+  "eng": "(when) will come to them",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A044W005P33385",
+  "ind": "azab",
+  "eng": "the punishment",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A044W006P33386",
+  "ind": "maka berkata",
+  "eng": "then will say",
+  "amil": "S014A044W005P33385",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A044W007P33387",
+  "ind": "orang-orang yang",
+  "eng": "those who",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A044W008P33388",
+  "ind": "(mereka) zalim",
+  "eng": "did wrong",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A044W009P33389",
+  "ind": "ya Tuhan kami",
+  "eng": "Our Lord",
+  "amil": "S014A044W008P33388",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A044W010P33390",
+  "ind": "beri tangguhlah kami",
+  "eng": "Respite us",
+  "amil": null,
+  "irab": "fi'il amr: perintah",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A044W012P33392",
+  "ind": "sampai waktu",
+  "eng": "for a term",
+  "amil": "S014A044W012P33392",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung إِلَىٰٓ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A044W013P33393",
+  "ind": "dekat",
+  "eng": "short",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A044W014P33394",
+  "ind": "kami akan mematuhi",
+  "eng": "we will answer",
+  "amil": null,
+  "irab": "majzum: fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A044W015P33395",
+  "ind": "seruan Engkau",
+  "eng": "Your call",
+  "amil": "S014A044W014P33394",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A044W016P33396",
+  "ind": "dan kami akan mengikuti",
+  "eng": "and we will follow",
+  "amil": "S014A044W015P33395",
+  "irab": "majzum: fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A044W017P33397",
+  "ind": "Rasul-Rasul",
+  "eng": "the Messengers",
+  "amil": "S014A044W016P33396",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A044W019P33399",
+  "ind": "ataukah tidak kalian menjadi",
+  "eng": "Had not you",
+  "amil": "S014A044W019P33399",
+  "irab": "majzum: fi'il mudhari'",
+  "circle": "merah",
+  "circles": [
+   "merah"
+  ],
+  "catatan": "awalan gabung أَوَلَمْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A044W020P33400",
+  "ind": "telah bersumpah",
+  "eng": "sworn",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A044W022P33402",
+  "ind": "dari dahulu",
+  "eng": "before",
+  "amil": "S014A044W022P33402",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِّن: cek terjemah keseluruhan frase; terjemah lama مِّن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A044W024P33404",
+  "ind": "apa bagi kalian",
+  "eng": "not for you",
+  "amil": "S014A044W024P33404",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; awalan gabung مَا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A044W026P33406",
+  "ind": "dari berubah/binasa",
+  "eng": "any end",
+  "amil": "S014A044W026P33406",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِّن: cek terjemah keseluruhan frase; terjemah lama مِّن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A045W001P33407",
+  "ind": "dan kamu telah mendiami",
+  "eng": "And you dwelt",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A045W003P33409",
+  "ind": "di/dalam kediaman",
+  "eng": "in the dwellings",
+  "amil": "S014A045W003P33409",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung فِى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A045W004P33410",
+  "ind": "orang-orang yang",
+  "eng": "those who",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A045W005P33411",
+  "ind": "(mereka)menganiaya",
+  "eng": "wronged",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A045W006P33412",
+  "ind": "diri mereka sendiri",
+  "eng": "themselves",
+  "amil": "S014A045W005P33411",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A045W007P33413",
+  "ind": "dan telah jelas/nyata",
+  "eng": "and it had become clear",
+  "amil": "S014A045W006P33412",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A045W008P33414",
+  "ind": "bagi kalian",
+  "eng": "to you",
+  "amil": "S014A045W008P33414",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A045W009P33415",
+  "ind": "bagaimana",
+  "eng": "how",
+  "amil": null,
+  "irab": "mabni: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A045W010P33416",
+  "ind": "Kami telah berbuat",
+  "eng": "We dealt",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A045W011P33417",
+  "ind": "dengan/terhadap mereka",
+  "eng": "with them",
+  "amil": "S014A045W011P33417",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A045W012P33418",
+  "ind": "dan Kami menjadikan",
+  "eng": "and We put forth",
+  "amil": "S014A045W011P33417",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A045W013P33419",
+  "ind": "bagi kalian",
+  "eng": "for you",
+  "amil": "S014A045W013P33419",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A045W014P33420",
+  "ind": "perumpamaan",
+  "eng": "the examples",
+  "amil": "S014A045W013P33419",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A046W002P33422",
+  "ind": "dan sesungguhnya mereka membuat tipu daya",
+  "eng": "And indeed they planned",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "awalan gabung وَقَدْ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A046W003P33423",
+  "ind": "tipu daya mereka",
+  "eng": "their plan",
+  "amil": "S014A046W002P33422",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A046W004P33424",
+  "ind": "dan disisi",
+  "eng": "but with",
+  "amil": "S014A046W003P33423",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A046W005P33425",
+  "ind": "Allah",
+  "eng": "Allah",
+  "amil": null,
+  "irab": "majrur: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A046W006P33426",
+  "ind": "tipu daya mereka",
+  "eng": "(was) their plan",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A046W008P33428",
+  "ind": "dan meskipun adalah",
+  "eng": "even if was",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "awalan gabung وَإِن: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A046W009P33429",
+  "ind": "tipu daya mereka",
+  "eng": "their plan",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A046W010P33430",
+  "ind": "untuk/dapat melenyapkan dari padanya",
+  "eng": "that should be moved by it",
+  "amil": "S014A046W010P33430",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "frasa gabung مِنْهُ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A046W012P33432",
+  "ind": "gunung-gunung",
+  "eng": "the mountains",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A047W002P33434",
+  "ind": "maka janganlah sekali-kali kamu mengira",
+  "eng": "So (do) not think",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "kepingan EMPH bukan dhamir: pecahan belum diatur; awalan gabung فَلَا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A047W003P33435",
+  "ind": "Allah",
+  "eng": "(that) Allah",
+  "amil": "S014A047W002P33434",
+  "irab": "manshub: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A047W004P33436",
+  "ind": "menyalahi",
+  "eng": "will fail",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A047W005P33437",
+  "ind": "janjiNya",
+  "eng": "(to) keep His Promise",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A047W006P33438",
+  "ind": "Rasul-Rasul-Nya",
+  "eng": "(to) His Messengers",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A047W008P33440",
+  "ind": "sesungguhnya Allah",
+  "eng": "Indeed Allah",
+  "amil": "S014A047W008P33440",
+  "irab": "manshub: nama diri",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "awalan gabung إِنَّ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A047W009P33441",
+  "ind": "Maha Perkasa",
+  "eng": "(is) All-Mighty",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A047W010P33442",
+  "ind": "mempunyai",
+  "eng": "Owner (of) Retribution",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A047W011P33443",
+  "ind": "pembalasan",
+  "eng": "Owner (of) Retribution",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A048W001P33444",
+  "ind": "pada hari",
+  "eng": "(On the) Day",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A048W002P33445",
+  "ind": "diganti",
+  "eng": "will be changed",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A048W003P33446",
+  "ind": "bumi",
+  "eng": "the earth",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A048W004P33447",
+  "ind": "selain",
+  "eng": "(to) other (than)",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A048W005P33448",
+  "ind": "bumi",
+  "eng": "the earth",
+  "amil": "S014A048W004P33447",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A048W006P33449",
+  "ind": "dan langit",
+  "eng": "and the heavens",
+  "amil": "S014A048W005P33448",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A048W007P33450",
+  "ind": "dan mereka menghadap",
+  "eng": "and they will come forth",
+  "amil": "S014A048W006P33449",
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A048W008P33451",
+  "ind": "bagi Allah",
+  "eng": "to Allah",
+  "amil": "S014A048W008P33451",
+  "irab": "majrur: nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A048W009P33452",
+  "ind": "Maha Esa",
+  "eng": "the One",
+  "amil": "S014A048W008P33451",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A048W010P33453",
+  "ind": "Maha Perkasa",
+  "eng": "the Irresistible",
+  "amil": "S014A048W009P33452",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A049W001P33454",
+  "ind": "dan kamu akan melihat",
+  "eng": "And you will see",
+  "amil": null,
+  "irab": "marfu': fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A049W002P33455",
+  "ind": "orang-orang yang berdosa",
+  "eng": "the criminals",
+  "amil": "S014A049W001P33454",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A049W003P33456",
+  "ind": "pada hari itu",
+  "eng": "(on) that Day",
+  "amil": null,
+  "irab": "mabni: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; kata majemuk (2 stem) tidak diatur panduan; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A049W004P33457",
+  "ind": "mereka bersama-sama",
+  "eng": "bound together",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A049W006P33459",
+  "ind": "dalam belenggu",
+  "eng": "in the chains",
+  "amil": "S014A049W006P33459",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung فِى: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A050W001P33460",
+  "ind": "pakaian mereka",
+  "eng": "Their garments",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A050W003P33462",
+  "ind": "dari ter",
+  "eng": "of tar",
+  "amil": "S014A050W003P33462",
+  "irab": "majrur: isim",
+  "circle": "kuning",
+  "circles": [
+   "kuning"
+  ],
+  "catatan": "awalan gabung مِّن: cek terjemah keseluruhan frase; terjemah lama مِّن: Dari / from; cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A050W004P33463",
+  "ind": "dan menutupi",
+  "eng": "and will cover",
+  "amil": "S014A050W003P33462",
+  "irab": "marfu': fi'il mudhari'",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A050W005P33464",
+  "ind": "muka mereka",
+  "eng": "their faces",
+  "amil": "S014A050W004P33463",
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A050W006P33465",
+  "ind": "api neraka",
+  "eng": "the Fire",
+  "amil": "S014A050W005P33464",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A051W001P33466",
+  "ind": "karena akan memberi balasan",
+  "eng": "So that Allah may recompense",
+  "amil": "S014A051W001P33466",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A051W002P33467",
+  "ind": "Allah",
+  "eng": "So that Allah may recompense",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': nama diri",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A051W003P33468",
+  "ind": "tiap-tiap",
+  "eng": "each",
+  "amil": null,
+  "irab": "manshub: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A051W004P33469",
+  "ind": "diri/orang",
+  "eng": "soul",
+  "amil": null,
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A051W005P33470",
+  "ind": "apa",
+  "eng": "(for) what",
+  "amil": null,
+  "irab": "mabni: maushul",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A051W006P33471",
+  "ind": "ia usahakan",
+  "eng": "it earned",
+  "amil": null,
+  "irab": "fi'il madhi",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A051W008P33473",
+  "ind": "sesungguhnya Allah",
+  "eng": "Indeed Allah",
+  "amil": "S014A051W008P33473",
+  "irab": "manshub: nama diri",
+  "circle": "hijau",
+  "circles": [
+   "hijau"
+  ],
+  "catatan": "awalan gabung إِنَّ: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A051W009P33474",
+  "ind": "sangat cepat",
+  "eng": "(is) Swift",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A051W010P33475",
+  "ind": "perhitungan",
+  "eng": "(in) the reckoning",
+  "amil": "S014A051W009P33474",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ },
+ {
+  "id": "S014A052W001P33476",
+  "ind": "ini",
+  "eng": "This",
+  "amil": null,
+  "irab": "mabni: isyarah",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; isyarah tanpa tag kasus: warna bergantung mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A052W002P33477",
+  "ind": "penyampaian/penjelasan",
+  "eng": "(is) a Message",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A052W003P33478",
+  "ind": "bagi manusia",
+  "eng": "for the mankind",
+  "amil": "S014A052W003P33478",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A052W004P33479",
+  "ind": "dan supaya diberi peringatan",
+  "eng": "that they may be warned",
+  "amil": "S014A052W004P33479",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A052W005P33480",
+  "ind": "dengannya",
+  "eng": "with it",
+  "amil": "S014A052W005P33480",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall",
+  "needs_review": true
+ },
+ {
+  "id": "S014A052W006P33481",
+  "ind": "dan supaya mereka mengetahui",
+  "eng": "and that they may know",
+  "amil": "S014A052W006P33481",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A052W008P33483",
+  "ind": "bahwasanya Dia",
+  "eng": "that only He",
+  "amil": "S014A052W008P33483",
+  "irab": "mabni: dhamir",
+  "circle": null,
+  "circles": [],
+  "catatan": "i'rab mabni: cek mahall; kata majemuk (2 stem) tidak diatur panduan; awalan gabung أَنَّمَا: cek terjemah keseluruhan frase",
+  "needs_review": true
+ },
+ {
+  "id": "S014A052W009P33484",
+  "ind": "Tuhan",
+  "eng": "(is) One God",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A052W010P33485",
+  "ind": "Maha Esa",
+  "eng": "(is) One God",
+  "amil": null,
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A052W011P33486",
+  "ind": "dan supaya mengambil pelajaran",
+  "eng": "and that may take heed",
+  "amil": "S014A052W011P33486",
+  "irab": "manshub: fi'il mudhari'",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A052W012P33487",
+  "ind": "orang-orang yang mempunyai",
+  "eng": "men",
+  "amil": "maknawi:fa'il",
+  "irab": "marfu': isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "",
+  "needs_review": false
+ },
+ {
+  "id": "S014A052W013P33488",
+  "ind": "akal",
+  "eng": "(of) understanding",
+  "amil": "S014A052W012P33487",
+  "irab": "majrur: isim",
+  "circle": null,
+  "circles": [],
+  "catatan": "pengikut: cek amil yang diikuti",
+  "needs_review": true
+ }
+]

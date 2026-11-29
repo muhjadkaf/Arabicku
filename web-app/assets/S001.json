@@ -1,0 +1,810 @@
+{
+ "skema": "rumah-lam-alur-2",
+ "stickers": [
+  {
+   "id": "S001A001_NO",
+   "jenis": "nomor-ayat",
+   "surah": 1,
+   "ayat": 1,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "١",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S001A001W001P00001",
+   "surah": 1,
+   "ayat": 1,
+   "kata": 1,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "بِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍سْمِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Dengan nama",
+   "eng": "In the name",
+   "irab": "majrur: mudhaf, dijarkan oleh bi",
+   "circle": "kuning",
+   "amil": "S001A001W001P00001"
+  },
+  {
+   "id": "S001A001W002P00002",
+   "surah": 1,
+   "ayat": 1,
+   "kata": 2,
+   "bg": "coklat",
+   "shape": "daun",
+   "ar": [
+    {
+     "text": "ٱللَّهِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Allah",
+   "eng": "Allah",
+   "irab": "majrur: mudhaf ilaih",
+   "amil": "S001A001W001P00001"
+  },
+  {
+   "id": "S001A001W003P00003",
+   "surah": 1,
+   "ayat": 1,
+   "kata": 3,
+   "bg": "coklat",
+   "shape": "daun",
+   "ar": [
+    {
+     "text": "ٱل‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍رَّحْمَٰنِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Maha Pengasih",
+   "eng": "The Most Gracious",
+   "irab": "majrur: na't",
+   "amil": "S001A001W002P00002"
+  },
+  {
+   "id": "S001A001W004P00004",
+   "surah": 1,
+   "ayat": 1,
+   "kata": 4,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱل‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍رَّحِيمِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Maha Penyayang",
+   "eng": "The Most Merciful",
+   "irab": "majrur: na't",
+   "amil": "S001A001W002P00002"
+  },
+  {
+   "id": "S001A002_NO",
+   "jenis": "nomor-ayat",
+   "surah": 1,
+   "ayat": 2,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٢",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S001A002W001P00005",
+   "surah": 1,
+   "ayat": 2,
+   "kata": 1,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱلْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍حَمْدُ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Segala puji",
+   "eng": "All praise",
+   "irab": "marfu': mubtada'",
+   "amil": "maknawi:ibtida'"
+  },
+  {
+   "id": "S001A002W002P00006",
+   "surah": 1,
+   "ayat": 2,
+   "kata": 2,
+   "bg": "coklat",
+   "shape": "daun",
+   "ar": [
+    {
+     "text": "لِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍لَّهِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "bagi Allah",
+   "eng": "to Allah",
+   "irab": "majrur: khabar (dijarkan oleh li)",
+   "amil": "S001A002W002P00006"
+  },
+  {
+   "id": "S001A002W003P00007",
+   "surah": 1,
+   "ayat": 2,
+   "kata": 3,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "رَبِّ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Tuhan",
+   "eng": "Lord",
+   "irab": "majrur: badal / mudhaf",
+   "circle": "kuning",
+   "amil": "S001A002W002P00006"
+  },
+  {
+   "id": "S001A002W004P00008",
+   "surah": 1,
+   "ayat": 2,
+   "kata": 4,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱلْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍عَٰلَمِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍ينَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "seluruh alam",
+   "eng": "the worlds",
+   "irab": "majrur: mudhaf ilaih (jamak mudzakkar salim)",
+   "amil": "S001A002W003P00007"
+  },
+  {
+   "id": "S001A003_NO",
+   "jenis": "nomor-ayat",
+   "surah": 1,
+   "ayat": 3,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٣",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S001A003W001P00009",
+   "surah": 1,
+   "ayat": 3,
+   "kata": 1,
+   "bg": "coklat",
+   "shape": "daun",
+   "ar": [
+    {
+     "text": "ٱل‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍رَّحْمَٰنِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Maha Pengasih",
+   "eng": "The Most Gracious",
+   "irab": "majrur: na't",
+   "amil": "S001A002W003P00007"
+  },
+  {
+   "id": "S001A003W002P00010",
+   "surah": 1,
+   "ayat": 3,
+   "kata": 2,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱل‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍رَّحِيمِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Maha Penyayang",
+   "eng": "The Most Merciful",
+   "irab": "majrur: na't",
+   "amil": "S001A002W003P00007"
+  },
+  {
+   "id": "S001A004_NO",
+   "jenis": "nomor-ayat",
+   "surah": 1,
+   "ayat": 4,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٤",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S001A004W001P00011",
+   "surah": 1,
+   "ayat": 4,
+   "kata": 1,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "مَٰلِكِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Pemilik",
+   "eng": "Master",
+   "irab": "majrur: na't / mudhaf",
+   "circle": "kuning",
+   "amil": "S001A002W003P00007"
+  },
+  {
+   "id": "S001A004W002P00012",
+   "surah": 1,
+   "ayat": 4,
+   "kata": 2,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "يَوْمِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "hari",
+   "eng": "Day of",
+   "irab": "majrur: mudhaf ilaih, mudhaf",
+   "circle": "kuning",
+   "amil": "S001A004W001P00011"
+  },
+  {
+   "id": "S001A004W003P00013",
+   "surah": 1,
+   "ayat": 4,
+   "kata": 3,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱل‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍دِّينِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Pembalasan",
+   "eng": "Judgement",
+   "irab": "majrur: mudhaf ilaih",
+   "amil": "S001A004W002P00012"
+  },
+  {
+   "id": "S001A005_NO",
+   "jenis": "nomor-ayat",
+   "surah": 1,
+   "ayat": 5,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٥",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S001A005W001P00014",
+   "surah": 1,
+   "ayat": 5,
+   "kata": 1,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "إِيَّا",
+     "type": "text",
+     "color": "hijau"
+    },
+    {
+     "text": "كَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Hanya kepada-Mu",
+   "eng": "You alone",
+   "irab": "manshub: maf'ul bih muqaddam",
+   "amil": "S001A005W002P00015"
+  },
+  {
+   "id": "S001A005W002P00015",
+   "surah": 1,
+   "ayat": 5,
+   "kata": 2,
+   "bg": "ungu",
+   "ar": [
+    {
+     "text": "نَعْبُدُ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "kami menyembah",
+   "eng": "we worship",
+   "irab": "marfu': fi'il mudhari'",
+   "circle": "hijau",
+   "amil": "maknawi:tajarrud"
+  },
+  {
+   "id": "S001A005W003P00016",
+   "surah": 1,
+   "ayat": 5,
+   "kata": 3,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "إِيَّا",
+     "type": "text",
+     "color": "hijau"
+    },
+    {
+     "text": "كَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dan hanya kepada-Mu",
+   "eng": "and You alone",
+   "irab": "manshub: ma'thuf",
+   "amil": "S001A005W001P00014"
+  },
+  {
+   "id": "S001A005W004P00017",
+   "surah": 1,
+   "ayat": 5,
+   "kata": 4,
+   "bg": "ungu",
+   "ar": [
+    {
+     "text": "نَسْتَعِينُ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "kami memohon pertolongan",
+   "eng": "we ask for help",
+   "irab": "marfu': fi'il mudhari'",
+   "circle": "hijau",
+   "amil": "maknawi:tajarrud"
+  },
+  {
+   "id": "S001A006_NO",
+   "jenis": "nomor-ayat",
+   "surah": 1,
+   "ayat": 6,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٦",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S001A006W001P00018",
+   "surah": 1,
+   "ayat": 6,
+   "kata": 1,
+   "bg": "ungu",
+   "ar": [
+    {
+     "text": "ٱهْدِ",
+     "type": "text",
+     "color": "merah"
+    },
+    {
+     "text": "نَا",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "Tunjukilah kami",
+   "eng": "Guide us",
+   "irab": "fi'il amr; ـنَا: mahall nashab, maf'ul bih",
+   "circle": "hijau",
+   "amil": null
+  },
+  {
+   "id": "S001A006W002P00019",
+   "surah": 1,
+   "ayat": 6,
+   "kata": 2,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱل‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍صِّرَٰطَ",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "jalan",
+   "eng": "the path",
+   "irab": "manshub: maf'ul bih",
+   "amil": "S001A006W001P00018"
+  },
+  {
+   "id": "S001A006W003P00020",
+   "surah": 1,
+   "ayat": 6,
+   "kata": 3,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱلْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍مُسْتَقِيمَ",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "yang lurus",
+   "eng": "the straight",
+   "irab": "manshub: na't",
+   "amil": "S001A006W002P00019"
+  },
+  {
+   "id": "S001A007_NO",
+   "jenis": "nomor-ayat",
+   "surah": 1,
+   "ayat": 7,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٧",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S001A007W001P00021",
+   "surah": 1,
+   "ayat": 7,
+   "kata": 1,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "صِرَٰطَ",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "jalan",
+   "eng": "the path of",
+   "irab": "manshub: badal / mudhaf",
+   "circle": "kuning",
+   "amil": "S001A006W002P00019"
+  },
+  {
+   "id": "S001A007W002P00022",
+   "surah": 1,
+   "ayat": 7,
+   "kata": 2,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "ٱل‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "ـَّذِينَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "orang-orang yang",
+   "eng": "those who",
+   "irab": "majrur: mudhaf ilaih (mahall jar)",
+   "amil": "S001A007W001P00021"
+  },
+  {
+   "id": "S001A007W003P00023",
+   "surah": 1,
+   "ayat": 7,
+   "kata": 3,
+   "bg": "abu",
+   "ar": [
+    {
+     "text": "أَنْعَمْ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍تَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Engkau beri nikmat",
+   "eng": "You have favored",
+   "irab": "fi'il madhi; ـتَ: fa'il",
+   "amil": null
+  },
+  {
+   "id": "S001A007W004P00024",
+   "surah": 1,
+   "ayat": 7,
+   "kata": 4,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "عَلَيْ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍هِمْ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "atas mereka",
+   "eng": "upon them",
+   "irab": "majrur: jar majrur muta'alliq ke an'amta",
+   "amil": "S001A007W004P00024"
+  },
+  {
+   "id": "S001A007W005P00025",
+   "surah": 1,
+   "ayat": 7,
+   "kata": 5,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "غَيْرِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "bukan",
+   "eng": "not",
+   "irab": "majrur: na't / mudhaf",
+   "circle": "kuning",
+   "amil": "S001A007W002P00022"
+  },
+  {
+   "id": "S001A007W006P00026",
+   "surah": 1,
+   "ayat": 7,
+   "kata": 6,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱلْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍مَغْضُوبِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dimurkai",
+   "eng": "those who earned anger",
+   "irab": "majrur: mudhaf ilaih",
+   "amil": "S001A007W005P00025"
+  },
+  {
+   "id": "S001A007W007P00027",
+   "surah": 1,
+   "ayat": 7,
+   "kata": 7,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "عَلَيْ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍هِمْ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "atas mereka",
+   "eng": "upon them",
+   "irab": "majrur: jar majrur muta'alliq ke maghdhub",
+   "amil": "S001A007W007P00027"
+  },
+  {
+   "id": "S001A007W008P00028",
+   "surah": 1,
+   "ayat": 7,
+   "kata": 8,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "لَا",
+     "type": "pill",
+     "fill": "putih"
+    }
+   ],
+   "ind": "dan bukan",
+   "eng": "and not",
+   "irab": "huruf 'athaf dan nafyi",
+   "amil": "S001A007W005P00025"
+  },
+  {
+   "id": "S001A007W009P00029",
+   "surah": 1,
+   "ayat": 7,
+   "kata": 9,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱل‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍ضَّآلِّ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍ينَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "orang-orang yang sesat",
+   "eng": "those who are astray",
+   "irab": "majrur: ma'thuf (jamak mudzakkar salim)",
+   "amil": "S001A007W008P00028"
+  }
+ ]
+}

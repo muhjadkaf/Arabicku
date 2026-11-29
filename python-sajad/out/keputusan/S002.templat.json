@@ -1,0 +1,47 @@
+[
+ {
+  "id": "S002A002W001",
+  "teks_arab": "ذَٰلِكَ",
+  "ind": "itu",
+  "eng": "that",
+  "jenis_kata": "Isim Isyarah (Kata Tunjuk)",
+  "amil": "-",
+  "irab": "Mabni pada fathah, menempati posisi rafa' sebagai mubtada (subjek)"
+ },
+ {
+  "id": "S002A002W002",
+  "teks_arab": "الْكِتَابُ",
+  "ind": "Kitab (Al-Qur'an)",
+  "eng": "the Book",
+  "jenis_kata": "Isim (Kata Benda)",
+  "amil": "Mubtada (ذَٰلِكَ)",
+  "irab": "Khabar (atau badal dari mubtada), marfu' (nominatif), tanda rafa' dengan dhammah yang tampak di akhir"
+ },
+ {
+  "id": "S002A002W003",
+  "teks_arab": "لَا",
+  "ind": "tidak ada",
+  "eng": "no",
+  "jenis_kata": "Harf Nafi (Partikel Negasi)",
+  "amil": "-",
+  "irab": "La nafi lil jins (meniadakan jenis), mabni pada sukun, tidak memiliki kedudukan irab"
+ },
+ {
+  "id": "S002A002W004",
+  "teks_arab": "رَيْبَ",
+  "ind": "keraguan",
+  "eng": "doubt",
+  "jenis_kata": "Isim (Kata Benda)",
+  "amil": "Harf La (لَا)",
+  "irab": "Isim La, mabni pada fathah, menempati posisi nashab"
+ },
+ {
+  "id": "S002A002W005",
+  "teks_arab": "ۛ فِيهِ ۛ",
+  "ind": "di dalamnya",
+  "eng": "in it",
+  "jenis_kata": "Harf Jarr + Dhamir (Kata Depan + Kata Ganti)",
+  "amil": "Harf Jarr (فِي)",
+  "irab": "Dhamir (ـهِ) mabni pada kasrah, menempati posisi jarr. Jar dan majrur terkait dengan khabar yang dibuang (taqdirnya: maujudun)"
+ }
+]

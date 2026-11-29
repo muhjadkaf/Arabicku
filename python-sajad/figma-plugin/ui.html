@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg: var(--figma-color-bg, #ffffff);
+    --bg2: var(--figma-color-bg-secondary, #f5f5f5);
+    --bg3: var(--figma-color-bg-tertiary, #ebebeb);
+    --teks: var(--figma-color-text, #1e1e1e);
+    --teks2: var(--figma-color-text-secondary, #6b6b6b);
+    --border: var(--figma-color-border, #e0e0e0);
+    --biru: var(--figma-color-bg-brand, #0d99ff);
+    --biruTeks: var(--figma-color-text-onbrand, #ffffff);
+    --merah: var(--figma-color-text-danger, #c0392b);
+    --hijau: var(--figma-color-text-success, #1f7a4d);
+    --kuning: var(--figma-color-text-warning, #c98a00);
+    --infoBg: var(--figma-color-bg-brand-secondary, rgba(13,153,255,.10));
+    --okBg: var(--figma-color-bg-success-secondary, rgba(31,122,77,.12));
+    --peringatanBg: var(--figma-color-bg-warning-secondary, rgba(201,138,0,.14));
+    --galatBg: var(--figma-color-bg-danger-secondary, rgba(192,57,43,.12));
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html, body { margin: 0; padding: 0; height: 100%; }
+  body {
+    font: 11px/1.45 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: var(--teks);
+    background: var(--bg);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  header {
+    padding: 14px 16px 10px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 0 0 auto;
+  }
+  .tutup {
+    margin-left: auto; flex: 0 0 auto;
+    width: 26px; height: 26px; border-radius: 6px;
+    border: 1px solid var(--border); background: transparent;
+    color: var(--teks2); font-size: 15px; line-height: 1; cursor: pointer;
+  }
+  .tutup:hover { background: var(--bg2, var(--border)); }
+  .logo {
+    width: 36px; height: 36px; border-radius: 10px;
+    background: var(--figma-color-bg-brand, #E8CBAA);
+    color: var(--figma-color-text-onbrand, #4A3427);
+    display: flex; align-items: center; justify-content: center;
+    font: 22px/1 "Amiri Quran", "Scheherazade New", "Noto Naskh Arabic", serif;
+    flex: 0 0 auto;
+  }
+  .kepala h1 { margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .1px; }
+  .kepala p { margin: 1px 0 0; font-size: 10.5px; color: var(--teks2); }
+  nav {
+    display: flex; gap: 2px; padding: 8px 12px;
+    border-bottom: 1px solid var(--border);
+    flex: 0 0 auto;
+  }
+  nav button {
+    flex: 1 1 0; border: 0; background: transparent; color: var(--teks2);
+    padding: 7px 4px; border-radius: 6px; font: inherit; font-weight: 500;
+    cursor: pointer;
+  }
+  nav button:hover { background: var(--bg2); color: var(--teks); }
+  nav button.aktif { background: var(--bg3); color: var(--teks); }
+  :focus-visible { outline: 2px solid var(--biru); outline-offset: 2px; }
+  nav button:focus-visible, button.tombol:focus-visible, .drop:focus-visible,
+  input:focus-visible, textarea:focus-visible, select:focus-visible, summary:focus-visible {
+    outline: 2px solid var(--biru); outline-offset: 2px;
+  }
+  main { flex: 1 1 auto; overflow-y: auto; padding: 14px 16px 22px; }
+  main::-webkit-scrollbar { width: 8px; }
+  main::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+  section[data-panel] { display: none; }
+  section[data-panel].aktif { display: block; }
+  h2 { margin: 0 0 3px; font-size: 12px; font-weight: 600; }
+  .ket { margin: 0 0 12px; color: var(--teks2); font-size: 10.5px; }
+  label.bidang { display: block; margin: 0 0 10px; }
+  label.bidang > span { display: block; margin-bottom: 4px; color: var(--teks2); font-weight: 500; }
+  input[type="text"], input[type="search"], textarea, select {
+    width: 100%; border: 1px solid var(--border); border-radius: 6px;
+    background: var(--bg); color: var(--teks); font: inherit; padding: 7px 8px;
+    outline: none;
+  }
+  input:focus, textarea:focus, select:focus { border-color: var(--biru); }
+  textarea { resize: vertical; min-height: 68px; }
+  .arab { font-family: "Amiri Quran", "Scheherazade New", "Noto Naskh Arabic", serif; font-size: 16px; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 10px; }
+  .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0 8px; }
+  .cek { display: flex; align-items: flex-start; gap: 7px; margin: 0 0 8px; cursor: pointer; }
+  .cek input { margin: 2px 0 0; flex: 0 0 auto; }
+  .cek span { color: var(--teks); }
+  .cek small { display: block; color: var(--teks2); font-size: 10px; }
+  button.tombol {
+    border: 1px solid var(--border); background: var(--bg2); color: var(--teks);
+    border-radius: 6px; padding: 8px 10px; font: inherit; font-weight: 500;
+    cursor: pointer;
+  }
+  button.tombol:hover { background: var(--bg3); }
+  button.tombol.utama { background: var(--biru); color: var(--biruTeks); border-color: transparent; }
+  button.tombol.utama:hover { filter: brightness(.95); }
+  button.tombol.bahaya { color: var(--merah); }
+  button:disabled { opacity: .45; cursor: not-allowed; }
+  .baris { display: flex; gap: 8px; align-items: center; }
+  .baris > * { flex: 1 1 auto; }
+  .baris > .kecil { flex: 0 0 auto; }
+  .drop {
+    border: 1.5px dashed var(--border); border-radius: 10px; padding: 16px 12px;
+    text-align: center; cursor: pointer; background: var(--bg2); margin-bottom: 10px;
+  }
+  .drop.aktif { border-color: var(--biru); background: var(--bg3); }
+  .drop strong { display: block; font-size: 11.5px; margin-bottom: 2px; }
+  .drop span { color: var(--teks2); font-size: 10.5px; }
+  .daftar { margin: 0 0 10px; }
+  .item {
+    display: flex; align-items: center; gap: 8px; padding: 7px 8px;
+    border: 1px solid var(--border); border-radius: 7px; margin-bottom: 5px;
+    background: var(--bg2);
+  }
+  .item .nama { flex: 1 1 auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .item .ukuran { color: var(--teks2); font-size: 10px; flex: 0 0 auto; }
+  .item button { flex: 0 0 auto; border: 0; background: transparent; color: var(--teks2); cursor: pointer; font-size: 14px; line-height: 1; padding: 2px 4px; }
+  .item button:hover { color: var(--merah); }
+  .kotak {
+    border: 1px solid var(--border); border-radius: 8px; padding: 10px;
+    background: var(--bg2); margin-bottom: 10px;
+  }
+  .kotak h3 { margin: 0 0 6px; font-size: 11px; font-weight: 600; }
+  .pesan {
+    border-radius: 7px; padding: 8px 10px; margin: 8px 0;
+    font-size: 10.5px; white-space: pre-wrap; display: none;
+  }
+  .pesan.tampil { display: block; }
+  .pesan.info { background: var(--infoBg); color: var(--teks); }
+  .pesan.ok { background: var(--okBg); color: var(--hijau); }
+  .pesan.peringatan { background: var(--peringatanBg); color: var(--kuning); }
+  .pesan.galat { background: var(--galatBg); color: var(--merah); }
+  .kosong { text-align: center; color: var(--teks2); padding: 26px 12px; border: 1px dashed var(--border); border-radius: 10px; }
+  .kosong b { display: block; color: var(--teks); margin-bottom: 3px; font-size: 11.5px; }
+  .tok {
+    border: 1px solid var(--border); border-radius: 7px; padding: 7px;
+    margin-bottom: 6px; background: var(--bg);
+  }
+  .tok .atas { display: flex; gap: 6px; align-items: center; margin-bottom: 6px; }
+  .tok .atas input { flex: 1 1 auto; }
+  .tok .bawah { display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: 6px; align-items: center; }
+  .tok .bawah select { padding: 5px 6px; }
+  .tok .bawah label { display: flex; align-items: center; gap: 4px; color: var(--teks2); white-space: nowrap; }
+  .tok .bawah input[type="checkbox"] { margin: 0; }
+  .tok .hapus {
+    border: 0; background: transparent; color: var(--teks2); font-size: 15px;
+    cursor: pointer; padding: 0 3px; flex: 0 0 auto;
+  }
+  .tok .hapus:hover { color: var(--merah); }
+  .info-id { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 10px; color: var(--teks2); word-break: break-all; margin-bottom: 8px; }
+  .kaki { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); }
+  .badge { display: inline-block; padding: 1px 6px; border-radius: 999px; background: var(--bg3); color: var(--teks2); font-size: 9.5px; }
+  .progress { height: 4px; border-radius: 2px; background: var(--bg3); overflow: hidden; margin: 8px 0 4px; display: none; }
+  .progress.tampil { display: block; }
+  .progress > i { display: block; height: 100%; width: 0; background: var(--biru); transition: width .15s; }
+  .tip { color: var(--teks2); font-size: 10px; margin: 6px 0 0; }
+  a { color: var(--biru); }
+</style>
+</head>
+<body>
+  <header>
+    <div class="logo">ض</div>
+    <div class="kepala">
+      <h1>Stiker Arab &mdash; Rumah Lam</h1>
+      <p id="fontInfo">Memuat font&hellip;</p>
+    </div>
+    <button type="button" id="tutupPlugin" class="tutup" aria-label="Tutup plugin" title="Tutup plugin">&times;</button>
+  </header>
+
+  <nav role="tablist" aria-label="Bagian plugin">
+    <button type="button" role="tab" id="tab-impor" data-tab="impor" class="aktif" aria-controls="panel-impor" aria-selected="true" tabindex="0">Impor</button>
+    <button type="button" role="tab" id="tab-edit" data-tab="edit" aria-controls="panel-edit" aria-selected="false" tabindex="-1">Edit</button>
+    <button type="button" role="tab" id="tab-teks" data-tab="teks" aria-controls="panel-teks" aria-selected="false" tabindex="-1">Teks</button>
+    <button type="button" role="tab" id="tab-ekspor" data-tab="ekspor" aria-controls="panel-ekspor" aria-selected="false" tabindex="-1">Ekspor</button>
+  </nav>
+
+  <main>
+    <!-- ================= IMPOR ================= -->
+    <section data-panel="impor" id="panel-impor" role="tabpanel" aria-labelledby="tab-impor" aria-hidden="false" class="aktif">
+      <h2>Impor JSON final</h2>
+      <p class="ket">Berkas <code>out/final/Sxxx.json</code> dari alur_qac.py. Bisa beberapa sekaligus.</p>
+
+      <div class="drop" id="drop" role="button" tabindex="0" aria-label="Pilih atau lepas berkas JSON; tekan Enter atau Spasi untuk memilih berkas">
+        <strong>Pilih atau lepas berkas JSON</strong>
+        <span>Klik di sini, tekan Enter/Spasi, atau tarik berkas ke area ini</span>
+        <input type="file" id="file" accept=".json,application/json" multiple hidden>
+      </div>
+
+      <div class="daftar" id="daftarBerkas"></div>
+
+      <details class="kotak">
+        <summary style="cursor:pointer;font-weight:600">Atau tempel JSON</summary>
+        <textarea id="paste" class="arab" dir="rtl" style="margin-top:8px;min-height:80px" placeholder='{"skema":"rumah-lam-alur-2","stickers":[...]}'></textarea>
+        <button class="tombol" id="tempel" style="margin-top:6px">Tambah dari tempelan</button>
+      </details>
+
+      <div class="grid2">
+        <label class="bidang"><span>Jumlah kolom</span>
+          <select id="optKolom">
+            <option value="2">2 kolom</option>
+            <option value="3">3 kolom</option>
+            <option value="4" selected>4 kolom</option>
+            <option value="5">5 kolom</option>
+            <option value="6">6 kolom</option>
+          </select>
+        </label>
+        <label class="bidang"><span>Lebar kartu</span>
+          <select id="optLebar">
+            <option value="160">160 px</option>
+            <option value="180">180 px</option>
+            <option value="200" selected>200 px</option>
+            <option value="240">240 px</option>
+            <option value="280">280 px</option>
+          </select>
+        </label>
+      </div>
+      <label class="cek"><input type="checkbox" id="optTerjemahan" checked><span>Terjemahan Indonesia &amp; Inggris<small>Tampil di bawah kata Arab.</small></span></label>
+      <label class="cek"><input type="checkbox" id="optIrab"><span>I&rsquo;rab<small>Tampil di bawah terjemahan (kartu jadi lebih tinggi).</small></span></label>
+      <label class="cek"><input type="checkbox" id="optSambung" checked><span>Sambung otomatis (ZWJ)<small>Merapikan sambungan huruf antar-token.</small></span></label>
+      <label class="cek"><input type="checkbox" id="optHapus"><span>Hapus wadah Rumah Lam sebelumnya<small>Berguna saat mengulang impor.</small></span></label>
+
+      <button class="tombol utama" id="buat" style="width:100%;margin-top:8px">Buat stiker</button>
+      <div class="progress" id="progresImpor"><i></i></div>
+      <div class="pesan" id="logImpor"></div>
+    </section>
+
+    <!-- ================= EDIT ================= -->
+    <section data-panel="edit" id="panel-edit" role="tabpanel" aria-labelledby="tab-edit" aria-hidden="true">
+      <h2>Edit stiker terpilih <span class="badge" id="editKotor" hidden>belum diterapkan</span></h2>
+      <p class="ket">Klik satu frame stiker di kanvas. Perubahan diterapkan ke frame itu.</p>
+
+      <div id="editKosong" class="kosong">
+        <b>Belum ada stiker terpilih</b>
+        Pilih satu frame stiker untuk menyunting teks dan warnanya.
+      </div>
+
+      <div id="editIsi" hidden>
+        <div class="info-id" id="eId"></div>
+
+        <div class="grid3">
+          <label class="bidang"><span>Latar</span>
+            <select id="eBg">
+              <option value="coklat">coklat</option>
+              <option value="ungu">ungu</option>
+              <option value="abu">abu</option>
+              <option value="putih">putih</option>
+            </select>
+          </label>
+          <label class="bidang"><span>Bentuk</span>
+            <select id="eShape">
+              <option value="kotak">kotak</option>
+              <option value="oval">oval</option>
+              <option value="daun">daun</option>
+              <option value="lingkaran">lingkaran</option>
+            </select>
+          </label>
+          <label class="bidang"><span>Lingkar</span>
+            <select id="eCircle">
+              <option value="">tanpa</option>
+              <option value="kuning">kuning</option>
+              <option value="hijau">hijau</option>
+              <option value="merah">merah</option>
+            </select>
+          </label>
+        </div>
+
+        <label class="bidang"><span>Indonesia</span><input type="text" id="eInd"></label>
+        <label class="bidang"><span>Inggris</span><input type="text" id="eEng"></label>
+        <label class="bidang"><span>I&rsquo;rab</span><textarea id="eIrab" class="arab" dir="rtl" style="min-height:58px"></textarea></label>
+
+        <h3 style="font-size:11px;margin:12px 0 6px">Token Arab <span class="badge" id="eJumlahToken">0</span></h3>
+        <p class="tip" style="margin:0 0 8px">Urutan logis: token pertama tampil paling kanan.</p>
+        <div id="daftarToken"></div>
+        <button class="tombol" id="tambahToken" style="width:100%;margin:2px 0 10px">+ Tambah token</button>
+
+        <label class="cek"><input type="checkbox" id="edTerjemahan"><span>Tampilkan terjemahan pada kartu ini</span></label>
+        <label class="cek"><input type="checkbox" id="edIrab"><span>Tampilkan i&rsquo;rab pada kartu ini</span></label>
+
+        <div class="baris" style="margin-top:8px">
+          <button class="tombol" id="normalisasi" title="Buang ZWJ/tatweel dan rapikan spasi">Normalisasi Arab</button>
+          <button class="tombol utama" id="terapkan">Terapkan</button>
+        </div>
+        <div class="pesan" id="logEdit"></div>
+      </div>
+    </section>
+
+    <!-- ================= TEKS ================= -->
+    <section data-panel="teks" id="panel-teks" role="tabpanel" aria-labelledby="tab-teks" aria-hidden="true">
+      <h2>Buat dari teks Arab</h2>
+      <p class="ket">Satu baris menjadi satu kartu. Gunakan &ldquo;Pecah per kata&rdquo; untuk memecah kalimat.</p>
+      <textarea id="teksArab" class="arab" dir="rtl" style="min-height:110px" placeholder="وَالْفَتْحُ&#10;إِذَا جَاءَ"></textarea>
+      <div class="baris" style="margin:8px 0">
+        <button class="tombol" id="normTeks">Normalisasi</button>
+        <button class="tombol" id="pecahKata">Pecah per kata</button>
+      </div>
+      <button class="tombol utama" id="buatTeks" style="width:100%">Buat kartu dari teks</button>
+      <div class="pesan" id="logTeks"></div>
+
+      <div class="kaki">
+        <h2>Cari &amp; ganti per token</h2>
+        <p class="ket">Cocokkan token tanpa harakat, lalu ganti di semua stiker pada halaman ini.</p>
+        <div class="grid2">
+          <label class="bidang"><span>Cari</span><input type="text" id="cari" class="arab" dir="rtl"></label>
+          <label class="bidang"><span>Ganti dengan</span><input type="text" id="ganti" class="arab" dir="rtl"></label>
+        </div>
+        <button class="tombol" id="gantiSemua" style="width:100%">Ganti di halaman</button>
+        <div class="pesan" id="logGanti"></div>
+      </div>
+
+      <div class="kaki">
+        <h2>Pilihan tampilan</h2>
+        <p class="ket">Opsi ini dipakai saat impor dan saat menerapkan edit.</p>
+        <div class="grid2">
+          <label class="bidang"><span>Kolom</span>
+            <select id="optKolom2">
+              <option value="2">2</option><option value="3">3</option>
+              <option value="4" selected>4</option><option value="5">5</option><option value="6">6</option>
+            </select>
+          </label>
+          <label class="bidang"><span>Lebar kartu</span>
+            <select id="optLebar2">
+              <option value="160">160 px</option><option value="180">180 px</option>
+              <option value="200" selected>200 px</option><option value="240">240 px</option><option value="280">280 px</option>
+            </select>
+          </label>
+        </div>
+        <label class="cek"><input type="checkbox" id="optTerjemahan2" checked><span>Tampilkan terjemahan</span></label>
+        <label class="cek"><input type="checkbox" id="optIrab2"><span>Tampilkan i&rsquo;rab</span></label>
+        <label class="cek"><input type="checkbox" id="optSambung2" checked><span>Sambung otomatis (ZWJ)</span></label>
+        <label class="cek"><input type="checkbox" id="optHapus2"><span>Hapus wadah Rumah Lam sebelumnya</span></label>
+      </div>
+    </section>
+
+    <!-- ================= EKSPOR ================= -->
+    <section data-panel="ekspor" id="panel-ekspor" role="tabpanel" aria-labelledby="tab-ekspor" aria-hidden="true">
+      <h2>Ekspor PNG</h2>
+      <p class="ket">Pilih frame stiker di kanvas (bukan wadahnya), lalu ekspor. Lebih dari satu berkas akan diunduh sebagai ZIP.</p>
+      <label class="bidang"><span>Skala</span>
+        <select id="skala">
+          <option value="1">1&times;</option>
+          <option value="2" selected>2&times;</option>
+          <option value="3">3&times;</option>
+          <option value="4">4&times;</option>
+        </select>
+      </label>
+      <div class="baris" style="margin-bottom:10px">
+        <button class="tombol" id="pilihSemua">Pilih semua stiker</button>
+        <button class="tombol utama" id="ekspor">Ekspor pilihan</button>
+      </div>
+      <div class="progress" id="progresEkspor"><i></i></div>
+      <div class="pesan" id="logEkspor"></div>
+      <button class="tombol" id="unduhUlang" hidden style="width:100%;margin-top:2px">Coba unduh lagi</button>
+
+      <div class="kaki">
+        <h2>Catatan</h2>
+        <p class="ket" style="margin-bottom:6px">Nama berkas diambil dari nama frame stiker, misalnya <code>S110A001W001P77330.png</code>.</p>
+        <p class="ket" style="margin:0">Jika unduhan diblokir, coba ekspor satu per satu atau jalankan Figma Desktop.</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+  const $ = function (id) { return document.getElementById(id); };
+
+  let ambilTimer = null;
+
+  function pilihTab(nama) {
+    document.querySelectorAll('nav button').forEach(function (b) {
+      const aktif = b.getAttribute('data-tab') === nama;
+      b.classList.toggle('aktif', aktif);
+      b.setAttribute('aria-selected', aktif ? 'true' : 'false');
+      b.tabIndex = aktif ? 0 : -1;
+    });
+    document.querySelectorAll('section[data-panel]').forEach(function (p) {
+      const aktif = p.getAttribute('data-panel') === nama;
+      p.classList.toggle('aktif', aktif);
+      p.setAttribute('aria-hidden', aktif ? 'false' : 'true');
+    });
+    if (nama === 'edit') {
+      clearTimeout(ambilTimer);
+      ambilTimer = setTimeout(function () {
+        kirim({ type: 'ambil-pilihan' }, {
+          panel: 'edit', log: 'logEdit', akhir: ['pilihan', 'galat'],
+          sibuk: false, label: 'ambil-pilihan'
+        });
+      }, 150);
+    }
+  }
+  document.querySelectorAll('nav button').forEach(function (b) {
+    b.addEventListener('click', function () { pilihTab(b.getAttribute('data-tab')); });
+  });
+  $('tutupPlugin').addEventListener('click', function () {
+    parent.postMessage({ pluginMessage: { type: 'tutup', id: 'ui-' + (++reqSeq) } }, '*');
+  });
+  document.querySelector('nav').addEventListener('keydown', function (e) {
+    const tab = Array.prototype.slice.call(document.querySelectorAll('nav button'));
+    const i = tab.indexOf(document.activeElement);
+    if (i < 0) return;
+    let j = -1;
+    if (e.key === 'ArrowRight') j = (i + 1) % tab.length;
+    else if (e.key === 'ArrowLeft') j = (i - 1 + tab.length) % tab.length;
+    else if (e.key === 'Home') j = 0;
+    else if (e.key === 'End') j = tab.length - 1;
+    if (j >= 0) { e.preventDefault(); tab[j].focus(); tab[j].click(); }
+  });
+
+  // --------------------------------------------------------------- opsi
+  // Fallback hanya untuk nilai yang benar-benar bukan angka (NaN), bukan untuk 0.
+  function angkaAman(nilai, cadangan) {
+    const n = Number(nilai);
+    return Number.isFinite(n) ? n : cadangan;
+  }
+
+  function bacaOpsi() {
+    return {
+      kolom: angkaAman($('optKolom').value, 4),
+      lebarKartu: angkaAman($('optLebar').value, 200),
+      tampilTerjemahan: $('optTerjemahan').checked,
+      tampilIrab: $('optIrab').checked,
+      sambung: $('optSambung').checked,
+      hapus: $('optHapus').checked
+    };
+  }
+
+  function terapkanOpsiKeUi(opsi) {
+    if (!opsi) return;
+    if (opsi.kolom) {
+      $('optKolom').value = String(opsi.kolom);
+      $('optKolom2').value = String(opsi.kolom);
+    }
+    if (opsi.lebarKartu) {
+      $('optLebar').value = String(opsi.lebarKartu);
+      $('optLebar2').value = String(opsi.lebarKartu);
+    }
+    if (typeof opsi.tampilTerjemahan === 'boolean') {
+      $('optTerjemahan').checked = opsi.tampilTerjemahan;
+      $('optTerjemahan2').checked = opsi.tampilTerjemahan;
+    }
+    if (typeof opsi.tampilIrab === 'boolean') {
+      $('optIrab').checked = opsi.tampilIrab;
+      $('optIrab2').checked = opsi.tampilIrab;
+    }
+    if (typeof opsi.sambung === 'boolean') {
+      $('optSambung').checked = opsi.sambung;
+      $('optSambung2').checked = opsi.sambung;
+    }
+    if (typeof opsi.hapus === 'boolean') {
+      $('optHapus').checked = opsi.hapus;
+      $('optHapus2').checked = opsi.hapus;
+    }
+  }
+
+  const pasanganOpsi = [
+    ['optKolom', 'optKolom2'], ['optLebar', 'optLebar2'],
+    ['optTerjemahan', 'optTerjemahan2'], ['optIrab', 'optIrab2'],
+    ['optSambung', 'optSambung2'], ['optHapus', 'optHapus2']
+  ];
+  pasanganOpsi.forEach(function (p) {
+    const a = $(p[0]);
+    const b = $(p[1]);
+    a.addEventListener('change', function () {
+      if (a.type === 'checkbox') b.checked = a.checked; else b.value = a.value;
+    });
+    b.addEventListener('change', function () {
+      if (b.type === 'checkbox') a.checked = b.checked; else a.value = b.value;
+    });
+  });
+
+  // ---------------------------------------------------------- log & pesan
+  const PETA_LOG = {
+    impor: 'logImpor', edit: 'logEdit', teks: 'logTeks',
+    ekspor: 'logEkspor', ganti: 'logGanti'
+  };
+  function logPanel(nama) {
+    if (nama && PETA_LOG[nama]) return PETA_LOG[nama];
+    const aktif = document.querySelector('section[data-panel].aktif');
+    return (aktif && PETA_LOG[aktif.getAttribute('data-panel')]) || 'logImpor';
+  }
+  function tampilLog(id, teks, jenis) {
+    const el = $(id);
+    if (!el) return;
+    const t = String(teks == null ? '' : teks);
+    // Log gagal tidak boleh ditimpa oleh pesan sukses/info berikutnya.
+    if (el.classList.contains('galat') && jenis !== 'galat') {
+      el.classList.add('tampil');
+      if (t && el.textContent.indexOf(t) < 0) {
+        el.textContent = (el.textContent ? el.textContent + '\n' : '') + t;
+      }
+      return;
+    }
+    el.textContent = t;
+    el.className = 'pesan tampil ' + (jenis || 'info');
+  }
+  function sembunyikanLog(id) {
+    const el = $(id);
+    if (el && !el.classList.contains('galat')) el.className = 'pesan';
+  }
+  function progresTeks(id, teks) {
+    const el = $(id);
+    if (!el || el.classList.contains('galat')) return;
+    el.className = 'pesan tampil info';
+    el.textContent = teks;
+  }
+  function progres(id, dibuat, total) {
+    const el = $(id);
+    el.classList.add('tampil');
+    const isi = el.querySelector('i');
+    isi.style.width = (total ? Math.round((dibuat / total) * 100) : 0) + '%';
+  }
+  function sembunyikanProgres(id) {
+    const el = $(id);
+    if (el) el.classList.remove('tampil');
+  }
+  function setSibuk(v) {
+    ['buat', 'buatTeks', 'ekspor', 'terapkan', 'gantiSemua', 'pilihSemua', 'tempel'].forEach(function (id) {
+      const el = $(id);
+      if (el) el.disabled = v;
+    });
+  }
+
+  // Korelasi request: setiap pesan UI menyisipkan id; balasan tanpa id
+  // (plugin lama) tetap dicocokkan berdasarkan jenis pesan akhir.
+  let reqSeq = 0;
+  const menunggu = new Map();
+  const sibukReq = new Set();
+  const BATAS_WAKTU = 30000;
+
+  function lepasSibuk(id) {
+    if (id) sibukReq.delete(id);
+    if (!sibukReq.size) setSibuk(false);
+  }
+  function lepasSemua() {
+    menunggu.forEach(function (r) { clearTimeout(r.timer); });
+    menunggu.clear();
+    sibukReq.clear();
+    setSibuk(false);
+  }
+  function jadwalkanTimeout(r) {
+    r.timer = setTimeout(function () {
+      if (!menunggu.has(r.id)) return;
+      menunggu.delete(r.id);
+      lepasSibuk(r.id);
+      if (r.progres) sembunyikanProgres(r.progres);
+      tampilLog(r.log, 'Permintaan "' + r.label + '" tidak mendapat balasan dalam ' +
+        (r.waktu / 1000) + ' detik. Periksa Figma lalu coba lagi.', 'galat');
+    }, r.waktu);
+  }
+  function perpanjang(id, r) {
+    if (!r || !menunggu.has(id)) return;
+    clearTimeout(r.timer);
+    jadwalkanTimeout(r);
+  }
+  function selesaikan(id) {
+    const r = menunggu.get(id);
+    if (!r) return null;
+    clearTimeout(r.timer);
+    menunggu.delete(id);
+    lepasSibuk(id);
+    return r;
+  }
+  function kirim(pesan, opsi) {
+    opsi = opsi || {};
+    const id = 'ui-' + (++reqSeq);
+    pesan.id = id;
+    const r = {
+      id: id,
+      panel: opsi.panel || 'impor',
+      log: opsi.log || logPanel(opsi.panel),
+      akhir: opsi.akhir || [],
+      progres: opsi.progres || null,
+      label: opsi.label || pesan.type,
+      waktu: opsi.waktu || BATAS_WAKTU,
+      timer: null
+    };
+    if (opsi.sibuk !== false) { sibukReq.add(id); setSibuk(true); }
+    menunggu.set(id, r);
+    if (opsi.tunggu !== false) jadwalkanTimeout(r);
+    parent.postMessage({ pluginMessage: pesan }, '*');
+    return id;
+  }
+  function cocokPermintaan(msg) {
+    if (msg.id && menunggu.has(msg.id)) return { id: msg.id, req: menunggu.get(msg.id) };
+    for (const pasangan of menunggu) {
+      if (pasangan[1].akhir.indexOf(msg.type) >= 0) {
+        return { id: pasangan[0], req: pasangan[1] };
+      }
+    }
+    return null;
+  }
+  function ukuranTeks(n) {
+    if (n < 1024) return n + ' B';
+    if (n < 1048576) return (n / 1024).toFixed(1) + ' KB';
+    return (n / 1048576).toFixed(2) + ' MB';
+  }
+
+  // -------------------------------------------------------------- impor
+  let berkas = [];
+
+  function renderBerkas() {
+    const box = $('daftarBerkas');
+    box.innerHTML = '';
+    berkas.forEach(function (b, i) {
+      const item = document.createElement('div');
+      item.className = 'item';
+      const nama = document.createElement('div');
+      nama.className = 'nama';
+      nama.textContent = b.name;
+      const ukuran = document.createElement('div');
+      ukuran.className = 'ukuran';
+      ukuran.textContent = ukuranTeks(b.ukuran || b.text.length);
+      const hapus = document.createElement('button');
+      hapus.textContent = '\u00d7';
+      hapus.title = 'Buang';
+      hapus.addEventListener('click', function () {
+        berkas.splice(i, 1);
+        renderBerkas();
+      });
+      item.appendChild(nama);
+      item.appendChild(ukuran);
+      item.appendChild(hapus);
+      box.appendChild(item);
+    });
+  }
+
+  const BATAS_BERKAS = 20 * 1024 * 1024;
+
+  function bacaBerkas(file) {
+    return new Promise(function (resolve, reject) {
+      const r = new FileReader();
+      r.onload = function () { resolve(String(r.result || '')); };
+      r.onerror = function () { reject(r.error || new Error('Gagal membaca berkas')); };
+      r.readAsText(file, 'utf-8');
+    });
+  }
+
+  // Validasi awal di UI, sebelum berkas dikirim ke plugin.
+  function periksaIsiJson(teks, nama) {
+    let data;
+    try { data = JSON.parse(teks); }
+    catch (e) { throw new Error(nama + ': JSON tidak valid (' + e.message + ')'); }
+    const daftar = Array.isArray(data) ? data : (data && data.stickers);
+    if (!Array.isArray(daftar)) throw new Error(nama + ': tidak memiliki "stickers" berupa array');
+    if (!Array.isArray(data) && data.skema !== 'rumah-lam-alur-2') {
+      throw new Error(nama + ': skema harus "rumah-lam-alur-2"');
+    }
+    return daftar;
+  }
+
+  function tambahSatu(nama, teks, ukuran) {
+    const besar = ukuran == null ? teks.length : ukuran;
+    if (besar > BATAS_BERKAS) {
+      tampilLog('logImpor', nama + ' (' + ukuranTeks(besar) + ') melebihi batas 20 MB; berkas dilewati.', 'galat');
+      return false;
+    }
+    try { periksaIsiJson(teks, nama); }
+    catch (e) { tampilLog('logImpor', e.message, 'galat'); return false; }
+    const duplikat = berkas.some(function (b) { return b.name.toLowerCase() === nama.toLowerCase(); });
+    berkas.push({ name: nama, text: teks, ukuran: besar });
+    if (duplikat) {
+      tampilLog('logImpor', 'Nama berkas "' + nama + '" sudah ada; tetap ditambahkan. Pastikan isinya tidak duplikat.', 'peringatan');
+    }
+    return true;
+  }
+
+  async function tambahBerkas(files) {
+    for (let i = 0; i < files.length; i++) {
+      const f = files[i];
+      if (!/\.json$/i.test(f.name) && f.type !== 'application/json') continue;
+      if (f.size > BATAS_BERKAS) {
+        tampilLog('logImpor', f.name + ' (' + ukuranTeks(f.size) + ') melebihi batas 20 MB; berkas dilewati.', 'galat');
+        continue;
+      }
+      try {
+        const teks = await bacaBerkas(f);
+        tambahSatu(f.name, teks, f.size);
+      } catch (e) {
+        tampilLog('logImpor', 'Gagal membaca ' + f.name + ': ' + e.message, 'galat');
+      }
+    }
+    renderBerkas();
+  }
+
+  const drop = $('drop');
+  drop.addEventListener('click', function (e) {
+    if (e.target === $('file')) return;
+    $('file').click();
+  });
+  drop.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
+      e.preventDefault();
+      $('file').click();
+    }
+  });
+  $('file').addEventListener('click', function (e) { e.stopPropagation(); });
+  drop.addEventListener('dragenter', function (e) { e.preventDefault(); drop.classList.add('aktif'); });
+  drop.addEventListener('dragover', function (e) {
+    e.preventDefault();
+    if (e.dataTransfer) e.dataTransfer.dropEffect = 'copy';
+    drop.classList.add('aktif');
+  });
+  drop.addEventListener('dragleave', function (e) {
+    // relatedTarget masih di dalam drop = flicker saat lewat child element.
+    if (e.relatedTarget && drop.contains(e.relatedTarget)) return;
+    drop.classList.remove('aktif');
+  });
+  drop.addEventListener('drop', function (e) {
+    e.preventDefault();
+    drop.classList.remove('aktif');
+    tambahBerkas(e.dataTransfer && e.dataTransfer.files ? e.dataTransfer.files : []);
+  });
+  $('file').addEventListener('change', function (e) {
+    tambahBerkas(e.target.files);
+    e.target.value = '';
+  });
+
+  $('tempel').addEventListener('click', function () {
+    const teks = $('paste').value.trim();
+    if (!teks) {
+      tampilLog('logImpor', 'Tempelan masih kosong.', 'peringatan');
+      return;
+    }
+    try {
+      const daftar = periksaIsiJson(teks, 'tempelan');
+      if (tambahSatu('tempelan-' + (berkas.length + 1) + '.json', teks, teks.length)) {
+        $('paste').value = '';
+        renderBerkas();
+        tampilLog('logImpor', 'Tempelan ditambahkan (' + daftar.length + ' kartu).', 'ok');
+      }
+    } catch (e) {
+      tampilLog('logImpor', e.message, 'galat');
+    }
+  });
+
+  $('buat').addEventListener('click', function () {
+    const tempel = $('paste').value.trim();
+    if (tempel) {
+      try {
+        periksaIsiJson(tempel, 'tempelan');
+        tambahSatu('tempelan-' + (berkas.length + 1) + '.json', tempel, tempel.length);
+        $('paste').value = '';
+        renderBerkas();
+      } catch (e) {
+        tampilLog('logImpor', e.message, 'galat');
+        return;
+      }
+    }
+    if (!berkas.length) {
+      tampilLog('logImpor', 'Tambahkan minimal satu berkas JSON final.', 'peringatan');
+      return;
+    }
+    sembunyikanLog('logImpor');
+    progres('progresImpor', 0, 1);
+    kirim({
+      type: 'impor',
+      files: berkas.map(function (b) { return { name: b.name, text: b.text }; }),
+      opsi: bacaOpsi()
+    }, {
+      panel: 'impor', log: 'logImpor', progres: 'progresImpor',
+      akhir: ['hasil-impor', 'galat'], label: 'impor'
+    });
+  });
+
+  // --------------------------------------------------------------- edit
+  let editCard = null;
+  let editTokens = [];
+  let editDirty = false;
+  let pilihanTertunda = null;
+  let pilihanTimer = null;
+  let pilihanDitampilkan = '';
+  let pilihanDitolak = '';
+
+  function tandaiEdit(kotor) {
+    editDirty = !!kotor;
+    const badge = $('editKotor');
+    if (badge) badge.hidden = !editDirty;
+    if (!editDirty) pilihanDitolak = '';
+  }
+  // Delegasi menangkap input/change pada field statis maupun token dinamis.
+  $('editIsi').addEventListener('input', function () { if (!$('editIsi').hidden) tandaiEdit(true); });
+  $('editIsi').addEventListener('change', function () { if (!$('editIsi').hidden) tandaiEdit(true); });
+
+  function tandaPilihan(pilihan) {
+    if (!pilihan || pilihan.kosong || !pilihan.card) return 'kosong';
+    return JSON.stringify({ id: pilihan.card.id, card: pilihan.card, opsi: pilihan.opsi });
+  }
+
+  function terimaPilihan(pilihan) {
+    pilihanTertunda = pilihan;
+    clearTimeout(pilihanTimer);
+    pilihanTimer = setTimeout(function () {
+      if (!pilihanTertunda) return;
+      const msg = pilihanTertunda;
+      pilihanTertunda = null;
+      const tanda = tandaPilihan(msg);
+      if (tanda === pilihanDitampilkan) return; // kartu yang sama, jangan timpa editan
+      if (editDirty && tanda !== pilihanDitolak &&
+          !window.confirm('Perubahan pada stiker ini belum diterapkan. Timpa dengan pilihan terbaru?')) {
+        pilihanDitolak = tanda;
+        tampilLog('logEdit', 'Perubahan disimpan sementara; pilihan baru diabaikan. Klik Terapkan untuk menyimpan.', 'peringatan');
+        return;
+      }
+      pilihanDitolak = '';
+      tampilkanEdit(msg);
+    }, 180);
+  }
+
+  function setNilai(id, nilai) {
+    const el = $(id);
+    if (!el) return;
+    const teks = nilai == null ? '' : String(nilai);
+    if (el.tagName === 'SELECT') {
+      const ada = Array.prototype.some.call(el.options, function (o) { return o.value === teks; });
+      if (!ada && teks !== '') {
+        tampilLog('logEdit', 'Nilai "' + teks + '" untuk ' + id + ' tidak dikenal; memakai ' +
+          (el.options.length ? el.options[0].value : '(kosong)') + '.', 'peringatan');
+      }
+      el.value = ada ? teks : (el.options.length ? el.options[0].value : '');
+    } else {
+      el.value = teks;
+    }
+  }
+
+  function pilihanWarna(nilai, daftar, saat) {
+    const sel = document.createElement('select');
+    daftar.forEach(function (w) {
+      const o = document.createElement('option');
+      o.value = w;
+      o.textContent = w;
+      sel.appendChild(o);
+    });
+    sel.value = daftar.indexOf(nilai) >= 0 ? nilai : daftar[0];
+    sel.addEventListener('change', function () { saat(sel.value); });
+    return sel;
+  }
+
+  function renderTokens() {
+    const box = $('daftarToken');
+    box.innerHTML = '';
+    $('eJumlahToken').textContent = String(editTokens.length);
+    editTokens.forEach(function (tok, i) {
+      const kartu = document.createElement('div');
+      kartu.className = 'tok';
+
+      const atas = document.createElement('div');
+      atas.className = 'atas';
+      const teks = document.createElement('input');
+      teks.type = 'text';
+      teks.className = 'arab';
+      teks.dir = 'rtl';
+      teks.placeholder = 'teks Arab';
+      teks.value = tok.text || '';
+      teks.addEventListener('input', function () { tok.text = teks.value; });
+      const hapus = document.createElement('button');
+      hapus.className = 'hapus';
+      hapus.textContent = '\u00d7';
+      hapus.title = 'Hapus token';
+      hapus.addEventListener('click', function () {
+        editTokens.splice(i, 1);
+        renderTokens();
+        if (!$('editIsi').hidden) tandaiEdit(true);
+      });
+      atas.appendChild(teks);
+      atas.appendChild(hapus);
+
+      const bawah = document.createElement('div');
+      bawah.className = 'bawah';
+
+      const jenis = document.createElement('select');
+      [['text', 'teks'], ['pill', 'pill']].forEach(function (p) {
+        const o = document.createElement('option');
+        o.value = p[0];
+        o.textContent = p[1];
+        jenis.appendChild(o);
+      });
+      jenis.value = tok.type === 'pill' ? 'pill' : 'text';
+      jenis.title = 'Jenis token';
+      jenis.addEventListener('change', function () {
+        tok.type = jenis.value;
+        renderTokens();
+      });
+
+      const warna = pilihanWarna(tok.color || 'hitam', ['hitam', 'hijau', 'merah', 'kuning'], function (v) {
+        tok.color = v;
+      });
+      warna.title = 'Warna huruf';
+
+      bawah.appendChild(jenis);
+      bawah.appendChild(warna);
+
+      if (tok.type === 'pill') {
+        const isi = pilihanWarna(tok.fill || 'putih', ['kuning', 'hijau', 'merah', 'putih', 'coklat'], function (v) {
+          tok.fill = v;
+          if (v === 'coklat') tok.border = 'putih';
+          renderTokens();
+        });
+        isi.title = 'Warna pill';
+        bawah.appendChild(isi);
+
+        const label = document.createElement('label');
+        const cek = document.createElement('input');
+        cek.type = 'checkbox';
+        cek.checked = tok.border === 'putih' || tok.fill === 'coklat';
+        cek.disabled = tok.fill === 'coklat' || tok.fill === 'putih';
+        cek.addEventListener('change', function () {
+          tok.border = cek.checked ? 'putih' : null;
+        });
+        label.appendChild(cek);
+        label.appendChild(document.createTextNode('border'));
+        label.title = 'Border putih';
+        bawah.appendChild(label);
+      } else {
+        const kosong1 = document.createElement('span');
+        const kosong2 = document.createElement('span');
+        bawah.appendChild(kosong1);
+        bawah.appendChild(kosong2);
+      }
+
+      kartu.appendChild(atas);
+      kartu.appendChild(bawah);
+      box.appendChild(kartu);
+    });
+  }
+
+  function tampilkanEdit(pilihan) {
+    const card = pilihan && pilihan.card ? pilihan.card : null;
+    const opsi = pilihan ? pilihan.opsi : null;
+    if (!card) {
+      editCard = null;
+      editTokens = [];
+      $('editKosong').hidden = false;
+      $('editIsi').hidden = true;
+      tandaiEdit(false);
+      pilihanDitampilkan = 'kosong';
+      return;
+    }
+    try { editCard = JSON.parse(JSON.stringify(card)); }
+    catch (e) {
+      tampilLog('logEdit', 'Gagal membaca data kartu: ' + e.message, 'galat');
+      return;
+    }
+    editTokens = (card.ar || []).map(function (t) {
+      return {
+        text: t.text || '',
+        type: t.type === 'pill' ? 'pill' : 'text',
+        color: t.color || 'hitam',
+        fill: t.fill || 'putih',
+        border: t.border || null
+      };
+    });
+    $('editKosong').hidden = true;
+    $('editIsi').hidden = false;
+    sembunyikanLog('logEdit');
+    $('eId').textContent = card.id || '(tanpa id)';
+    setNilai('eBg', card.bg || 'coklat');
+    setNilai('eShape', card.shape || 'kotak');
+    setNilai('eCircle', card.circle || '');
+    setNilai('eInd', card.ind || '');
+    setNilai('eEng', card.eng || '');
+    setNilai('eIrab', card.irab || '');
+    $('edTerjemahan').checked = opsi ? !!opsi.tampilTerjemahan : true;
+    $('edIrab').checked = opsi ? !!opsi.tampilIrab : false;
+    if (opsi) terapkanOpsiKeUi(opsi);
+    renderTokens();
+    tandaiEdit(false);
+    pilihanDitampilkan = tandaPilihan(pilihan);
+  }
+
+  $('tambahToken').addEventListener('click', function () {
+    editTokens.push({ text: '', type: 'text', color: 'hitam', fill: 'putih', border: null });
+    renderTokens();
+    if (!$('editIsi').hidden) tandaiEdit(true);
+  });
+
+  function normalisasiUi(teks) {
+    let x = String(teks == null ? '' : teks);
+    try { x = x.normalize('NFC'); } catch (e) { /* abaikan */ }
+    return x.replace(/\u200D/g, '').replace(/\u0640/g, '').replace(/\s+/g, ' ').trim();
+  }
+
+  $('normalisasi').addEventListener('click', function () {
+    editTokens = editTokens.map(function (t) {
+      return Object.assign({}, t, { text: normalisasiUi(t.text) });
+    });
+    renderTokens();
+    if (!$('editIsi').hidden) tandaiEdit(true);
+    tampilLog('logEdit', 'Teks token dinormalisasi.', 'ok');
+  });
+
+  $('terapkan').addEventListener('click', function () {
+    if (!editCard) return;
+    let card;
+    try { card = JSON.parse(JSON.stringify(editCard)); }
+    catch (e) { tampilLog('logEdit', 'Gagal menyiapkan kartu: ' + e.message, 'galat'); return; }
+    card.bg = $('eBg').value;
+    card.shape = $('eShape').value;
+    const circle = $('eCircle').value;
+    if (circle) card.circle = circle; else delete card.circle;
+    card.ind = $('eInd').value.trim();
+    card.eng = $('eEng').value.trim();
+    card.irab = $('eIrab').value.trim();
+    card.ar = editTokens.filter(function (t) { return String(t.text || '').trim(); }).map(function (t) {
+      const keluar = { text: normalisasiUi(t.text), type: t.type === 'pill' ? 'pill' : 'text' };
+      if (keluar.type === 'pill') {
+        keluar.fill = t.fill || 'putih';
+        keluar.color = t.color || 'hitam';
+        if (t.border === 'putih' && keluar.fill !== 'putih') keluar.border = 'putih';
+      } else {
+        keluar.color = t.color || 'hitam';
+      }
+      return keluar;
+    });
+    if (!card.ar.length) {
+      tampilLog('logEdit', 'Kartu harus memiliki minimal satu token Arab.', 'peringatan');
+      return;
+    }
+    sembunyikanLog('logEdit');
+    kirim({
+      type: 'terapkan',
+      card: card,
+      opsi: Object.assign(bacaOpsi(), {
+        tampilTerjemahan: $('edTerjemahan').checked,
+        tampilIrab: $('edIrab').checked
+      })
+    }, {
+      panel: 'edit', log: 'logEdit',
+      akhir: ['diterapkan', 'hasil-terapkan', 'galat'], label: 'terapkan'
+    });
+  });
+
+  // --------------------------------------------------------------- teks
+  $('normTeks').addEventListener('click', function () {
+    const hasil = $('teksArab').value.split(/\r?\n/).map(normalisasiUi).filter(Boolean).join('\n');
+    $('teksArab').value = hasil;
+    tampilLog('logTeks', 'Teks dinormalisasi.', 'ok');
+  });
+
+  $('pecahKata').addEventListener('click', function () {
+    const hasil = normalisasiUi($('teksArab').value).split(/\s+/).filter(Boolean).join('\n');
+    $('teksArab').value = hasil;
+    tampilLog('logTeks', 'Teks dipecah menjadi ' + hasil.split('\n').filter(Boolean).length + ' baris.', 'ok');
+  });
+
+  $('buatTeks').addEventListener('click', function () {
+    const teks = $('teksArab').value.trim();
+    if (!teks) {
+      tampilLog('logTeks', 'Teks Arab masih kosong.', 'peringatan');
+      return;
+    }
+    sembunyikanLog('logTeks');
+    kirim({ type: 'buat-teks', teks: teks, opsi: bacaOpsi() }, {
+      panel: 'teks', log: 'logTeks', akhir: ['hasil-teks', 'galat'], label: 'buat-teks'
+    });
+  });
+
+  $('gantiSemua').addEventListener('click', function () {
+    // Spasi di "cari" sengaja dipertahankan; "ganti" boleh string kosong.
+    const cari = $('cari').value;
+    const ganti = $('ganti').value;
+    if (!cari) {
+      tampilLog('logGanti', 'Isi teks yang dicari dulu.', 'peringatan');
+      return;
+    }
+    sembunyikanLog('logGanti');
+    kirim({ type: 'ganti-semua', cari: cari, ganti: ganti }, {
+      panel: 'teks', log: 'logGanti', akhir: ['hasil-ganti', 'galat'], label: 'ganti-semua'
+    });
+  });
+
+  // -------------------------------------------------------------- ekspor
+  function base64KeBytes(b64) {
+    const bin = atob(b64);
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return bytes;
+  }
+
+  function unduhBytes(nama, bytes, mime) {
+    const blob = new Blob([bytes], { type: mime });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = nama;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    // 60 detik: memberi waktu bagi browser/Figma menyelesaikan unduhan.
+    setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+  }
+
+  let tabelCrc = null;
+  function crc32(bytes) {
+    if (!tabelCrc) {
+      tabelCrc = new Uint32Array(256);
+      for (let n = 0; n < 256; n++) {
+        let c = n;
+        for (let k = 0; k < 8; k++) c = (c & 1) ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1);
+        tabelCrc[n] = c >>> 0;
+      }
+    }
+    let c = 0xFFFFFFFF;
+    for (let i = 0; i < bytes.length; i++) c = tabelCrc[(c ^ bytes[i]) & 0xFF] ^ (c >>> 8);
+    return (c ^ 0xFFFFFFFF) >>> 0;
+  }
+
+  function buatZip(files) {
+    const enc = new TextEncoder();
+    const lokal = [];
+    const pusat = [];
+    let offset = 0;
+    const now = new Date();
+    const waktu = ((now.getHours() << 11) | (now.getMinutes() << 5) | (now.getSeconds() >> 1)) & 0xFFFF;
+    const tanggal = (((now.getFullYear() - 1980) << 9) | ((now.getMonth() + 1) << 5) | now.getDate()) & 0xFFFF;
+
+    files.forEach(function (f) {
+      const nama = enc.encode(f.name + '.png');
+      const data = f.bytes;
+      const crc = crc32(data);
+      const lh = new Uint8Array(30 + nama.length);
+      const dv = new DataView(lh.buffer);
+      dv.setUint32(0, 0x04034b50, true);
+      dv.setUint16(4, 20, true);
+      dv.setUint16(6, 0x0800, true);
+      dv.setUint16(8, 0, true);
+      dv.setUint16(10, waktu, true);
+      dv.setUint16(12, tanggal, true);
+      dv.setUint32(14, crc, true);
+      dv.setUint32(18, data.length, true);
+      dv.setUint32(22, data.length, true);
+      dv.setUint16(26, nama.length, true);
+      dv.setUint16(28, 0, true);
+      lh.set(nama, 30);
+      lokal.push(lh, data);
+
+      const ch = new Uint8Array(46 + nama.length);
+      const cv = new DataView(ch.buffer);
+      cv.setUint32(0, 0x02014b50, true);
+      cv.setUint16(4, 20, true);
+      cv.setUint16(6, 20, true);
+      cv.setUint16(8, 0x0800, true);
+      cv.setUint16(10, 0, true);
+      cv.setUint16(12, waktu, true);
+      cv.setUint16(14, tanggal, true);
+      cv.setUint32(16, crc, true);
+      cv.setUint32(20, data.length, true);
+      cv.setUint32(24, data.length, true);
+      cv.setUint16(28, nama.length, true);
+      cv.setUint16(30, 0, true);
+      cv.setUint16(32, 0, true);
+      cv.setUint16(34, 0, true);
+      cv.setUint16(36, 0, true);
+      cv.setUint32(38, 0, true);
+      cv.setUint32(42, offset, true);
+      ch.set(nama, 46);
+      pusat.push(ch);
+      offset += lh.length + data.length;
+    });
+
+    let ukuranPusat = 0;
+    pusat.forEach(function (b) { ukuranPusat += b.length; });
+    const akhir = new Uint8Array(22);
+    const av = new DataView(akhir.buffer);
+    av.setUint32(0, 0x06054b50, true);
+    av.setUint16(8, files.length, true);
+    av.setUint16(10, files.length, true);
+    av.setUint32(12, ukuranPusat, true);
+    av.setUint32(16, offset, true);
+
+    const total = offset + ukuranPusat + akhir.length;
+    const out = new Uint8Array(total);
+    let p = 0;
+    lokal.forEach(function (b) { out.set(b, p); p += b.length; });
+    pusat.forEach(function (b) { out.set(b, p); p += b.length; });
+    out.set(akhir, p);
+    return out;
+  }
+
+  let eksporFiles = [];
+  let unduhanTerakhir = null;
+
+  function namaAmanUi(nama) {
+    return String(nama || 'stiker')
+      .replace(/\.(png|svg|json)$/i, '')
+      .replace(/[\\/:*?"<>|]+/g, '-')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .slice(0, 80) || 'stiker';
+  }
+
+  function kumpulkanHasilEkspor(files) {
+    const dipakai = new Set(eksporFiles.map(function (f) { return f.name.toLowerCase(); }));
+    (files || []).forEach(function (f) {
+      if (!f || !f.data) return;
+      const dasar = namaAmanUi(f.name);
+      let nama = dasar;
+      let urut = 2;
+      while (dipakai.has(nama.toLowerCase())) { nama = dasar + '-' + (urut++); }
+      dipakai.add(nama.toLowerCase());
+      try { eksporFiles.push({ name: nama, bytes: base64KeBytes(f.data) }); }
+      catch (e) { tampilLog('logEkspor', 'Gagal membaca data ' + nama + ': ' + e.message, 'galat'); }
+    });
+  }
+
+  function jalankanUnduhan(nama, bytes, mime) {
+    unduhanTerakhir = { nama: nama, bytes: bytes, mime: mime };
+    const tombol = $('unduhUlang');
+    if (tombol) tombol.hidden = false;
+    unduhBytes(nama, bytes, mime);
+  }
+
+  // Dipanggil hanya setelah hasil-ekspor-selesai, bukan pada tiap batch.
+  function simpanHasilEkspor(files, gagal) {
+    if (!files.length) {
+      tampilLog('logEkspor', gagal > 0
+        ? gagal + ' ekspor gagal; tidak ada berkas PNG untuk diunduh.'
+        : 'Tidak ada berkas PNG yang berhasil dikumpulkan.', 'galat');
+      return;
+    }
+    try {
+      let teks;
+      if (files.length === 1) {
+        jalankanUnduhan(files[0].name + '.png', files[0].bytes, 'image/png');
+        teks = 'Mengunduh ' + files[0].name + '.png.';
+      } else {
+        const zip = buatZip(files);
+        jalankanUnduhan('rumah-lam-stiker.zip', zip, 'application/zip');
+        teks = 'Mengunduh ' + files.length + ' stiker sebagai rumah-lam-stiker.zip.';
+      }
+      if (gagal > 0) teks += '\nPeringatan: ' + gagal + ' ekspor gagal; hanya berkas berhasil yang dikirim.';
+      teks += '\nJika unduhan tidak muncul, klik "Coba unduh lagi".';
+      tampilLog('logEkspor', teks, gagal > 0 ? 'peringatan' : 'ok');
+    } catch (e) {
+      tampilLog('logEkspor', 'Gagal menyiapkan unduhan: ' + e.message + '. Klik "Coba unduh lagi" untuk mencoba ulang.', 'galat');
+    }
+  }
+
+  $('pilihSemua').addEventListener('click', function () {
+    sembunyikanLog('logEkspor');
+    kirim({ type: 'pilih-semua' }, {
+      panel: 'ekspor', log: 'logEkspor', akhir: ['hasil-pilih', 'galat'], label: 'pilih-semua'
+    });
+  });
+
+  $('ekspor').addEventListener('click', function () {
+    eksporFiles = [];
+    unduhanTerakhir = null;
+    const tombol = $('unduhUlang');
+    if (tombol) tombol.hidden = true;
+    sembunyikanLog('logEkspor');
+    progres('progresEkspor', 0, 1);
+    kirim({ type: 'ekspor', opsi: { skala: angkaAman($('skala').value, 2) } }, {
+      panel: 'ekspor', log: 'logEkspor', progres: 'progresEkspor',
+      akhir: ['hasil-ekspor-selesai', 'galat'], label: 'ekspor'
+    });
+  });
+
+  $('unduhUlang').addEventListener('click', function () {
+    if (!unduhanTerakhir) {
+      tampilLog('logEkspor', 'Belum ada unduhan untuk diulang.', 'peringatan');
+      return;
+    }
+    try {
+      unduhBytes(unduhanTerakhir.nama, unduhanTerakhir.bytes, unduhanTerakhir.mime);
+      tampilLog('logEkspor', 'Unduhan diulang: ' + unduhanTerakhir.nama, 'ok');
+    } catch (e) {
+      tampilLog('logEkspor', 'Gagal mengulang unduhan: ' + e.message, 'galat');
+    }
+  });
+
+  // -------------------------------------------------------------- pesan
+  let terapkanDicatat = 0;
+  function catatTerapkan(msg) {
+    tandaiEdit(false);
+    const sekarang = Date.now();
+    if (sekarang - terapkanDicatat < 800) return; // plugin mengirim dua pesan sukses
+    terapkanDicatat = sekarang;
+    const h = msg.hasil || msg;
+    const id = (h && h.id) ||
+      (typeof msg.id === 'string' && msg.id.indexOf('ui-') !== 0 ? msg.id : '') || 'stiker';
+    tampilLog('logEdit', 'Perubahan diterapkan ke ' + id + '.', 'ok');
+  }
+
+  window.onmessage = function (event) {
+    const msg = event.data && event.data.pluginMessage;
+    if (!msg || !msg.type) return;
+    try {
+    const cocok = cocokPermintaan(msg);
+    const req = cocok && cocok.req;
+    const id = cocok && cocok.id;
+
+    if (msg.type === 'siap') {
+      if (req) selesaikan(id);
+      const info = msg.info || {};
+      $('fontInfo').textContent = 'Font Arab: ' + (info.arab || '-');
+      $('fontInfo').title = info.arabTebal ? ('Tebal: ' + info.arabTebal + ' \u00b7 Latin: ' + info.latin) : '';
+      if (info.peringatan) {
+        tampilLog('logImpor', info.peringatan + ' Pasang Amiri Quran atau Scheherazade New agar hasil terbaik.', 'peringatan');
+      }
+    } else if (msg.type === 'kemajuan' || msg.type === 'kemajuan-ekspor') {
+      const ekspor = msg.type === 'kemajuan-ekspor';
+      progres(ekspor ? 'progresEkspor' : 'progresImpor', msg.dibuat, msg.total);
+      progresTeks(ekspor ? 'logEkspor' : ((req && req.log) || 'logImpor'),
+        (ekspor ? 'Mengekspor ' : 'Membuat ') + msg.dibuat + ' dari ' + msg.total +
+        (ekspor ? '\u2026' : ' kartu\u2026'));
+      if (req) perpanjang(id, req); // aktivitas = bukan timeout
+    } else if (msg.type === 'hasil-impor') {
+      if (req) selesaikan(id);
+      sembunyikanProgres('progresImpor');
+      const h = msg.hasil || msg;
+      let teks = 'Selesai: ' + angkaAman(h.dibuat, 0) + ' kartu dalam ' + angkaAman(h.surah, 0) + ' surah';
+      if (h.dilewati) teks += ' \u00b7 ' + h.dilewati + ' dilewati';
+      if (h.galat && h.galat.length) {
+        teks += '\n' + h.galat.join('\n');
+        tampilLog('logImpor', teks, h.dibuat ? 'peringatan' : 'galat');
+      } else {
+        tampilLog('logImpor', teks, h.dibuat ? 'ok' : 'peringatan');
+      }
+    } else if (msg.type === 'pilihan') {
+      if (req) selesaikan(id);
+      terimaPilihan(msg); // debounce selectionchange dari plugin
+    } else if (msg.type === 'diterapkan' || msg.type === 'hasil-terapkan') {
+      if (req) selesaikan(id);
+      catatTerapkan(msg);
+    } else if (msg.type === 'hasil-ganti') {
+      if (req) selesaikan(id);
+      const h = msg.hasil || msg;
+      const token = angkaAman(h.token, 0);
+      let teks = token + ' token diganti pada ' + angkaAman(h.kartu, 0) + ' kartu.';
+      if (h.galat && h.galat.length) teks += '\n' + h.galat.join('\n');
+      tampilLog('logGanti', teks, token ? 'ok' : 'peringatan');
+    } else if (msg.type === 'hasil-teks') {
+      if (req) selesaikan(id);
+      const h = msg.hasil || msg;
+      tampilLog('logTeks', 'Dibuat ' + angkaAman(h.kartu, 0) + ' kartu dari teks.', 'ok');
+    } else if (msg.type === 'hasil-pilih') {
+      if (req) selesaikan(id);
+      const h = msg.hasil || msg;
+      tampilLog('logEkspor', angkaAman(h.jumlah, 0) + ' frame stiker dipilih. Klik Ekspor pilihan.', 'info');
+    } else if (msg.type === 'hasil-ekspor') {
+      if (req) perpanjang(id, req);
+      kumpulkanHasilEkspor(msg.files || []);
+      progresTeks('logEkspor', 'Menerima ' + eksporFiles.length + ' berkas PNG\u2026');
+    } else if (msg.type === 'hasil-ekspor-selesai') {
+      if (req) selesaikan(id);
+      sembunyikanProgres('progresEkspor');
+      const h = msg.hasil || msg;
+      const gagal = Math.max(0, angkaAman(h.gagal, 0));
+      const berhasil = angkaAman(h.berhasil != null ? h.berhasil :
+        (h.jumlah != null ? h.jumlah : eksporFiles.length), eksporFiles.length);
+      if (berhasil <= 0 && !eksporFiles.length) {
+        tampilLog('logEkspor', gagal > 0
+          ? gagal + ' ekspor gagal; tidak ada berkas untuk diunduh.'
+          : 'Tidak ada frame stiker yang diekspor.', 'galat');
+      } else {
+        simpanHasilEkspor(eksporFiles, gagal); // tidak memakai kata "siap diunduh"
+      }
+    } else if (msg.type === 'galat') {
+      lepasSemua(); // setSibuk(false) di semua jalur, termasuk catch plugin
+      sembunyikanProgres('progresImpor');
+      sembunyikanProgres('progresEkspor');
+      const log = (req && req.log) || (msg.panel && PETA_LOG[msg.panel]) || logPanel();
+      tampilLog(log, 'Galat: ' + (msg.pesan || 'tidak diketahui'), 'galat');
+    }
+    } catch (e) {
+      lepasSemua();
+      tampilLog(logPanel(), 'Galat saat memproses balasan: ' + (e && e.message ? e.message : e), 'galat');
+    } finally {
+      if (!sibukReq.size) setSibuk(false);
+    }
+  };
+
+  renderBerkas();
+  kirim({ type: 'siap' }, {
+    panel: 'impor', log: 'logImpor', akhir: ['siap', 'galat'],
+    sibuk: false, label: 'siap'
+  });
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+ "C:\\Users\\semua\\Desktop\\Lembaga-Lam\\python-sajad\\data\\terjemah-kata-qurancom-en.json": {
+  "atribusi": "Quran.com API v4, glos kata-per-kata (word translations)",
+  "bahasa": "en",
+  "diambil": "2026-11-29T10:21:54+07:00",
+  "endpoint": "https://api.quran.com/api/v4/verses/by_chapter/<surah>",
+  "entri": 11124,
+  "lisensi": "Periksa ketentuan Quran.com sebelum redistribute; cache ini untuk pipeline internal.",
+  "parameter": "words=true&language=en&translations=33,131&per_page=50&page=<n>",
+  "surah": [
+   1,
+   2,
+   10,
+   12,
+   14,
+   47
+  ]
+ },
+ "C:\\Users\\semua\\Desktop\\Lembaga-Lam\\python-sajad\\data\\terjemah-kata-qurancom-id.json": {
+  "atribusi": "Quran.com API v4, glos kata-per-kata (word translations)",
+  "bahasa": "id",
+  "diambil": "2026-11-29T10:21:47+07:00",
+  "endpoint": "https://api.quran.com/api/v4/verses/by_chapter/<surah>",
+  "entri": 11124,
+  "lisensi": "Periksa ketentuan Quran.com sebelum redistribute; cache ini untuk pipeline internal.",
+  "parameter": "words=true&language=id&translations=33,131&per_page=50&page=<n>",
+  "surah": [
+   1,
+   2,
+   10,
+   12,
+   14,
+   47
+  ]
+ }
+}

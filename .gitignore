@@ -1,0 +1,21 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Node/Python/temp
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+*.local
+
+# Wrangler/local state
+.wrangler/
+.dev.vars
+
+# Local temp/output not needed
+**/sh_*.out

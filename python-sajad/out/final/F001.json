@@ -1,0 +1,5746 @@
+{
+ "skema": "rumah-lam-alur-2",
+ "settings": {
+  "version": "Revisi 4",
+  "surah": 0,
+  "nama_surah": "Khutbah Sayyidah Fatimah",
+  "ayat_range": "1-6",
+  "unit": "paragraf",
+  "sumber": "data/ceramah-fatimah.txt",
+  "status": "draf perlu ahli"
+ },
+ "stickers": [
+  {
+   "id": "S000A001_NO",
+   "jenis": "nomor-ayat",
+   "surah": 0,
+   "ayat": 1,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "١",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "terjemah_paragraf": {
+    "ind": "Segala puji bagi Allah atas apa yang telah Dia anugerahkan, dan bagi-Nya syukur atas apa yang telah Dia ilhamkan, serta pujian atas apa yang telah Dia dahulukan—dari keluasan nikmat yang Dia mulai, kelimpahan karunia yang Dia sampaikan, dan kesempurnaan anugerah yang Dia sambungkan; jumlahnya terlalu banyak untuk dihitung, jangkauannya terlalu jauh untuk dibalas, dan awalnya terlalu terhalang untuk dipahami. Dia menyeru mereka agar memohon tambahan nikmat itu dengan syukur, demi kelangsungannya; Dia dipuji oleh seluruh makhluk karena kelimpahan pemberian-Nya, dan Dia mengulang seruan itu kepada hal-hal yang serupa dengannya.",
+    "eng": "All praise is for Allah for what He has bestowed, and to Him is thanks for what He has inspired, and praise for what He has put forward—of the generality of blessings He began, the abundance of favors He conferred, and the perfection of favors He joined together; their number is too great to be counted, their extent too far to be recompensed, and their beginning too barred from comprehension. He called them to seek an increase of them through gratitude, for their continuity; He is praised by all creation for their abundance, and He repeated the call to things like them."
+   }
+  },
+  {
+   "id": "S000A001W001P00001",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 1,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "الْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍حَمْدُ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "segala puji",
+   "eng": "all praise",
+   "amil": "maknawi:ibtida",
+   "circle": null,
+   "circles": [],
+   "irab": "marfu': mubtada'",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mubtada'; khabar = لله",
+    "amil_ref": "maknawi:ibtida"
+   }
+  },
+  {
+   "id": "S000A001W002P00002",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 2,
+   "bg": "coklat",
+   "shape": "daun",
+   "ar": [
+    {
+     "text": "ل‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍لهِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "bagi Allah",
+   "eng": "to Allah",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: isim majrur bi-lām",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: لِ melekat pada token (tidak berkunci)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "Allah",
+    "peran": "khabar mubtada' (الْحَمْدُ لله)",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A001W004P00004",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 4,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "عَلى",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "ما",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "atas apa yang",
+   "eng": "upon what",
+   "amil": "S000A001W004P00004",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: isim majrur bi-'alā",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan عَلى (kata 3)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "mawshul",
+    "peran": "isim mawshul; maf'ul bih أنْعَمَ",
+    "amil_ref": "1|3"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     3
+    ]
+   }
+  },
+  {
+   "id": "S000A001W005P00005",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 5,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "أنْعَمَ،",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Dia menganugerahkan",
+   "eng": "He bestowed",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: fa'il tidak ber-token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fi'il silah mawshul; fa'il مستتر (أنتَ)",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A001W007P00007",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 7,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "لَ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍هُ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    },
+    {
+     "text": "ال‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍شُّكْرُ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "dan bagi-Nya syukur",
+   "eng": "and to Him thanks",
+   "amil": "maknawi:ibtida",
+   "circle": null,
+   "circles": [],
+   "irab": "marfu': mubtada' mu'akhkhar",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan وَلَهُ (kata 6)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mubtada' mu'akhkhar",
+    "amil_ref": "maknawi:ibtida"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     2
+    ],
+    "prefiks_gabung": [
+     6
+    ]
+   }
+  },
+  {
+   "id": "S000A001W009P00009",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 9,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "على",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "ما",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "atas apa yang",
+   "eng": "upon what",
+   "amil": "S000A001W009P00009",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: isim majrur bi-'alā",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan على (kata 8)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "mawshul",
+    "peran": "isim mawshul; maf'ul bih أَلْهَمَ",
+    "amil_ref": "1|8"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     8
+    ]
+   }
+  },
+  {
+   "id": "S000A001W010P00010",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 10,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "أَلْهَمَ،،",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Dia ilhamkan",
+   "eng": "He inspired",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fi'il silah mawshul; fa'il مستتر",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A001W011P00011",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 11,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "ال‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍ثَّناءُ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "dan pujian",
+   "eng": "and praise",
+   "amil": "maknawi:ibtida",
+   "circle": null,
+   "circles": [],
+   "irab": "marfu': mubtada'",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: و athaf melekat pada token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mubtada'; khabar = بِما قَدَّمَ",
+    "amil_ref": "maknawi:ibtida"
+   }
+  },
+  {
+   "id": "S000A001W012P00012",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 12,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "بِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍ما",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dengan apa",
+   "eng": "with what",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: isim majrur bi-bā'",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: بِ melekat pada token (tidak berkunci)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "mawshul",
+    "peran": "isim mawshul; maf'ul bih قَدَّمَ; muta'alliq dengan الثَّناءُ",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A001W013P00013",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 13,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "قَدَّمَ،",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Dia mendahulukan",
+   "eng": "He put forward",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fi'il silah mawshul; fa'il مستتر",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A001W015P00015",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 15,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "مِنْ",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "عُمومِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dari keluasan",
+   "eng": "from generality",
+   "amil": "S000A001W015P00015",
+   "circle": "kuning",
+   "circles": [
+    "kuning"
+   ],
+   "irab": "majrur: isim majrur bi-min",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan مِنْ (kata 14)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mudhaf",
+    "amil_ref": "1|14"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     14
+    ]
+   }
+  },
+  {
+   "id": "S000A001W016P00016",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 16,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "نِعَمٍ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "nikmat-nikmat",
+   "eng": "blessings",
+   "amil": "S000A001W015P00015",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: mudhaf ilaih",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mudhaf ilaih dari عُمومِ",
+    "amil_ref": "1|15"
+   }
+  },
+  {
+   "id": "S000A001W017P00017",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 17,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "ابْتَدَأ",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "ها،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "Dia memulainya",
+   "eng": "He began them",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: ضمير هَا maf'ul melekat",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fi'il silah; fa'il مستتر (الله), maf'ul هَا",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A001W018P00018",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 18,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "سُبُوغ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dan kelimpahan",
+   "eng": "and abundance",
+   "amil": "S000A001W015P00015",
+   "circle": "kuning",
+   "circles": [
+    "kuning"
+   ],
+   "irab": "majrur: ma'thuf 'ala عُمومِ; mudhaf",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: و athaf melekat pada token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "ma'thuf; mudhaf",
+    "amil_ref": "1|14"
+   }
+  },
+  {
+   "id": "S000A001W019P00019",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 19,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "آلاءٍ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "karunia-karunia",
+   "eng": "favors",
+   "amil": "S000A001W018P00018",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: mudhaf ilaih",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mudhaf ilaih dari سُبُوغ",
+    "amil_ref": "1|18"
+   }
+  },
+  {
+   "id": "S000A001W020P00020",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 20,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "أسْدا",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "ها،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "Dia sampaikan",
+   "eng": "He conferred them",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: ضمير هَا maf'ul melekat",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fi'il silah; fa'il مستتر (الله), maf'ul هَا",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A001W021P00021",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 21,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "تَمامِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dan kesempurnaan",
+   "eng": "and perfection",
+   "amil": "S000A001W015P00015",
+   "circle": "kuning",
+   "circles": [
+    "kuning"
+   ],
+   "irab": "majrur: ma'thuf 'ala عُمومِ; mudhaf",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: و athaf melekat pada token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "ma'thuf; mudhaf",
+    "amil_ref": "1|14"
+   }
+  },
+  {
+   "id": "S000A001W022P00022",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 22,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "مِنَنٍ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "anugerah-anugerah",
+   "eng": "favors",
+   "amil": "S000A001W021P00021",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: mudhaf ilaih",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mudhaf ilaih dari تَمامِ",
+    "amil_ref": "1|21"
+   }
+  },
+  {
+   "id": "S000A001W023P00023",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 23,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "والا",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "ها،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "Dia sambungkan",
+   "eng": "He joined them",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: و athaf dan ضمير هَا melekat",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fi'il silah; fa'il مستتر (الله), maf'ul هَا",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A001W024P00024",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 24,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "جَمَّ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "terlalu banyak",
+   "eng": "too numerous",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: bisa dibaca isim, namun konteks lebih cocok fi'il",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fi'il bermakna كَثُرَ; fa'il = عدَدُها",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A001W026P00026",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 26,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "عَنِ",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "ال‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍إحْصاءِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dari penghitungan",
+   "eng": "from counting",
+   "amil": "S000A001W026P00026",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: isim majrur bi-'an",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan عَنِ (kata 25)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "muta'alliq dengan جَمَّ",
+    "amil_ref": "1|25"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     25
+    ]
+   }
+  },
+  {
+   "id": "S000A001W027P00027",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 27,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "عدَدُ",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "ها،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "jumlahnya",
+   "eng": "their number",
+   "amil": "S000A001W024P00024",
+   "circle": null,
+   "circles": [],
+   "irab": "marfu': fa'il",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: ضمير هَا melekat",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "fa'il جَمَّ; ضمير هَا mudhaf ilaih",
+    "amil_ref": "1|24"
+   }
+  },
+  {
+   "id": "S000A001W028P00028",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 28,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "نأى",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "dan jauh",
+   "eng": "and far",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: و athaf melekat pada token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fa'il = أَمَدُها; jar-majrur عَنِ الْجَزاءِ",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A001W030P00030",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 30,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "عَنِ",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "الْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍جَزاءِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dari pembalasan",
+   "eng": "from recompense",
+   "amil": "S000A001W030P00030",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: isim majrur bi-'an",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan عَنِ (kata 29)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "muta'alliq dengan نَأَى",
+    "amil_ref": "1|29"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     29
+    ]
+   }
+  },
+  {
+   "id": "S000A001W031P00031",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 31,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "أَمَدُ",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "ها،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "jangkauannya",
+   "eng": "its extent",
+   "amil": "S000A001W028P00028",
+   "circle": null,
+   "circles": [],
+   "irab": "marfu': fa'il",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: ضمير هَا melekat",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "fa'il نَأَى; ضمير هَا mudhaf ilaih",
+    "amil_ref": "1|28"
+   }
+  },
+  {
+   "id": "S000A001W032P00032",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 32,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "تَفاوَ",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "تَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    }
+   ],
+   "ind": "dan terhalang",
+   "eng": "and barred",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: و athaf melekat pada token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fa'il = أَبَدُها",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A001W034P00034",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 34,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "عَنِ",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "ال‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍إِْدْراكِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dari pengertian",
+   "eng": "from comprehension",
+   "amil": "S000A001W034P00034",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: isim majrur bi-'an",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan عَنِ (kata 33)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "muta'alliq dengan تَفاوَتَ",
+    "amil_ref": "1|33"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     33
+    ]
+   }
+  },
+  {
+   "id": "S000A001W035P00035",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 35,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "أَبَدُ",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "ها،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "awalnya",
+   "eng": "its beginning",
+   "amil": "S000A001W032P00032",
+   "circle": null,
+   "circles": [],
+   "irab": "marfu': fa'il",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: ضمير هَا melekat",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "fa'il تَفاوَتَ; ضمير هَا mudhaf ilaih",
+    "amil_ref": "1|32"
+   }
+  },
+  {
+   "id": "S000A001W036P00036",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 36,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "نَدَبَ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍هُمْ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "dan Dia menyeru mereka",
+   "eng": "and He called them",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: و athaf dan ضمير هُم maf'ul melekat",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fa'il مستتر (الله), maf'ul هُم",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A001W037P00037",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 37,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "ل‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍اِسْتِزادَتِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍ها",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "untuk memohon tambahannya",
+   "eng": "to seek increase of them",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: isim majrur bi-lām",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: لِ dan ضمير هَا melekat (tidak berkunci)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "masdar dalam jar-majrur; ضمير هَا mudhaf ilaih",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A001W038P00038",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 38,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "ب‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍ال‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍شُّكْرِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dengan syukur",
+   "eng": "with gratitude",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: isim majrur bi-bā'",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: بِ melekat pada token (tidak berkunci)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "muta'alliq dengan استزادة/ندَبَ",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A001W039P00039",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 39,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "ل‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍اِتِّصالِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍ها،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "untuk kelangsungannya",
+   "eng": "for their continuity",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: isim majrur bi-lām",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: لِ dan ضمير هَا melekat (tidak berkunci)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "muta'alliq dengan استزادة; ضمير هَا mudhaf ilaih",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A001W040P00040",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 40,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "اسْتَحْمَدَ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "dan Dia dipuji",
+   "eng": "and He is praised",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: و athaf melekat pada token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fa'il مستتر (الله)",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A001W042P00042",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 42,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "إلَى",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "الْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍خَلايِقِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "oleh makhluk",
+   "eng": "by creation",
+   "amil": "S000A001W042P00042",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: isim majrur bi-ilā",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan إلَى (kata 41)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "muta'alliq dengan اسْتَحْمَدَ",
+    "amil_ref": "1|41"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     41
+    ]
+   }
+  },
+  {
+   "id": "S000A001W043P00043",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 43,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "بِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍إجْزالِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍ها،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dengan kelimpahannya",
+   "eng": "for their abundance",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: isim majrur bi-bā'",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: بِ dan ضمير هَا melekat (tidak berkunci)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "muta'alliq dengan اسْتَحْمَدَ; ضمير هَا mudhaf ilaih",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A001W044P00044",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 44,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "ثَنّى",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "dan Dia mengulang",
+   "eng": "and He repeated",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: و athaf melekat pada token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fa'il مستتر (الله)",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A001W045P00045",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 45,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "بِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍ال‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍نَّدْبِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dengan seruan",
+   "eng": "with a call",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: isim majrur bi-bā'",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: بِ melekat pada token (tidak berkunci)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "muta'alliq dengan ثَنَّى",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A001W047P00047",
+   "surah": 0,
+   "ayat": 1,
+   "kata": 47,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "إلى",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "أمْثالِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍ها.",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "kepada hal-hal yang serupa",
+   "eng": "to their likes",
+   "amil": "S000A001W047P00047",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: isim majrur bi-ilā",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: ضمير هَا melekat; menggabungkan إلى (kata 46)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mudhaf; ضمير هَا mudhaf ilaih",
+    "amil_ref": "1|46"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     46
+    ]
+   }
+  },
+  {
+   "id": "S000A002_NO",
+   "jenis": "nomor-ayat",
+   "surah": 0,
+   "ayat": 2,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٢",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "terjemah_paragraf": {
+    "ind": "Dan aku bersaksi bahwa tidak ada tuhan kecuali Allah, satu-satunya, tidak ada sekutu bagi-Nya—sebuah kalimat yang Dia jadikan keikhlasan sebagai maknanya, Dia tanamkan sambungannya di dalam hati, dan Dia terangi keterpahamannya di dalam pikiran.",
+    "eng": "And I bear witness that there is no god but Allah, alone, with no partner for Him—a word whose interpretation He made sincerity, whose connection He placed within the hearts, and whose intelligibility He illuminated in the mind."
+   }
+  },
+  {
+   "id": "S000A002W001P00048",
+   "surah": 0,
+   "ayat": 2,
+   "kata": 1,
+   "bg": "ungu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "أَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    },
+    {
+     "text": "شْهَدُ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "dan aku bersaksi",
+   "eng": "and I bear witness",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "marfu'",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: و athaf melekat pada token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il mudhari",
+    "peran": "fa'il مستتر (أنا)",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A002W004P00051",
+   "surah": 0,
+   "ayat": 2,
+   "kata": 4,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "أَنْ",
+     "type": "pill",
+     "fill": "hijau"
+    },
+    {
+     "text": "لا",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "إلهَ",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "bahwa tidak ada tuhan",
+   "eng": "that no god",
+   "amil": "S000A002W004P00051",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: isim لا النافية للجنس (مبني pada mahall nashab)",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan أَنْ (kata 2), لا (kata 3)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "isim لا النافية للجنس",
+    "amil_ref": "2|3"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0,
+     1
+    ],
+    "prefiks_gabung": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "S000A002W006P00053",
+   "surah": 0,
+   "ayat": 2,
+   "kata": 6,
+   "bg": "coklat",
+   "shape": "daun",
+   "ar": [
+    {
+     "text": "إلاَّ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "ال‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍لهُ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "kecuali Allah",
+   "eng": "except Allah",
+   "amil": "S000A002W004P00051",
+   "circle": null,
+   "circles": [],
+   "irab": "marfu': khabar لا النافية للجنس",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan إلاَّ (kata 5)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "Allah",
+    "peran": "khabar لا النافية للجنس",
+    "amil_ref": "2|3"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     5
+    ]
+   }
+  },
+  {
+   "id": "S000A002W007P00054",
+   "surah": 0,
+   "ayat": 2,
+   "kata": 7,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "حْدَ",
+     "type": "text",
+     "color": "hijau"
+    },
+    {
+     "text": "هُ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "sendiri-Nya",
+   "eng": "alone",
+   "amil": "maknawi:fi'il mahdhuf",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: hal/maf'ul bih لفعل محذوف",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: و athaf dan ضمير هُ melekat",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "توكيد الحصر; ضمير هُ mudhaf ilaih",
+    "amil_ref": "maknawi:fi'il mahdhuf"
+   }
+  },
+  {
+   "id": "S000A002W009P00056",
+   "surah": 0,
+   "ayat": 2,
+   "kata": 9,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "لا",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "شَري‍",
+     "type": "text",
+     "color": "hijau"
+    },
+    {
+     "text": "‍كَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "tidak ada sekutu",
+   "eng": "no partner",
+   "amil": "S000A002W009P00056",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: isim لا النافية للجنس (مبني pada mahall nashab)",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan لا (kata 8)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "isim لا النافية للجنس",
+    "amil_ref": "2|8"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     8
+    ]
+   }
+  },
+  {
+   "id": "S000A002W011P00058",
+   "surah": 0,
+   "ayat": 2,
+   "kata": 11,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "لَ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍هُ،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    },
+    {
+     "text": "كَلِمَةٌ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "bagi-Nya sebuah kalimat",
+   "eng": "for Him a word",
+   "amil": "maknawi:ibtida",
+   "circle": null,
+   "circles": [],
+   "irab": "marfu': mubtada'",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: bisa juga dibaca khabar لمبتدأ محذوف (هي); menggabungkan لَهُ، (kata 10)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mubtada'; khabar = الجملة الفعلية جَعَلَ...",
+    "amil_ref": "maknawi:ibtida"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     1
+    ],
+    "prefiks_gabung": [
+     10
+    ]
+   }
+  },
+  {
+   "id": "S000A002W012P00059",
+   "surah": 0,
+   "ayat": 2,
+   "kata": 12,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "جَعَلَ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Dia menjadikan",
+   "eng": "He made",
+   "amil": null,
+   "circle": "hijau",
+   "circles": [
+    "hijau"
+   ],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fa'il مستتر (الله); maf'ul: الإِْخْلاصَ dan تَأْويلَها",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A002W013P00060",
+   "surah": 0,
+   "ayat": 2,
+   "kata": 13,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "ال‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍إِْخْلاصَ",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "keikhlasan",
+   "eng": "sincerity",
+   "amil": "S000A002W012P00059",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: maf'ul bih (awwal)",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "maf'ul bih أول جَعَلَ",
+    "amil_ref": "2|12"
+   }
+  },
+  {
+   "id": "S000A002W014P00061",
+   "surah": 0,
+   "ayat": 2,
+   "kata": 14,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "تَأْويلَ‍",
+     "type": "text",
+     "color": "hijau"
+    },
+    {
+     "text": "‍ها،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "maknanya",
+   "eng": "its interpretation",
+   "amil": "S000A002W012P00059",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: maf'ul bih (tsani)",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: ضمير هَا melekat",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "maf'ul bih ثاني جَعَلَ; ضمير هَا mudhaf ilaih",
+    "amil_ref": "2|12"
+   }
+  },
+  {
+   "id": "S000A002W015P00062",
+   "surah": 0,
+   "ayat": 2,
+   "kata": 15,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "ضَمَّنَ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "dan Dia memasukkan",
+   "eng": "and He placed",
+   "amil": null,
+   "circle": "hijau",
+   "circles": [
+    "hijau"
+   ],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: و athaf melekat pada token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fa'il مستتر (الله); maf'ul: الْقُلُوبَ dan مَوْصُولَها",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A002W016P00063",
+   "surah": 0,
+   "ayat": 2,
+   "kata": 16,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "الْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍قُلُوبَ",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "hati-hati",
+   "eng": "the hearts",
+   "amil": "S000A002W015P00062",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: maf'ul bih (awwal)",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "maf'ul bih أول ضَمَّنَ",
+    "amil_ref": "2|15"
+   }
+  },
+  {
+   "id": "S000A002W017P00064",
+   "surah": 0,
+   "ayat": 2,
+   "kata": 17,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "مَوْصُولَ‍",
+     "type": "text",
+     "color": "hijau"
+    },
+    {
+     "text": "‍ها،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "sambungannya",
+   "eng": "its connection",
+   "amil": "S000A002W015P00062",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: maf'ul bih (tsani)",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: ضمير هَا melekat",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "maf'ul bih ثاني ضَمَّنَ; ضمير هَا mudhaf ilaih",
+    "amil_ref": "2|15"
+   }
+  },
+  {
+   "id": "S000A002W018P00065",
+   "surah": 0,
+   "ayat": 2,
+   "kata": 18,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "أَنارَ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "dan Dia menerangi",
+   "eng": "and He illuminated",
+   "amil": null,
+   "circle": "hijau",
+   "circles": [
+    "hijau"
+   ],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: و athaf melekat pada token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fa'il مستتر (الله); maf'ul = مَعْقُولَها",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A002W020P00067",
+   "surah": 0,
+   "ayat": 2,
+   "kata": 20,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "في",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "الْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍فِكَرِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dalam pikiran",
+   "eng": "in thoughts",
+   "amil": "S000A002W020P00067",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: isim majrur bi-fi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan في (kata 19)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "muta'alliq dengan أَنارَ",
+    "amil_ref": "2|19"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     19
+    ]
+   }
+  },
+  {
+   "id": "S000A002W021P00068",
+   "surah": 0,
+   "ayat": 2,
+   "kata": 21,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "مَعْقُولَ‍",
+     "type": "text",
+     "color": "hijau"
+    },
+    {
+     "text": "‍ها.",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "keterpahamannya",
+   "eng": "its intelligibility",
+   "amil": "S000A002W018P00065",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: maf'ul bih",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: ضمير هَا melekat",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "maf'ul bih أَنارَ; ضمير هَا mudhaf ilaih",
+    "amil_ref": "2|18"
+   }
+  },
+  {
+   "id": "S000A003_NO",
+   "jenis": "nomor-ayat",
+   "surah": 0,
+   "ayat": 3,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٣",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "terjemah_paragraf": {
+    "ind": "Terhalang dari penglihatan adalah melihat-Nya; terhalang dari lidah-lidah adalah sifat-Nya; dan terhalang dari khayalan-khayalan adalah cara-Nya.",
+    "eng": "Beyond the reach of sight is seeing Him; beyond tongues is describing Him; and beyond imaginations is His modality."
+   }
+  },
+  {
+   "id": "S000A003W001P00069",
+   "surah": 0,
+   "ayat": 3,
+   "kata": 1,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "الْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍مُمْتَنِعُ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Yang Maha Terhalang",
+   "eng": "the One who is beyond",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "marfu': mubtada'",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mubtada'",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A003W003P00071",
+   "surah": 0,
+   "ayat": 3,
+   "kata": 3,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "مِنَ",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "ال‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍إَْبْصارِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dari penglihatan",
+   "eng": "from sight",
+   "amil": "S000A003W003P00071",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: mudhaf ilaih",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan مِنَ (kata 2)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mudhaf ilaih رُؤْيَتُهُ; majrur bimin",
+    "amil_ref": "3|2"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     2
+    ]
+   }
+  },
+  {
+   "id": "S000A003W004P00072",
+   "surah": 0,
+   "ayat": 3,
+   "kata": 4,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "رُؤْيِتُ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍هُ،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "melihat-Nya",
+   "eng": "seeing Him",
+   "amil": "maknawi:mubtada'",
+   "circle": null,
+   "circles": [],
+   "irab": "marfu': khabar mubtada'",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "khabar al-mubtada'; mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "maknawi:mubtada'"
+   }
+  },
+  {
+   "id": "S000A003W006P00074",
+   "surah": 0,
+   "ayat": 3,
+   "kata": 6,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "مِنَ",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "اْلأَلْسُنِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dan dari lidah-lidah",
+   "eng": "and from tongues",
+   "amil": "S000A003W006P00074",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan وَمِنَ (kata 5)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "majrur bimin",
+    "amil_ref": "3|5"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     1
+    ],
+    "prefiks_gabung": [
+     5
+    ]
+   }
+  },
+  {
+   "id": "S000A003W007P00075",
+   "surah": 0,
+   "ayat": 3,
+   "kata": 7,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "صِفَتُ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍هُ،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "sifat-Nya",
+   "eng": "His attribute",
+   "amil": "S000A003W004P00072",
+   "circle": null,
+   "circles": [],
+   "irab": "marfu': khabar (ma'tuf)",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "ma'tuf 'ala رُؤْيَتُهُ; khabar; mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "3|4"
+   }
+  },
+  {
+   "id": "S000A003W009P00077",
+   "surah": 0,
+   "ayat": 3,
+   "kata": 9,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "مِنَ",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "ال‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍أَْوْهامِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dan dari khayalan-khayalan",
+   "eng": "and from imaginations",
+   "amil": "S000A003W009P00077",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan وَمِنَ (kata 8)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "majrur bimin",
+    "amil_ref": "3|8"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     1
+    ],
+    "prefiks_gabung": [
+     8
+    ]
+   }
+  },
+  {
+   "id": "S000A003W010P00078",
+   "surah": 0,
+   "ayat": 3,
+   "kata": 10,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "كَيْفِيَّتُ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍هُ.",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "cara-Nya",
+   "eng": "His modality",
+   "amil": "S000A003W004P00072",
+   "circle": null,
+   "circles": [],
+   "irab": "marfu': khabar (ma'tuf)",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "ma'tuf 'ala رُؤْيَتُهُ; khabar; mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "3|4"
+   }
+  },
+  {
+   "id": "S000A004_NO",
+   "jenis": "nomor-ayat",
+   "surah": 0,
+   "ayat": 4,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٤",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "terjemah_paragraf": {
+    "ind": "Ia menciptakan segala sesuatu, bukan dari sesuatu yang ada sebelum mereka, dan Ia mewujudkannya tanpa mencontoh contoh-contoh yang Ia ikuti. Ia membentuknya dengan kuasa-Nya dan Ia menciptakannya dengan kehendak-Nya, tanpa ada kebutuhan dari-Nya untuk membentuknya, dan tanpa manfaat bagi-Nya dalam penggambaran mereka, kecuali untuk meneguhkan hikmah-Nya, dan mengingatkan pada ketaatan kepada-Nya, dan menampakkan kuasa-Nya, dan pengabdian makhluk-Nya, dan pengagungan dakwah-Nya. Kemudian Ia menjadikan pahala atas ketaatan kepada-Nya, dan menetapkan hukuman atas ketidaktaatan kepada-Nya, sebagai penghalauan bagi hamba-hamba-Nya dari azab-Nya, dan sebagai pagar dari-Nya menuju surga-Nya.",
+    "eng": "He originated the things from no thing that existed before them, and He brought them into being without imitating any examples that He followed. He formed them with His power and created them with His will, with no need on His part to form them, and no benefit for Him in shaping them, except to establish His wisdom, and to alert to obedience to Him, and to manifest His power, and the worship of His creatures, and the exaltation of His call. Then He made the reward contingent upon obedience to Him, and placed the punishment upon disobedience to Him, as a driving away of His servants from His vengeance, and an enclosure from Him to His paradise."
+   }
+  },
+  {
+   "id": "S000A004W001P00079",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 1,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "اِبْتَدَعَ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Ia menciptakan",
+   "eng": "He originated",
+   "amil": null,
+   "circle": "hijau",
+   "circles": [
+    "hijau"
+   ],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fi'il; fa'ilahu Allah (mustatir)",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A004W002P00080",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 2,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "ال‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍أَْشَياءَ",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "segala sesuatu",
+   "eng": "the things",
+   "amil": "S000A004W001P00079",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: maf'ul bihi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "maf'ul bihi",
+    "amil_ref": "4|1"
+   }
+  },
+  {
+   "id": "S000A004W005P00083",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 5,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "لا",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "مِنْ",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "شَيْءٍ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "tidak dari sesuatu",
+   "eng": "not from a thing",
+   "amil": "S000A004W005P00083",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan لا (kata 3), مِنْ (kata 4)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "majrur bimin (setelah لا نافiya)",
+    "amil_ref": "4|4"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0,
+     1
+    ],
+    "prefiks_gabung": [
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "id": "S000A004W006P00084",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 6,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "كانَ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "ada",
+   "eng": "existed",
+   "amil": null,
+   "circle": "hijau",
+   "circles": [
+    "hijau"
+   ],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fi'il sifat li-shay'in; fa'il mustatir -hu",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A004W007P00085",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 7,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "قَبْلَ‍",
+     "type": "text",
+     "color": "hijau"
+    },
+    {
+     "text": "‍ها،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "sebelum mereka",
+   "eng": "before them",
+   "amil": "S000A004W006P00084",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: khabar kana",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "khabar kana; mudhaf (-ha mudhaf ilaih)",
+    "amil_ref": "4|6"
+   }
+  },
+  {
+   "id": "S000A004W008P00086",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 8,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "أَنْشَأَ",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "ها",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "dan Ia mewujudkannya",
+   "eng": "and He brought them forth",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fi'il ma'tuf; -ha maf'ul bihi",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A004W010P00088",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 10,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "بِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍لا",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "احْتِذاءِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "tanpa mencontoh",
+   "eng": "without imitating",
+   "amil": "S000A004W010P00088",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan بِلا (kata 9)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "majrur bi-bi; mudhaf",
+    "amil_ref": "4|9"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     1
+    ],
+    "prefiks_gabung": [
+     9
+    ]
+   }
+  },
+  {
+   "id": "S000A004W011P00089",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 11,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "أَمْثِلَةٍ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "contoh-contoh",
+   "eng": "examples",
+   "amil": "maknawi:mudhaf",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: mudhaf ilaih",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mudhaf ilaih احْتِذاءِ",
+    "amil_ref": "maknawi:mudhaf"
+   }
+  },
+  {
+   "id": "S000A004W012P00090",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 12,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "امْتَثَلَ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍ها،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "Ia menirunya",
+   "eng": "He followed them",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fi'il sifat li-amthila; -ha maf'ul bihi",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A004W013P00091",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 13,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "كَوَّنَ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍ها",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "Ia membentuknya",
+   "eng": "He formed them",
+   "amil": null,
+   "circle": "kuning",
+   "circles": [
+    "kuning"
+   ],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fi'il; -ha maf'ul bihi",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A004W014P00092",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 14,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "بِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍قُدْرَتِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍هِ،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dengan kuasa-Nya",
+   "eng": "with His power",
+   "amil": "S000A004W013P00091",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: huruf jar dan dhamir melekat dalam token yang sama",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "majrur bi-bi, muta'alliq bi-kauwana; mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "4|13"
+   }
+  },
+  {
+   "id": "S000A004W015P00093",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 15,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "ذَرَأَ",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "ها",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "dan Ia menciptakannya",
+   "eng": "and He created them",
+   "amil": null,
+   "circle": "kuning",
+   "circles": [
+    "kuning"
+   ],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fi'il ma'tuf; -ha maf'ul bihi",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A004W016P00094",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 16,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "بِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍مَشِيَّتِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍هِ،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dengan kehendak-Nya",
+   "eng": "with His will",
+   "amil": "S000A004W015P00093",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: huruf jar dan dhamir melekat dalam token yang sama",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "majrur bi-bi, muta'alliq bi-dhara'a; mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "4|15"
+   }
+  },
+  {
+   "id": "S000A004W018P00096",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 18,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "مِنْ",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "غَيْرِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dari tanpa",
+   "eng": "from no",
+   "amil": "S000A004W018P00096",
+   "circle": "kuning",
+   "circles": [
+    "kuning"
+   ],
+   "irab": "majrur: mudhaf",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan مِنْ (kata 17)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "majrur bimin; mudhaf",
+    "amil_ref": "4|17"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     17
+    ]
+   }
+  },
+  {
+   "id": "S000A004W019P00097",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 19,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "حاجَةٍ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "kebutuhan",
+   "eng": "need",
+   "amil": "maknawi:mudhaf",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: mudhaf ilaih",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mudhaf ilaih غَيْرِ",
+    "amil_ref": "maknawi:mudhaf"
+   }
+  },
+  {
+   "id": "S000A004W022P00100",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 22,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "مِنْ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍هُ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    },
+    {
+     "text": "إلى",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "تَكْوينِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍ها،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dari-Nya pada pembentukan mereka",
+   "eng": "from Him to forming them",
+   "amil": "S000A004W022P00100",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan مِنْهُ (kata 20), إلى (kata 21)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "majrur bi-ila; mudhaf (-ha mudhaf ilaih)",
+    "amil_ref": "4|21"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     1,
+     2
+    ],
+    "prefiks_gabung": [
+     20,
+     21
+    ]
+   }
+  },
+  {
+   "id": "S000A004W024P00102",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 24,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "لا",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "فائِدَةٍ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dan tidak manfaat",
+   "eng": "and no benefit",
+   "amil": "S000A004W018P00096",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur: ma'tuf",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: harakat kasra menunjukkan majrur; edisi lain bisa membaca لا نافiya li-l-jins (manshub); menggabungkan وَلا (kata 23)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "ma'tuf 'ala غَيْرِ/حاجَةٍ dalam jarr bimin",
+    "amil_ref": "4|17"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     1
+    ],
+    "prefiks_gabung": [
+     23
+    ]
+   }
+  },
+  {
+   "id": "S000A004W027P00105",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 27,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "لَ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍هُ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    },
+    {
+     "text": "في",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "تَصْويرِ",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "ها",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "bagi-Nya dalam penggambaran mereka",
+   "eng": "for Him in fashioning them",
+   "amil": "S000A004W027P00105",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan لَهُ (kata 25), في (kata 26)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "majrur bi-fi; mudhaf (-ha mudhaf ilaih)",
+    "amil_ref": "4|26"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     1,
+     2
+    ],
+    "prefiks_gabung": [
+     25,
+     26
+    ]
+   }
+  },
+  {
+   "id": "S000A004W029P00107",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 29,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "إلاّ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "تَثْبيتاً",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "kecuali peneguhan",
+   "eng": "except establishing",
+   "amil": "S000A004W029P00107",
+   "circle": "hijau",
+   "circles": [
+    "hijau",
+    "kuning"
+   ],
+   "irab": "manshub: mustathna",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: bisa dianalisis maf'ul mutlaq; menggabungkan إلاّ (kata 28)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mustathna manshub; maf'ul bihi fi'l mahdhuf",
+    "amil_ref": "4|28"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     28
+    ]
+   }
+  },
+  {
+   "id": "S000A004W030P00108",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 30,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "لِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍حِكْمَتِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍هِ،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "bagi hikmah-Nya",
+   "eng": "for His wisdom",
+   "amil": "S000A004W029P00107",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: lam dan dhamir melekat dalam token yang sama",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "majrur bi-lam, muta'alliq bi-tathbit; mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "4|29"
+   }
+  },
+  {
+   "id": "S000A004W031P00109",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 31,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "تَنْبي‍",
+     "type": "text",
+     "color": "hijau"
+    },
+    {
+     "text": "‍هاً",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dan pengingatan",
+   "eng": "and alerting",
+   "amil": "S000A004W029P00107",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: ma'tuf",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: waw dan dhamir melekat dalam token yang sama",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "ma'tuf 'ala تَثْبيتاً; mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "4|29"
+   }
+  },
+  {
+   "id": "S000A004W033P00111",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 33,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "عَلى",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "طاعَتِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍هِ،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "pada ketaatan kepada-Nya",
+   "eng": "to obedience to Him",
+   "amil": "S000A004W033P00111",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan عَلى (kata 32)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "majrur bi-'ala; mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "4|32"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     32
+    ]
+   }
+  },
+  {
+   "id": "S000A004W034P00112",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 34,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "إظْهاراً",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "dan penampakan",
+   "eng": "and manifesting",
+   "amil": "S000A004W029P00107",
+   "circle": "kuning",
+   "circles": [
+    "kuning"
+   ],
+   "irab": "manshub: ma'tuf",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: waw dan dhamir melekat dalam token yang sama",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "ma'tuf 'ala تَثْبيتاً; mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "4|29"
+   }
+  },
+  {
+   "id": "S000A004W035P00113",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 35,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "لِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍قُدْرَتِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍هِ،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "bagi kuasa-Nya",
+   "eng": "for His power",
+   "amil": "S000A004W034P00112",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: lam dan dhamir melekat dalam token yang sama",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "majrur bi-lam; mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "4|34"
+   }
+  },
+  {
+   "id": "S000A004W036P00114",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 36,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "تَعَبُّداً",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "dan pengabdian",
+   "eng": "and worship",
+   "amil": "S000A004W029P00107",
+   "circle": "kuning",
+   "circles": [
+    "kuning"
+   ],
+   "irab": "manshub: ma'tuf",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: waw dan dhamir melekat dalam token yang sama",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "ma'tuf 'ala تَثْبيتاً; mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "4|29"
+   }
+  },
+  {
+   "id": "S000A004W037P00115",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 37,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "لِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍بَرِيَّتِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍هِ،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "bagi makhluk-Nya",
+   "eng": "for His creatures",
+   "amil": "S000A004W036P00114",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: lam dan dhamir melekat dalam token yang sama",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "majrur bi-lam; mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "4|36"
+   }
+  },
+  {
+   "id": "S000A004W038P00116",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 38,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وإِعزازاً",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "dan pengagungan",
+   "eng": "and exalting",
+   "amil": "S000A004W029P00107",
+   "circle": "kuning",
+   "circles": [
+    "kuning"
+   ],
+   "irab": "manshub: ma'tuf",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: waw dan dhamir melekat dalam token yang sama",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "ma'tuf 'ala تَثْبيتاً; mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "4|29"
+   }
+  },
+  {
+   "id": "S000A004W039P00117",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 39,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "لِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍دَعْوَتِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍هِ،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "bagi dakwah-Nya",
+   "eng": "for His call",
+   "amil": "S000A004W038P00116",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: lam dan dhamir melekat dalam token yang sama",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "majrur bi-lam; mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "4|38"
+   }
+  },
+  {
+   "id": "S000A004W041P00119",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 41,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "ثُمَّ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "جَعَلَ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "kemudian Ia menjadikan",
+   "eng": "then He made",
+   "amil": null,
+   "circle": "hijau",
+   "circles": [
+    "hijau"
+   ],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan ثُمَّ (kata 40)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fi'il ma'tuf; fa'ilahu Allah",
+    "amil_ref": null
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     40
+    ]
+   }
+  },
+  {
+   "id": "S000A004W042P00120",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 42,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "ال‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍ثَّوابَ",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "pahala",
+   "eng": "the reward",
+   "amil": "S000A004W041P00119",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: maf'ul bihi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "maf'ul bihi (maf'ul awwal)",
+    "amil_ref": "4|41"
+   }
+  },
+  {
+   "id": "S000A004W044P00122",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 44,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "على",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "طاعَتِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍هِ،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "atas ketaatan kepada-Nya",
+   "eng": "upon obedience to Him",
+   "amil": "S000A004W044P00122",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan على (kata 43)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "majrur bi-'ala; maf'ul thani/muta'alliq bi-ja'ala; mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "4|43"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     43
+    ]
+   }
+  },
+  {
+   "id": "S000A004W045P00123",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 45,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "وَضَعَ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "dan Ia menetapkan",
+   "eng": "and He placed",
+   "amil": null,
+   "circle": "hijau",
+   "circles": [
+    "hijau"
+   ],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fi'il ma'tuf; fa'ilahu Allah",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A004W046P00124",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 46,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "ال‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍عِقابَ",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "hukuman",
+   "eng": "the punishment",
+   "amil": "S000A004W045P00123",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: maf'ul bihi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "maf'ul bihi",
+    "amil_ref": "4|45"
+   }
+  },
+  {
+   "id": "S000A004W048P00126",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 48,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "عَلى",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "مَعْصِيِتَ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍هِ،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "atas ketidaktaatan kepada-Nya",
+   "eng": "upon disobedience to Him",
+   "amil": "S000A004W048P00126",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan عَلى (kata 47)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "majrur bi-'ala; mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "4|47"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     47
+    ]
+   }
+  },
+  {
+   "id": "S000A004W049P00127",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 49,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "ذِيادَةً",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "penghalauan",
+   "eng": "driving away",
+   "amil": "maknawi:fi'l mahdhuf",
+   "circle": "hijau",
+   "circles": [
+    "hijau",
+    "kuning"
+   ],
+   "irab": "manshub: maf'ul mutlaq",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: bisa dianalisis tamyiz atau hal",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "maf'ul mutlaq/tamyiz (إبعاداً) لفعل محذوف; mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "maknawi:fi'l mahdhuf"
+   }
+  },
+  {
+   "id": "S000A004W050P00128",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 50,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "لِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍عِبادِ",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "هِ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "bagi hamba-hamba-Nya",
+   "eng": "for His servants",
+   "amil": "S000A004W049P00127",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: lam dan dhamir melekat dalam token yang sama",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "majrur bi-lam, muta'alliq bi-dhiyada; mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "4|49"
+   }
+  },
+  {
+   "id": "S000A004W052P00130",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 52,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "عَنْ",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "نِقْمَتِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍هِ،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dari azab-Nya",
+   "eng": "from His vengeance",
+   "amil": "S000A004W052P00130",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan عَنْ (kata 51)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "majrur bi-'an; mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "4|51"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     51
+    ]
+   }
+  },
+  {
+   "id": "S000A004W053P00131",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 53,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "حِياشَةً",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "dan pagar",
+   "eng": "and an enclosure",
+   "amil": "S000A004W049P00127",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: ma'tuf",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: waw dan dhamir melekat dalam token yang sama",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "ma'tuf 'ala ذِيادَةً (manshub); mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "4|49"
+   }
+  },
+  {
+   "id": "S000A004W056P00134",
+   "surah": 0,
+   "ayat": 4,
+   "kata": 56,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "مِنْ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍هُ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    },
+    {
+     "text": "إلى",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "جَنَّتِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍هِ.",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dari-Nya ke surga-Nya",
+   "eng": "from Him to His paradise",
+   "amil": "S000A004W056P00134",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan مِنْهُ (kata 54), إلى (kata 55)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "majrur bi-ila; mudhaf (-hu mudhaf ilaih)",
+    "amil_ref": "4|55"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     1,
+     2
+    ],
+    "prefiks_gabung": [
+     54,
+     55
+    ]
+   }
+  },
+  {
+   "id": "S000A005_NO",
+   "jenis": "nomor-ayat",
+   "surah": 0,
+   "ayat": 5,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٥",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "terjemah_paragraf": {
+    "ind": "Dan aku bersaksi bahwa ayahku, Muhammad—semoga Allah memberkati dia dan keluarganya—adalah hamba-Nya dan utusan-Nya. Dia memilihnya dan menjadikannya pilihan sebelum Dia mengutusnya, Dia menamainya sebelum Dia menciptakannya, dan Dia menjadikannya pilihan sebelum Dia membangkitkannya. Saat itu makhluk-makhluk tersembunyi dalam kegaiban, terlindungi di balik tirai hal-hal yang menakutkan, dan terhubung pada ujung ketiadaan—melalui pengetahuan dari Allah Yang Maha Tinggi tentang kecenderungan urusan-urusan, cakupan atas peristiwa-peristiwa zaman, dan pengenalan akan kedudukan-kedudukan takdir.",
+    "eng": "And I bear witness that my father, Muhammad—may Allah bless him and his family—is His servant and His messenger. He chose him and singled him out before He sent him, He named him before He created him, and He selected him before He raised him. At that time creation lay hidden in the unseen, protected behind a veil of terrors, and joined to the very end of non-existence—through knowledge from Allah, the Exalted, of the inclinations of affairs, comprehension of the events of the ages, and knowledge of the stations of the decreed."
+   }
+  },
+  {
+   "id": "S000A005W001P00135",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 1,
+   "bg": "ungu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "أَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    },
+    {
+     "text": "شْهَدُ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "dan aku bersaksi",
+   "eng": "and I bear witness",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "marfu'",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: Token menggabungkan و penghubung dengan الفعل المضارع",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il mudhari",
+    "peran": "fi'il pokok; واو athaf melekat",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A005W003P00137",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 3,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "أنّ",
+     "type": "pill",
+     "fill": "hijau"
+    },
+    {
+     "text": "أبي",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "bahwa ayahku",
+   "eng": "that my father",
+   "amil": "S000A005W003P00137",
+   "circle": "hijau",
+   "circles": [
+    "hijau"
+   ],
+   "irab": "manshub: ism أنّ",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan أنّ (kata 2)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "ism أنّ; mudhaf",
+    "amil_ref": "5|2"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     2
+    ]
+   }
+  },
+  {
+   "id": "S000A005W004P00138",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 4,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "مُحَمَّداً",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "Muhammad",
+   "eng": "Muhammad",
+   "amil": "S000A005W003P00137",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: badal من أبي",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: Bisa dinilai بدل أو عطف بيان; amil mengikuti المبدل منه",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "nama diri",
+    "peran": "badal/عطف بيان dari أبي",
+    "amil_ref": "5|2"
+   }
+  },
+  {
+   "id": "S000A005W005P00139",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 5,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "صلّى",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "semoga Dia memberkati",
+   "eng": "may He bless",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "جملة دعائية للنبي ﷺ; فاعلها الله",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A005W006P00140",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 6,
+   "bg": "coklat",
+   "shape": "daun",
+   "ar": [
+    {
+     "text": "ال‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍له",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Allah",
+   "eng": "Allah",
+   "amil": "S000A005W005P00139",
+   "circle": null,
+   "circles": [],
+   "irab": "marfu'",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "Allah",
+    "peran": "fa'il صلّى",
+    "amil_ref": "5|5"
+   }
+  },
+  {
+   "id": "S000A005W008P00142",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 8,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "عليه",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "وآله",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "atasnya dan keluarganya",
+   "eng": "upon him and his family",
+   "amil": "S000A005W008P00142",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: و dan ضمير (ه) terikat dalam satu token; menggabungkan عليه (kata 7)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "آلُهُ ma'thuf pada عليه; واو عطف melekat",
+    "amil_ref": "5|7"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     7
+    ]
+   }
+  },
+  {
+   "id": "S000A005W009P00143",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 9,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "عبْدُ",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "هُ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "hamba-Nya",
+   "eng": "His servant",
+   "amil": "S000A005W003P00137",
+   "circle": null,
+   "circles": [],
+   "irab": "marfu'",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "khabar أنّ; mudhaf dengan ضمير لله",
+    "amil_ref": "5|2"
+   }
+  },
+  {
+   "id": "S000A005W010P00144",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 10,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "رَسُولُ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍هُ،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    }
+   ],
+   "ind": "dan utusan-Nya",
+   "eng": "and His messenger",
+   "amil": "S000A005W003P00137",
+   "circle": null,
+   "circles": [],
+   "irab": "marfu'",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: واو عطف dan ضمير melekat dalam token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "khabar أنّ; ma'thuf pada عبْدُهُ",
+    "amil_ref": "5|2"
+   }
+  },
+  {
+   "id": "S000A005W011P00145",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 11,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "اخْتارَ",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "هُ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "Dia memilihnya",
+   "eng": "He chose him",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fi'il; فاعلها الله، ومفعولها الضمير (النبي)",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A005W012P00146",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 12,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "انْتَجَبَ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍هُ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    }
+   ],
+   "ind": "dan Dia menjadikannya pilihan",
+   "eng": "and He singled him out",
+   "amil": null,
+   "circle": "hijau",
+   "circles": [
+    "hijau"
+   ],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: واو عطف melekat dalam token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "ma'thuf pada اخْتارَهُ",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A005W013P00147",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 13,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "قَبْلَ",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "sebelum",
+   "eng": "before",
+   "amil": "S000A005W012P00146",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: zharf zaman",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: Amil dapat pula ditakdirkan dari فعل محذوف",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "zharf zaman; mudhaf إلى أنْ أَرْسَلَهُ",
+    "amil_ref": "5|12"
+   }
+  },
+  {
+   "id": "S000A005W015P00149",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 15,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "أَنْ",
+     "type": "pill",
+     "fill": "hijau"
+    },
+    {
+     "text": "أَرْسَلَ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍هُ،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "bahwa Dia mengutusnya",
+   "eng": "that He sent him",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: Teks memakai الفعل الماضي setelah أنْ; kemungkinan besar bacaan aslinya مضارع; menggabungkan أَنْ (kata 14)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fi'il dalam محل المصدر setelah أنْ; مفعولnya ضمير النبي",
+    "amil_ref": null
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     14
+    ]
+   }
+  },
+  {
+   "id": "S000A005W016P00150",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 16,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "سَمّا",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "هُ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "dan Dia menamainya",
+   "eng": "and He named him",
+   "amil": null,
+   "circle": "hijau",
+   "circles": [
+    "hijau"
+   ],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: واو عطف melekat dalam token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "ma'thuf pada الأفعال السابقة; مفعولnya ضمير النبي",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A005W017P00151",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 17,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "قَبْلَ",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "sebelum",
+   "eng": "before",
+   "amil": "S000A005W016P00150",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: zharf zaman",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "zharf zaman; mudhaf",
+    "amil_ref": "5|16"
+   }
+  },
+  {
+   "id": "S000A005W019P00153",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 19,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "أنِ",
+     "type": "pill",
+     "fill": "hijau"
+    },
+    {
+     "text": "اجْتَبَلَ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍هُ،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "bahwa Dia menciptakannya",
+   "eng": "that He created him",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan أنِ (kata 18)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fi'l setelah أنْ; مفعولnya ضمير النبي",
+    "amil_ref": null
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     18
+    ]
+   }
+  },
+  {
+   "id": "S000A005W020P00154",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 20,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "اصْطِفا",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "هُ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "dan Dia menjadikannya pilihan",
+   "eng": "and He selected him",
+   "amil": null,
+   "circle": "hijau",
+   "circles": [
+    "hijau"
+   ],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: واو عطف melekat dalam token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "ma'thuf pada الأفعال السابقة; مفعولnya ضمير النبي",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A005W021P00155",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 21,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "قَبْلَ",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "sebelum",
+   "eng": "before",
+   "amil": "S000A005W020P00154",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: zharf zaman",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "zharf zaman; mudhaf",
+    "amil_ref": "5|20"
+   }
+  },
+  {
+   "id": "S000A005W023P00157",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 23,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "أنِ",
+     "type": "pill",
+     "fill": "hijau"
+    },
+    {
+     "text": "ابْتَعَثَ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍هُ،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "bahwa Dia membangkitkannya",
+   "eng": "that He raised him",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan أنِ (kata 22)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fi'l setelah أنْ; مفعولnya ضمير النبي",
+    "amil_ref": null
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     22
+    ]
+   }
+  },
+  {
+   "id": "S000A005W024P00158",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 24,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "إذِ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "ketika",
+   "eng": "when",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "mabni: zharf zaman",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: إذْ dianggap ظرف مبني oleh jumhur, ada pula yang menyebutnya حرف",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "zharf zaman ماضٍ; متعلق بالجملة بعده",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A005W025P00159",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 25,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "الْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍خَلائِقُ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "makhluk-makhluk",
+   "eng": "creation",
+   "amil": "maknawi:mubtada",
+   "circle": null,
+   "circles": [],
+   "irab": "marfu'",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mubtada",
+    "amil_ref": "maknawi:mubtada"
+   }
+  },
+  {
+   "id": "S000A005W026P00160",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 26,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "ب‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍ال‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍غَيْبِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dalam kegaiban",
+   "eng": "in the unseen",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "mabni",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: المجرور (الغيب) terikat dalam token yang sama",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "huruf jar",
+    "peran": "بـ جارة للغيب المدمج؛ متعلقة بمَكْنُونَةٌ",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A005W027P00161",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 27,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "مَكْنُونَةٌ،",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "tersembunyi",
+   "eng": "hidden",
+   "amil": "S000A005W025P00159",
+   "circle": null,
+   "circles": [],
+   "irab": "marfu'",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "khabar المبتدأ الخلائق",
+    "amil_ref": "5|25"
+   }
+  },
+  {
+   "id": "S000A005W028P00162",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 28,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "بِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍سِتْرِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dan dengan tirai",
+   "eng": "and by a veil",
+   "amil": null,
+   "circle": "kuning",
+   "circles": [
+    "kuning"
+   ],
+   "irab": "mabni",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: واو عطف dan مجرور terikat dalam token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "huruf jar",
+    "peran": "بـ جارة لِسِتْرٍ المدمج; ma'thuf pada بالغيب",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A005W029P00163",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 29,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "ال‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍أَْهاويل",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "hal-hal menakutkan",
+   "eng": "terrors",
+   "amil": "S000A005W028P00162",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mudhaf ilaih",
+    "amil_ref": "5|28"
+   }
+  },
+  {
+   "id": "S000A005W030P00164",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 30,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "مَصُونَةٌ،",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "terlindungi",
+   "eng": "protected",
+   "amil": "S000A005W025P00159",
+   "circle": null,
+   "circles": [],
+   "irab": "marfu'",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "khabar kedua للخلائق (ma'thuf pada مَكْنُونَةٌ)",
+    "amil_ref": "5|25"
+   }
+  },
+  {
+   "id": "S000A005W031P00165",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 31,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "بِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍نِهايَةِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dan pada ujung",
+   "eng": "and at the end",
+   "amil": null,
+   "circle": "kuning",
+   "circles": [
+    "kuning"
+   ],
+   "irab": "mabni",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: واو عطف dan مجرور terikat dalam token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "huruf jar",
+    "peran": "بـ جارة لِنِهايَةٍ المدمج; ma'thuf pada ما سبق",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A005W032P00166",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 32,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "الْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍عَدَمِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "ketiadaan",
+   "eng": "non-existence",
+   "amil": "S000A005W031P00165",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mudhaf ilaih",
+    "amil_ref": "5|31"
+   }
+  },
+  {
+   "id": "S000A005W033P00167",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 33,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "مَقْرُونَةٌ،",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "terhubung",
+   "eng": "joined",
+   "amil": "S000A005W025P00159",
+   "circle": null,
+   "circles": [],
+   "irab": "marfu'",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "khabar ketiga للخلائق",
+    "amil_ref": "5|25"
+   }
+  },
+  {
+   "id": "S000A005W034P00168",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 34,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "عِلْماً",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "dengan pengetahuan",
+   "eng": "by knowledge",
+   "amil": "maknawi:tamyiz",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: tamyiz/مفعول لأجله",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: Bisa dinilai تمييز منصوب أو مفعول لأجله بتقدير فعل",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "بيان سبب الاختيار؛ معطوف عليه ما بعده",
+    "amil_ref": "maknawi:tamyiz"
+   }
+  },
+  {
+   "id": "S000A005W036P00170",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 36,
+   "bg": "coklat",
+   "shape": "daun",
+   "ar": [
+    {
+     "text": "مِنَ",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "ال‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍لهِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dari Allah",
+   "eng": "from Allah",
+   "amil": "S000A005W036P00170",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan مِنَ (kata 35)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "Allah",
+    "peran": "مجرور بمن؛ متعلق بعِلْماً",
+    "amil_ref": "5|35"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     35
+    ]
+   }
+  },
+  {
+   "id": "S000A005W037P00171",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 37,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "تَعالى",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Yang Maha Tinggi",
+   "eng": "the Exalted",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "جملة دعائية صفة لله تعالى",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A005W038P00172",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 38,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "بِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍مآيِلِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dengan kecenderungan",
+   "eng": "with the inclinations",
+   "amil": null,
+   "circle": "kuning",
+   "circles": [
+    "kuning"
+   ],
+   "irab": "mabni",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: المجرور terikat dalam token yang sama",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "huruf jar",
+    "peran": "بـ جارة لمآيِلِ المدمج؛ متعلقة بعِلْماً",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A005W039P00173",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 39,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "ال‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍أُمُور،",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "urusan-urusan",
+   "eng": "affairs",
+   "amil": "S000A005W038P00172",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mudhaf ilaih",
+    "amil_ref": "5|38"
+   }
+  },
+  {
+   "id": "S000A005W040P00174",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 40,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "إحاطَةً",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "dan cakupan",
+   "eng": "and comprehension",
+   "amil": "maknawi:tamyiz",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: tamyiz/مفعول لأجله",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: واو عطف melekat dalam token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "ma'thuf pada عِلْماً",
+    "amil_ref": "maknawi:tamyiz"
+   }
+  },
+  {
+   "id": "S000A005W041P00175",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 41,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "بِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍حَوادِثِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dengan peristiwa-peristiwa",
+   "eng": "with the events",
+   "amil": null,
+   "circle": "kuning",
+   "circles": [
+    "kuning"
+   ],
+   "irab": "mabni",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "huruf jar",
+    "peran": "بـ جارة لحوادثَ المدمج؛ متعلقة بإحاطةً",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A005W042P00176",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 42,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "ال‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍دُّهُورِ،",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "zaman-zaman",
+   "eng": "of the ages",
+   "amil": "S000A005W041P00175",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mudhaf ilaih",
+    "amil_ref": "5|41"
+   }
+  },
+  {
+   "id": "S000A005W043P00177",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 43,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "مَعْرِفَةً",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "dan pengetahuan",
+   "eng": "and knowledge",
+   "amil": "maknawi:tamyiz",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: tamyiz/مفعول لأجله",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: واو عطف melekat dalam token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "ma'thuf pada عِلْماً",
+    "amil_ref": "maknawi:tamyiz"
+   }
+  },
+  {
+   "id": "S000A005W044P00178",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 44,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "بِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍مَواقِعِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dengan kedudukan-kedudukan",
+   "eng": "with the places",
+   "amil": null,
+   "circle": "kuning",
+   "circles": [
+    "kuning"
+   ],
+   "irab": "mabni",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "huruf jar",
+    "peran": "بـ جارة لمواقِعَ المدمج؛ متعلقة بمَعْرِفَةً",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A005W045P00179",
+   "surah": 0,
+   "ayat": 5,
+   "kata": 45,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "الْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍مَقْدُورِ.",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "takdir",
+   "eng": "the decreed",
+   "amil": "S000A005W044P00178",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mudhaf ilaih",
+    "amil_ref": "5|44"
+   }
+  },
+  {
+   "id": "S000A006_NO",
+   "jenis": "nomor-ayat",
+   "surah": 0,
+   "ayat": 6,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٦",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "terjemah_paragraf": {
+    "ind": "Allah Yang Maha Tinggi mengutusnya sebagai penyempurnaan perintah-Nya, dengan tekad melaksanakan hukum-Nya, dan sebagai penegakan takdir-takdir ketentuan-Nya.",
+    "eng": "Allah, the Exalted, sent him to bring His command to completion, with resolve to carry out His judgment, and to execute the fixed measures of His decree."
+   }
+  },
+  {
+   "id": "S000A006W001P00180",
+   "surah": 0,
+   "ayat": 6,
+   "kata": 1,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "ابْتَعَثَ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍هُ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "Dia mengutusnya",
+   "eng": "He sent him",
+   "amil": null,
+   "circle": "hijau",
+   "circles": [
+    "hijau"
+   ],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "fi'il; مفعولnya ضمير النبي",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A006W002P00181",
+   "surah": 0,
+   "ayat": 6,
+   "kata": 2,
+   "bg": "coklat",
+   "shape": "daun",
+   "ar": [
+    {
+     "text": "ال‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍لهُ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Allah",
+   "eng": "Allah",
+   "amil": "S000A006W001P00180",
+   "circle": null,
+   "circles": [],
+   "irab": "marfu'",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "Allah",
+    "peran": "fa'il ابْتَعَثَهُ",
+    "amil_ref": "6|1"
+   }
+  },
+  {
+   "id": "S000A006W003P00182",
+   "surah": 0,
+   "ayat": 6,
+   "kata": 3,
+   "bg": "abu",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "تعالى",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Yang Maha Tinggi",
+   "eng": "the Exalted",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "fi'il madhi",
+    "peran": "جملة دعائية صفة لله تعالى",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A006W004P00183",
+   "surah": 0,
+   "ayat": 6,
+   "kata": 4,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "إتْماماً",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "penyempurnaan",
+   "eng": "completion",
+   "amil": "S000A006W001P00180",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: مفعول لأجله",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "غاية البعثة (إتمام أمره)",
+    "amil_ref": "6|1"
+   }
+  },
+  {
+   "id": "S000A006W005P00184",
+   "surah": 0,
+   "ayat": 6,
+   "kata": 5,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "ل‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍أمْرِ",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "هِ،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "bagi perintah-Nya",
+   "eng": "of His command",
+   "amil": null,
+   "circle": null,
+   "circles": [],
+   "irab": "mabni",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: المجرور وضميره terikat dalam token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "huruf jar",
+    "peran": "لام جارة للأمر المدمج؛ متعلقة بإتْماماً",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A006W006P00185",
+   "surah": 0,
+   "ayat": 6,
+   "kata": 6,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "عَزيمَةً",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "dan tekad",
+   "eng": "and resolve",
+   "amil": "S000A006W001P00180",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: مفعول لأجله",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: واو عطف melekat dalam token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "ma'thuf pada إتْماماً",
+    "amil_ref": "6|1"
+   }
+  },
+  {
+   "id": "S000A006W008P00187",
+   "surah": 0,
+   "ayat": 6,
+   "kata": 8,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "على",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "إمْضاءِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "untuk pelaksanaan",
+   "eng": "to carrying out",
+   "amil": "S000A006W008P00187",
+   "circle": "kuning",
+   "circles": [
+    "kuning"
+   ],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; menggabungkan على (kata 7)",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "مجرور بعلى; mudhaf",
+    "amil_ref": "6|7"
+   },
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     7
+    ]
+   }
+  },
+  {
+   "id": "S000A006W009P00188",
+   "surah": 0,
+   "ayat": 6,
+   "kata": 9,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "حُكْمِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍هِ،",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "hukum-Nya",
+   "eng": "His judgment",
+   "amil": "S000A006W008P00187",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mudhaf ilaih; ضميره لله",
+    "amil_ref": "6|8"
+   }
+  },
+  {
+   "id": "S000A006W010P00189",
+   "surah": 0,
+   "ayat": 6,
+   "kata": 10,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "إنْفاذاً",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "dan penegakan",
+   "eng": "and enforcement",
+   "amil": "S000A006W001P00180",
+   "circle": null,
+   "circles": [],
+   "irab": "manshub: مفعول لأجله",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah; ragu: واو عطف melekat dalam token",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "ma'thuf pada إتْماماً/عَزيمَةً",
+    "amil_ref": "6|1"
+   }
+  },
+  {
+   "id": "S000A006W011P00190",
+   "surah": 0,
+   "ayat": 6,
+   "kata": 11,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "لِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍مَقادِير",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "takdir-takdir",
+   "eng": "the decrees",
+   "amil": null,
+   "circle": "kuning",
+   "circles": [
+    "kuning"
+   ],
+   "irab": "mabni",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "huruf jar",
+    "peran": "لام جارة لمقاديرَ المدمج؛ متعلقة بإنفاذاً",
+    "amil_ref": null
+   }
+  },
+  {
+   "id": "S000A006W012P00191",
+   "surah": 0,
+   "ayat": 6,
+   "kata": 12,
+   "bg": "coklat",
+   "shape": "kotak",
+   "ar": [
+    {
+     "text": "حَتْمِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍هِ.",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "ketentuan-Nya",
+   "eng": "of His decree",
+   "amil": "S000A006W011P00190",
+   "circle": null,
+   "circles": [],
+   "irab": "majrur",
+   "catatan": "draf analisis semantik multi-agen: cek ahli nahwu dan naskah khutbah",
+   "needs_review": true,
+   "_semantik": {
+    "jenis": "isim",
+    "peran": "mudhaf ilaih; ضميره لله",
+    "amil_ref": "6|11"
+   }
+  }
+ ]
+}

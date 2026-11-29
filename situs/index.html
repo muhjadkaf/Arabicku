@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rumah Lam | Arab itu bukan tembok pemisah. Ia rumah hidup.</title>
+  <meta name="description" content="Arab itu bukan tembok pemisah. Ia rumah hidup. Lembaga Lam membantu anak, orang tua, guru, dan pesantren belajar bahasa Arab dari usia bahasa nol lewat empat pintu: Cara, Ruh, Jiwa, Jasad — stiker, warna, dan ayat terverifikasi.">
+  <meta name="theme-color" content="#B57810">
+  <meta property="og:title" content="Rumah Lam | Arab itu bukan tembok pemisah. Ia rumah hidup.">
+  <meta property="og:description" content="Lembaga Lam membantu anak, orang tua, guru, dan pesantren belajar bahasa Arab dari usia bahasa nol lewat empat pintu: Cara, Ruh, Jiwa, Jasad — stiker, warna, dan ayat terverifikasi.">
+  <meta property="og:site_name" content="Rumah Lam">
+  <meta property="og:url" content="https://lam.lokal.or.id/">
+  <meta name="twitter:card" content="summary">
+  <style>
+    :root {
+      --paper: #fbf7ef;
+      --card: #fffdf8;
+      --ink: #2f271d;
+      --muted: #756b5d;
+      --line: #e4dccd;
+      --coklat: #B57810;
+      --ungu: #E1BEE7;
+      --kuning: #FFE600;
+      --hijau: #03FF13;
+      --akcent: #8c4a12;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Segoe UI", Inter, system-ui, -apple-system, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+    }
+
+    a { color: var(--akcent); text-underline-offset: 3px; }
+    a:hover { color: #5d300b; }
+    button { font: inherit; }
+
+    :focus-visible {
+      outline: 3px solid var(--akcent);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 12px;
+      top: -100px;
+      z-index: 50;
+      background: var(--ink);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .skip-link:focus { top: 12px; color: #fff; }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 24px;
+      background: var(--card);
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .brand { display: flex; align-items: center; gap: 12px; }
+
+    .brand-mark {
+      width: 46px;
+      height: 46px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      background: var(--coklat);
+      color: #fff;
+      font-size: 26px;
+      font-family: "Noto Naskh Arabic", Amiri, "Times New Roman", serif;
+      border: 2px solid var(--akcent);
+    }
+
+    .brand-title { margin: 0; font-size: 19px; line-height: 1.2; }
+    .brand-sub { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+
+    .nav-toggle {
+      display: none;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--ink);
+      border-radius: 8px;
+      padding: 7px 12px;
+      cursor: pointer;
+    }
+
+    .nav-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-list a {
+      display: block;
+      padding: 7px 11px;
+      border-radius: 8px;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .nav-list a:hover { background: #f4ecdc; }
+    .nav-list a[aria-current="page"] {
+      background: var(--ungu);
+      color: var(--ink);
+      border-bottom: 3px solid var(--akcent);
+    }
+
+    main { display: block; }
+
+    section {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 56px 24px;
+      border-bottom: 1px solid var(--line);
+      scroll-margin-top: 84px;
+    }
+
+    h1, h2, h3 { line-height: 1.25; }
+    h1 { font-size: clamp(2rem, 5vw, 3.3rem); margin: 0 0 18px; letter-spacing: -0.02em; }
+    h2 { font-size: clamp(1.5rem, 3.4vw, 2.1rem); margin: 0 0 12px; }
+    h3 { font-size: 1.12rem; margin: 0 0 8px; }
+    p { margin: 0 0 14px; }
+    .lead { font-size: clamp(1.05rem, 2vw, 1.25rem); max-width: 62ch; color: #44392b; }
+    .muted { color: var(--muted); }
+    .small { font-size: 0.9rem; }
+    .kicker {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--akcent);
+      border-bottom: 3px solid var(--kuning);
+      margin-bottom: 16px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(240px, 0.9fr);
+      gap: 40px;
+      align-items: center;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 10px;
+      border: 2px solid var(--akcent);
+      text-decoration: none;
+      font-weight: 700;
+      cursor: pointer;
+      background: var(--akcent);
+      color: #fff;
+    }
+    .btn:hover { background: #5d300b; color: #fff; border-color: #5d300b; }
+    .btn.second { background: transparent; color: var(--akcent); }
+    .btn.second:hover { background: #f4ecdc; color: #5d300b; }
+
+    .rumah {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 4px 18px rgba(70, 45, 15, 0.06);
+    }
+    .rumah figcaption { margin-top: 14px; font-size: 0.85rem; color: var(--muted); }
+    .atap {
+      width: 0; height: 0;
+      margin: 0 auto 6px;
+      border-left: 150px solid transparent;
+      border-right: 150px solid transparent;
+      border-bottom: 90px solid var(--coklat);
+      filter: drop-shadow(0 3px 0 var(--akcent));
+    }
+    .dinding {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      background: #f7f0df;
+      border: 2px solid var(--akcent);
+      border-top: 0;
+      border-radius: 0 0 12px 12px;
+      padding: 16px;
+    }
+    .pintu {
+      display: grid;
+      place-items: center;
+      min-height: 66px;
+      border-radius: 8px;
+      border: 2px solid var(--ink);
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .pintu small { display: block; font-weight: 400; font-size: 0.75rem; }
+    .pintu.cara { background: var(--ungu); }
+    .pintu.ruh { background: var(--kuning); }
+    .pintu.jiwa { background: var(--hijau); }
+    .pintu.jasad { background: var(--coklat); color: #fff; border-color: var(--akcent); font-size: 0.85rem; }
+
+    .demo-kata {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 24px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 24px;
+      margin: 22px 0;
+    }
+    .kata {
+      font-family: "Noto Naskh Arabic", Amiri, "Times New Roman", serif;
+      font-size: clamp(2.4rem, 6vw, 4rem);
+      line-height: 1.2;
+      color: #0b7a15;
+      font-weight: 700;
+    }
+    .lingkaran-hijau {
+      width: 84px; height: 84px;
+      border-radius: 50%;
+      background: var(--hijau);
+      border: 3px solid #0b7a15;
+      display: grid;
+      place-items: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-align: center;
+      color: var(--ink);
+    }
+    .petunjuk {
+      border: 1px dashed var(--akcent);
+      border-radius: 10px;
+      background: #fffdf5;
+      padding: 12px 16px;
+      margin-top: 12px;
+    }
+    .petunjuk[hidden], .daftar-note[hidden] { display: none; }
+
+    .empat {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .kartu {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-top: 5px solid var(--coklat);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .kartu.ruh { border-top-color: var(--ungu); }
+    .kartu.jiwa { border-top-color: var(--kuning); }
+    .kartu.jasad { border-top-color: var(--hijau); }
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      border-radius: 999px;
+      padding: 3px 10px;
+      background: #f1e8d6;
+      color: #5d4318;
+      margin-bottom: 10px;
+    }
+    .badge.tunggu { background: var(--ungu); color: var(--ink); }
+    .badge.jujur { background: var(--kuning); color: var(--ink); }
+
+    .tabel-paket { width: 100%; border-collapse: collapse; margin-top: 22px; }
+    .tabel-paket th, .tabel-paket td {
+      text-align: left;
+      padding: 12px 10px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+      font-size: 0.94rem;
+    }
+    .tabel-paket th { background: #f4ecdc; font-size: 0.85rem; }
+    .tabel-paket tr:last-child td { border-bottom: 0; }
+
+    .dua-jalur {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .jalur { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+    .jalur.b { border-left: 6px solid var(--kuning); }
+    .jalur.a { border-left: 6px solid var(--hijau); }
+    .rule {
+      margin-top: 18px;
+      padding: 14px 18px;
+      background: var(--ungu);
+      color: var(--ink);
+      border-radius: 10px;
+      font-weight: 700;
+    }
+
+    .adegan {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .adegan li {
+      list-style: none;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-left: 5px solid var(--coklat);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .adegan ul { display: grid; gap: 12px; margin: 0; padding: 0; }
+
+    .dua-kolom {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+    }
+
+    footer {
+      background: #2f271d;
+      color: #f7f0df;
+      padding: 40px 24px;
+    }
+    .footer-inner { max-width: 1120px; margin: 0 auto; }
+    footer h2 { font-size: 1.2rem; color: #fff; }
+    footer p { color: #e4dccd; }
+    footer a { color: #ffd75e; }
+    .footer-list { list-style: none; margin: 0; padding: 0; }
+    .footer-list li { margin-bottom: 8px; }
+
+    @media (max-width: 760px) {
+      .topbar { padding: 12px 16px; }
+      .nav-toggle { display: inline-block; }
+      .nav-wrap { width: 100%; }
+      .nav-wrap[data-open="false"] .nav-list { display: none; }
+      .nav-list { flex-direction: column; margin-top: 8px; }
+      section { padding: 40px 16px; scroll-margin-top: 120px; }
+      .hero { grid-template-columns: 1fr; }
+      .rumah { max-width: 360px; }
+      .atap { border-left-width: 110px; border-right-width: 110px; border-bottom-width: 66px; }
+      .tabel-paket { font-size: 0.88rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#konten">Lewati ke konten</a>
+
+  <header class="topbar" id="atas">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">ل</div>
+      <div>
+        <p class="brand-title">Rumah Lam</p>
+        <p class="brand-sub">Lisanun Arabiyun Mubin · satu website, satu suara</p>
+      </div>
+    </div>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="true" aria-controls="nav-utama">Menu</button>
+    <div class="nav-wrap" id="nav-utama" data-open="true">
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Beranda</a></li>
+          <li><a href="peta-kata.html">Peta Kata</a></li>
+          <li><a href="#paket">Paket</a></li>
+          <li><a href="#kisah">Kisah</a></li>
+          <li><a href="#catatan">Catatan</a></li>
+          <li><a href="#demo">Demo</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten">
+    <section class="hero" aria-labelledby="hero-judul">
+      <div>
+        <span class="kicker">Rumah Lam · metode dalam uji coba</span>
+        <h1 id="hero-judul">Arab itu bukan tembok pemisah. Ia rumah hidup.</h1>
+        <p class="lead">Lembaga Lam membantu siapa pun — mulai dari usia bahasa nol — masuk lewat empat pintu: tangan, makna, pola, dan bentuk. Tanpa harus menghafal aturan lebih dulu.</p>
+        <p class="muted small">Kami tidak menanyakan "apakah aturannya sudah dihafal?" Kami menanyakan "apakah ia sudah punya usia bahasa?"</p>
+        <div class="hero-actions">
+          <a class="btn" href="peta-kata.html">Lihat Peta Kata</a>
+          <a class="btn second" href="#misi">Coba satu misi</a>
+        </div>
+      </div>
+      <figure class="rumah" aria-label="Ilustrasi Rumah Lam dengan empat pintu">
+        <div class="atap" aria-hidden="true"></div>
+        <div class="dinding" aria-hidden="true">
+          <div class="pintu cara">Cara<small>Jilid 1 · tangan</small></div>
+          <div class="pintu ruh">Ruh<small>Jilid 2 · makna</small></div>
+          <div class="pintu jiwa">Jiwa<small>Jilid 3 · pola</small></div>
+          <div class="pintu jasad">Harta Karun Khazanah Jasad<small>Jilid 4 · bentuk</small></div>
+        </div>
+        <figcaption>Empat pintu, satu rumah. Masuk dari mana pun, ujungnya sama: bahasa yang terasa akrab.</figcaption>
+      </figure>
+    </section>
+
+    <section id="misi" aria-labelledby="misi-judul">
+      <span class="kicker">Demonstrasi, bukan klaim</span>
+      <h2 id="misi-judul">Satu kata, empat pintu</h2>
+      <p>Contoh ini langsung dari naskah asli Bab 1 §1.7 — bukan karangan. Ambil stiker kata <span lang="ar" dir="rtl" class="kata">رَجُلٌ</span> (lelaki), lalu tempel lingkaran hijau pemberi pengaruh.</p>
+
+      <div class="demo-kata">
+        <span lang="ar" dir="rtl" class="kata">رَجُلٌ</span>
+        <div class="lingkaran-hijau" role="img" aria-label="Lingkaran hijau pemberi pengaruh">lingkaran<br>hijau</div>
+        <div>
+          <p><strong>Misi satu sesi:</strong> "Coba cari yang warnanya cocok." Tak ada istilah nahwu duluan.</p>
+          <button class="btn second" id="petunjukBtn" type="button" aria-expanded="false" aria-controls="petunjukIsi">Lihat petunjuk pendamping</button>
+        </div>
+      </div>
+      <div class="petunjuk" id="petunjukIsi" hidden>
+        <p><strong>Cara — Jilid 1:</strong> tangan menempel lingkaran hijau, lalu mencari varian <span lang="ar" dir="rtl">رَجُلٌ</span> yang tulisannya hijau.</p>
+        <p><strong>Ruh — Jilid 2:</strong> terjemahan IND atas, ENG bawah sudah tercetak di stiker, tapi sengaja belum dibahas; makna dibuka resmi di Jilid 2.</p>
+        <p><strong>Jiwa — Jilid 3:</strong> pola dikenali lewat pengulangan bentuk dan warna, lalu dibuka sebagai wazan dan konteks.</p>
+        <p><strong>Jasad — Jilid 4:</strong> hasil ditempel di binder; kecocokan warna tulisan dan latar jadi pemeriksa bawaan.</p>
+      </div>
+
+      <p class="muted">Di sini kata tidak berdiri sendiri. Ia punya tetangga, warna, kepingan, rumah, dan cerita. <a href="peta-kata.html">Lihat simpulnya di Peta Kata →</a></p>
+    </section>
+
+    <section id="pintu" aria-labelledby="pintu-judul">
+      <span class="kicker">Rumah hidup</span>
+      <h2 id="pintu-judul">Empat pintu, satu rumah</h2>
+      <p class="lead">Buku teks mengajarkan aturan sebelum anak sempat merasa. Di Rumah Lam, perasaan datang lebih dulu; aturan menyusul setelah ia punya tempat untuk menempel.</p>
+
+      <div class="empat">
+        <article class="kartu">
+          <span class="badge">Jilid 1 · tersedia dalam naskah</span>
+          <h3>Cara</h3>
+          <p>Bagian bahasa yang <em>dilakukan</em>: tangan, mata, telinga, mulut. Di balik pintu ini ada gimnasium bahasa dengan 4 guru, 16 kompetensi, 64 langkah, 21 kuartet, dan 84 kartu.</p>
+          <p class="small muted">Pemetaan usia 0–5 tahun memakai pintu kinestetik ini.</p>
+        </article>
+        <article class="kartu ruh">
+          <span class="badge badge-tunggu">Jilid 2 · [menunggu keputusan]</span>
+          <h3>Ruh</h3>
+          <p>Ruh bahasa yang <em>diserap</em>: makna. Terjemahan sudah tercetak di stiker, tapi pembukaannya resmi masuk Jilid 2.</p>
+          <p class="small muted">Isi jilid dan usia pembacanya belum ditulis. Kami tidak mengisi perkiraan.</p>
+        </article>
+        <article class="kartu jiwa">
+          <span class="badge badge-tunggu">Jilid 3 · [menunggu keputusan]</span>
+          <h3>Jiwa</h3>
+          <p>Jiwa bahasa yang <em>dilatih</em>: pola, wazan, dan konteks yang dikenali dari pengulangan contoh.</p>
+          <p class="small muted">Isi jilid dan usia pembacanya belum ditulis. Kami tidak mengisi perkiraan.</p>
+        </article>
+        <article class="kartu jasad">
+          <span class="badge badge-tunggu">Jilid 4 · [menunggu keputusan]</span>
+          <h3>Harta Karun Khazanah Jasad</h3>
+          <p>Wujud bahasa di dalam alat peraga: katalog teknis stiker, lingkaran pengaruh, kepingan, binder, dan kartu.</p>
+          <p class="small muted">Nama jilid sudah diputuskan; katalog akhirnya masih menunggu keputusan.</p>
+        </article>
+      </div>
+      <p class="small muted" style="margin-top:18px">Landasan Bab 1 §1.9 (Sweller, Krashen, Reber, Paivio, heutagogi, Montessori, Gattegno) menunjukkan arah, bukan bukti bahwa metode ini pasti berhasil. Buktinya akan kami kumpulkan lewat uji coba.</p>
+    </section>
+
+    <section id="paket" aria-labelledby="paket-judul">
+      <span class="kicker">Alat peraga</span>
+      <h2 id="paket-judul">Paket belajar</h2>
+      <p>Semua paket di bawah <strong>sedang disiapkan / uji coba</strong>. Ini bukan katalog jualan: uji coba perdana baru berjalan informal dengan 1–5 murid dan belum terdokumentasi. Belum ada checkout, belum ada pembayaran.</p>
+
+      <table class="tabel-paket">
+        <caption class="small muted" style="text-align:left;margin-bottom:8px">Status paket mengikuti fase uji coba, bukan jadwal produksi massal.</caption>
+        <thead>
+          <tr><th scope="col">Kode</th><th scope="col">Paket</th><th scope="col">Status hari ini</th><th scope="col">Hubungannya dengan Peta Kata</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">A1</th><td>Stiker kata + lingkaran pengaruh (30–50 kata)</td><td><span class="badge">Sedang disiapkan · cetak rumahan</span></td><td>Simpul <span lang="ar" dir="rtl">رَجُلٌ</span> jadi contoh; "Lihat varian" mengarah ke peta.</td></tr>
+          <tr><th scope="row">A2</th><td>Binder Lemari (prototipe)</td><td><span class="badge">Sedang disiapkan · 1–2 unit</span></td><td>"Simpan ke binder" mengisi PDF binder.</td></tr>
+          <tr><th scope="row">A3</th><td>Kartu komik latar: Rumah, Halaman, Dapur, Sumur</td><td><span class="badge">Sedang disiapkan</span></td><td>Adegan di simpul membuka kartu komik yang sama.</td></tr>
+          <tr><th scope="row">A4</th><td>Narasi buka-sesi (Bab 3 ringkas)</td><td><span class="badge">Sedang disiapkan · 1 halaman</span></td><td>"Bacakan pendamping" di peta memakai naskah ini.</td></tr>
+          <tr><th scope="row">A6</th><td>Kartu kuartet (84 kartu)</td><td><span class="badge badge-tunggu">Uji coba · fase berikutnya</span></td><td>Pohon 4 guru → 16 kompetensi → 64 langkah tampil bertingkat.</td></tr>
+          <tr><th scope="row">A7</th><td>Poster peta + 4 pintu</td><td><span class="badge badge-tunggu">Uji coba · fase berikutnya</span></td><td>Versi cetak Peta Kata; QR ke halaman peta menunggu keputusan.</td></tr>
+        </tbody>
+      </table>
+
+      <div class="hero-actions">
+        <a class="btn" href="#kontak">Daftar uji coba gratis</a>
+        <a class="btn second" href="#misi">Coba satu misi dulu</a>
+      </div>
+      <p class="small muted" style="margin-top:14px">Jangan jual sebelum uji coba. Toko baru dibuka setelah satu uji coba sukses dan produk terbukti dipakai anak nyata.</p>
+    </section>
+
+    <section id="jalur" aria-labelledby="jalur-judul">
+      <span class="kicker">Kredibilitas & transparansi</span>
+      <h2 id="jalur-judul">Mesin boleh mengusul. Manusia yang memutus.</h2>
+      <p>Dua jalur kami bedakan terus terang — badge-nya tidak pernah dicampur.</p>
+
+      <div class="dua-jalur">
+        <article class="jalur a">
+          <span class="badge">Terverifikasi</span>
+          <h3>Jalur A — Al-Qur'an</h3>
+          <p>Tanzil Uthmani → QAC → <code>alur_qac.py</code> → keputusan pemilik. I'rab 100% dari QAC dan aturan Revisi 4. Harakat naskah tidak pernah diubah.</p>
+          <p class="small muted">Contoh simpul: <span lang="ar" dir="rtl">بِسْمِ</span> dengan pill kuning dan <code>amil</code> ke <span lang="ar" dir="rtl">ٱللَّهِ</span>.</p>
+        </article>
+        <article class="jalur b">
+          <span class="badge badge-jujur">Usulan · [RAGU]</span>
+          <h3>Jalur B — Fusha umum</h3>
+          <p>Teks berharakat → usulan mesin → validator → <code>[RAGU]</code> bila ragu, sampai pemilik memeriksa. Validator bukan hakim.</p>
+          <p class="small muted"><code>[RAGU]</code> bukan cacat: itu tanda jujur bahwa mesin ragu.</p>
+        </article>
+      </div>
+
+      <div class="rule">Warna = alat belajar, bukan fatwa.</div>
+      <p class="small muted" style="margin-top:14px">Teks gundul ditolak di pintu masuk; tidak ada modul tashkeel otomatis di v1. Metode Lam masih dalam penelitian "metode termudah". Kami sedang mencatat apa yang berhasil dan apa yang masih macet: berapa stiker yang bisa dicocokkan tanpa bantuan, apakah anak mau kembali, dan kata apa yang akhirnya tinggal di binder. Kalau Anda ikut uji coba, Anda ikut menulis bagian berikutnya.</p>
+    </section>
+
+    <section id="kisah" aria-labelledby="kisah-judul">
+      <span class="kicker">Syekh Lam · Game Master</span>
+      <h2 id="kisah-judul">Kisah yang menyeragamkan langkah</h2>
+      <p><strong>Syekh Lam</strong> adalah sosok bapak bahasa penghuni Rumah Lam — pemandu, bukan penemu. Kalimat khasnya: <em>"Coba cari yang warnanya cocok."</em> <strong>Game Master</strong> adalah pendamping manusia: ia menyiapkan medan, bukan menjelaskan aturan duluan.</p>
+
+      <ol class="adegan" aria-label="Empat adegan kisah">
+        <li><strong>1 · Rumah</strong><br><span class="small muted">Latar pembuka; gerbang gimnasium dibuka.</span></li>
+        <li><strong>2 · Halaman</strong><br><span class="small muted">Pertemuan pertama dengan warna dan bentuk.</span></li>
+        <li><strong>3 · Dapur</strong><br><span class="small muted">Adegan default untuk contoh <span lang="ar" dir="rtl">رَجُلٌ</span> + lingkaran hijau.</span></li>
+        <li><strong>4 · Sumur</strong><br><span class="small muted">Ruang untuk misi berikutnya.</span></li>
+      </ol>
+
+      <p class="small muted" style="margin-top:18px"><a href="#kisah">Ringkasan empat adegan</a> ada di halaman ini. Naskah Bab 3 lengkap (<code>/kisah/buka-sesi</code>) sedang disiapkan — halaman itu belum kami tautkan supaya tidak mengarah ke halaman kosong.</p>
+    </section>
+
+    <section id="catatan" aria-labelledby="catatan-judul">
+      <span class="kicker">Catatan kerja</span>
+      <h2 id="catatan-judul">Catatan</h2>
+      <p>Serial catatan yang akan menemani uji coba. Semua masih berstatus <span class="badge">draf · belum ditulis</span>; judulnya kami tampilkan supaya arah pembicaraan jelas.</p>
+      <ol class="small muted">
+        <li>Kenapa orang Indonesia takut bahasa Arab</li>
+        <li>Kenapa warna sebelum istilah</li>
+        <li>Catatan dari sesi pertama — laporan 1–2 halaman, foto, 3 metrik</li>
+        <li>Dari stiker ke ayat — bagaimana Jalur A menjaga naskah tetap utuh</li>
+        <li>Ketika mesin ragu: memberi ruang pada <code>[RAGU]</code></li>
+        <li>Satu misi saja — kenapa sesi singkat lebih cepat membuat anak kembali</li>
+      </ol>
+      <p class="small">Metrik yang sedang kami siapkan: ketepatan mencocokkan tanpa bantuan, mau kembali dan senang, serta jumlah kosakata/kalimat yang terkumpul di binder.</p>
+    </section>
+
+    <section id="demo" aria-labelledby="demo-judul">
+      <span class="kicker">Penganalisis Stiker</span>
+      <h2 id="demo-judul">Demo</h2>
+      <div class="dua-kolom">
+        <div>
+          <p>Web app Penganalisis Stiker direncanakan sebagai demo resmi: input Arab berharakat, render kartu hidup, lalu ekspor PNG/PDF. Belum terpasang di halaman ini.</p>
+          <p><a href="#misi">Yang bisa dicoba sekarang → satu misi <span lang="ar" dir="rtl">رَجُلٌ</span> + lingkaran hijau.</a></p>
+        </div>
+        <div>
+          <p class="small muted">Kondisi hari ini: prototipe fisik berupa stiker kata dan binder portofolio; uji coba 1–5 murid secara informal dan belum terdokumentasi. Tim kecil pendidik, tanpa modal, tanpa akun, tanpa pembayaran.</p>
+          <p class="small muted">Aset digital yang sudah ada: akun TikTok untuk live mengajar. Tautannya masih menunggu keputusan.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" aria-labelledby="kontak-judul">
+      <span class="kicker">Bergabung dalam uji coba</span>
+      <h2 id="kontak-judul">Kontak &amp; pendaftaran uji coba</h2>
+      <p>Kami membuka uji coba gratis, bukan toko. Situs ini sudah berada di <code>lam.lokal.or.id</code>; kanal pendaftarannya masih menunggu keputusan, jadi kami tidak mengarang alamat atau tautan.</p>
+      <ul class="footer-list" style="color:var(--muted)">
+        <li>E-mail: <code>[email pending]</code> — usulan: <code>mail@lam.lokal.or.id [usulan, belum diputuskan]</code></li>
+        <li>TikTok: <code>[akun sudah ada, tautan menunggu keputusan]</code></li>
+        <li>Formulir langganan: <code>[menunggu keputusan]</code></li>
+      </ul>
+      <div class="hero-actions">
+        <button class="btn" id="daftarBtn" type="button" aria-expanded="false" aria-controls="daftarNote">Daftar uji coba gratis</button>
+        <a class="btn second" href="#atas">Kembali ke atas</a>
+      </div>
+      <div class="petunjuk daftar-note" id="daftarNote" hidden>
+        <p><strong>Terima kasih.</strong> Pendaftaran belum dibuka karena kanal kontak masih menunggu keputusan. Untuk sementara, kunjungi kanal TikTok kami — tautannya juga masih menunggu keputusan. Setelah satu uji coba terdokumentasi, kami umumkan cara daftar yang tetap.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <h2>Rumah Lam</h2>
+      <p>Metode Lisanun Arabiyun Mubin · dibangun oleh tim pendidik kecil · metode masih dalam uji coba.</p>
+      <p class="small">"Arab itu bukan tembok pemisah. Ia rumah hidup."</p>
+      <ul class="footer-list small">
+        <li>E-mail: <code>[email pending]</code> · usulan: <code>mail@lam.lokal.or.id [usulan, belum diputuskan]</code></li>
+        <li>TikTok: <code>[akun sudah ada, tautan menunggu keputusan]</code></li>
+        <li>Navigasi: <a href="index.html">Beranda</a> · <a href="peta-kata.html">Peta Kata</a> · <a href="#paket">Paket</a> · <a href="#kisah">Kisah</a> · <a href="#catatan">Catatan</a> · <a href="#demo">Demo</a> · <a href="#kontak">Kontak</a></li>
+      </ul>
+      <p class="small">Jangan jual sebelum uji coba. Halaman ini tidak memuat pembayaran, analytics pihak ketiga, atau akun pengguna.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('navToggle');
+      var navWrap = document.getElementById('nav-utama');
+
+      function setNav(open) {
+        if (!toggle || !navWrap) return;
+        navWrap.dataset.open = String(open);
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.textContent = open ? 'Tutup menu' : 'Menu';
+      }
+
+      // Awalnya menu terbuka di desktop; tutup saat halaman dimuat di layar sempit.
+      if (window.matchMedia && window.matchMedia('(max-width: 760px)').matches) {
+        setNav(false);
+      }
+
+      if (toggle) {
+        toggle.addEventListener('click', function () {
+          setNav(toggle.getAttribute('aria-expanded') !== 'true');
+        });
+      }
+
+      function bindReveal(buttonId, panelId) {
+        var button = document.getElementById(buttonId);
+        var panel = document.getElementById(panelId);
+        if (!button || !panel) return;
+        button.addEventListener('click', function () {
+          var open = button.getAttribute('aria-expanded') === 'true';
+          button.setAttribute('aria-expanded', String(!open));
+          panel.hidden = open;
+          if (!open) panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+      }
+
+      bindReveal('petunjukBtn', 'petunjukIsi');
+      bindReveal('daftarBtn', 'daftarNote');
+    }());
+  </script>
+</body>
+</html>

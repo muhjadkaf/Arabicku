@@ -1,0 +1,494 @@
+{
+ "1|1|1": {
+  "ind": "Dengan nama",
+  "eng": "In the name"
+ },
+ "بِسْمِ": {
+  "ind": "Dengan nama",
+  "eng": "In the name"
+ },
+ "1|1|2": {
+  "ind": "Allah",
+  "eng": "Allah"
+ },
+ "ٱللَّهِ": {
+  "ind": "Allah",
+  "eng": "Allah"
+ },
+ "1|1|3": {
+  "ind": "Maha Pengasih",
+  "eng": "The Most Gracious"
+ },
+ "ٱلرَّحْمَٰنِ": {
+  "ind": "Maha Pengasih",
+  "eng": "The Most Gracious"
+ },
+ "1|1|4": {
+  "ind": "Maha Penyayang",
+  "eng": "The Most Merciful"
+ },
+ "ٱلرَّحِيمِ": {
+  "ind": "Maha Penyayang",
+  "eng": "The Most Merciful"
+ },
+ "1|2|1": {
+  "ind": "Segala puji",
+  "eng": "All praise"
+ },
+ "ٱلْحَمْدُ": {
+  "ind": "Segala puji",
+  "eng": "All praise"
+ },
+ "1|2|2": {
+  "ind": "bagi Allah",
+  "eng": "to Allah"
+ },
+ "لِلَّهِ": {
+  "ind": "bagi Allah",
+  "eng": "to Allah"
+ },
+ "1|2|3": {
+  "ind": "Tuhan",
+  "eng": "Lord"
+ },
+ "رَبِّ": {
+  "ind": "Tuhan",
+  "eng": "Lord"
+ },
+ "1|2|4": {
+  "ind": "seluruh alam",
+  "eng": "the worlds"
+ },
+ "ٱلْعَٰلَمِينَ": {
+  "ind": "seluruh alam",
+  "eng": "the worlds"
+ },
+ "1|3|1": {
+  "ind": "Maha Pengasih",
+  "eng": "The Most Gracious"
+ },
+ "1|3|2": {
+  "ind": "Maha Penyayang",
+  "eng": "The Most Merciful"
+ },
+ "1|4|1": {
+  "ind": "Pemilik",
+  "eng": "Master"
+ },
+ "مَٰلِكِ": {
+  "ind": "Pemilik",
+  "eng": "Master"
+ },
+ "1|4|2": {
+  "ind": "hari",
+  "eng": "Day of"
+ },
+ "يَوْمِ": {
+  "ind": "hari",
+  "eng": "Day of"
+ },
+ "1|4|3": {
+  "ind": "Pembalasan",
+  "eng": "Judgement"
+ },
+ "ٱلدِّينِ": {
+  "ind": "Pembalasan",
+  "eng": "Judgement"
+ },
+ "1|5|1": {
+  "ind": "Hanya kepada-Mu",
+  "eng": "You alone"
+ },
+ "إِيَّاكَ": {
+  "ind": "Hanya kepada-Mu",
+  "eng": "You alone"
+ },
+ "1|5|2": {
+  "ind": "kami menyembah",
+  "eng": "we worship"
+ },
+ "نَعْبُدُ": {
+  "ind": "kami menyembah",
+  "eng": "we worship"
+ },
+ "1|5|3": {
+  "ind": "dan hanya kepada-Mu",
+  "eng": "and You alone"
+ },
+ "وَإِيَّاكَ": {
+  "ind": "dan hanya kepada-Mu",
+  "eng": "and You alone"
+ },
+ "1|5|4": {
+  "ind": "kami memohon pertolongan",
+  "eng": "we ask for help"
+ },
+ "نَسْتَعِينُ": {
+  "ind": "kami memohon pertolongan",
+  "eng": "we ask for help"
+ },
+ "1|6|1": {
+  "ind": "Tunjukilah kami",
+  "eng": "Guide us"
+ },
+ "ٱهْدِنَا": {
+  "ind": "Tunjukilah kami",
+  "eng": "Guide us"
+ },
+ "1|6|2": {
+  "ind": "jalan",
+  "eng": "the path"
+ },
+ "ٱلصِّرَٰطَ": {
+  "ind": "jalan",
+  "eng": "the path"
+ },
+ "1|6|3": {
+  "ind": "yang lurus",
+  "eng": "the straight"
+ },
+ "ٱلْمُسْتَقِيمَ": {
+  "ind": "yang lurus",
+  "eng": "the straight"
+ },
+ "1|7|1": {
+  "ind": "jalan",
+  "eng": "the path of"
+ },
+ "صِرَٰطَ": {
+  "ind": "jalan",
+  "eng": "the path of"
+ },
+ "1|7|2": {
+  "ind": "orang-orang yang",
+  "eng": "those who"
+ },
+ "ٱلَّذِينَ": {
+  "ind": "orang-orang yang",
+  "eng": "those who"
+ },
+ "1|7|3": {
+  "ind": "Engkau beri nikmat",
+  "eng": "You have favored"
+ },
+ "أَنْعَمْتَ": {
+  "ind": "Engkau beri nikmat",
+  "eng": "You have favored"
+ },
+ "1|7|4": {
+  "ind": "atas mereka",
+  "eng": "upon them"
+ },
+ "عَلَيْهِمْ": {
+  "ind": "atas mereka",
+  "eng": "upon them"
+ },
+ "1|7|5": {
+  "ind": "bukan",
+  "eng": "not"
+ },
+ "غَيْرِ": {
+  "ind": "bukan",
+  "eng": "not"
+ },
+ "1|7|6": {
+  "ind": "dimurkai",
+  "eng": "those who earned anger"
+ },
+ "ٱلْمَغْضُوبِ": {
+  "ind": "dimurkai",
+  "eng": "those who earned anger"
+ },
+ "1|7|7": {
+  "ind": "atas mereka",
+  "eng": "upon them"
+ },
+ "1|7|8": {
+  "ind": "dan bukan",
+  "eng": "and not"
+ },
+ "وَلَا": {
+  "ind": "dan bukan",
+  "eng": "and not"
+ },
+ "1|7|9": {
+  "ind": "orang-orang yang sesat",
+  "eng": "those who are astray"
+ },
+ "ٱلضَّآلِّينَ": {
+  "ind": "orang-orang yang sesat",
+  "eng": "those who are astray"
+ },
+ "2|1|1": {
+  "ind": "Alif Lam Mim",
+  "eng": "Alif Lam Meem"
+ },
+ "الٓمٓ": {
+  "ind": "Alif Lam Mim",
+  "eng": "Alif Lam Meem"
+ },
+ "2|2|1": {
+  "ind": "Kitab ini",
+  "eng": "That Book"
+ },
+ "ذَٰلِكَ": {
+  "ind": "Kitab ini",
+  "eng": "That Book"
+ },
+ "2|2|2": {
+  "ind": "Al-Kitab (Al-Qur'an)",
+  "eng": "the Book"
+ },
+ "ٱلْكِتَٰبُ": {
+  "ind": "Al-Kitab (Al-Qur'an)",
+  "eng": "the Book"
+ },
+ "2|2|3": {
+  "ind": "Tidak ada",
+  "eng": "No"
+ },
+ "لَا": {
+  "ind": "Tidak ada",
+  "eng": "No"
+ },
+ "2|2|4": {
+  "ind": "Keraguan",
+  "eng": "doubt"
+ },
+ "رَيْبَ": {
+  "ind": "Keraguan",
+  "eng": "doubt"
+ },
+ "2|2|5": {
+  "ind": "Di dalamnya",
+  "eng": "in it"
+ },
+ "فِيهِ": {
+  "ind": "Di dalamnya",
+  "eng": "in it"
+ },
+ "2|2|6": {
+  "ind": "Petunjuk",
+  "eng": "guidance"
+ },
+ "هُدًى": {
+  "ind": "Petunjuk",
+  "eng": "guidance"
+ },
+ "2|2|7": {
+  "ind": "Bagi orang-orang bertakwa",
+  "eng": "for the righteous"
+ },
+ "لِّلْمُتَّقِينَ": {
+  "ind": "Bagi orang-orang bertakwa",
+  "eng": "for the righteous"
+ },
+ "2|3|1": {
+  "ind": "(Yaitu) orang-orang yang",
+  "eng": "Who"
+ },
+ "2|3|2": {
+  "ind": "Beriman",
+  "eng": "believe"
+ },
+ "يُؤْمِنُونَ": {
+  "ind": "Beriman",
+  "eng": "believe"
+ },
+ "2|3|3": {
+  "ind": "Kepada yang gaib",
+  "eng": "in the unseen"
+ },
+ "بِٱلْغَيْبِ": {
+  "ind": "Kepada yang gaib",
+  "eng": "in the unseen"
+ },
+ "2|3|4": {
+  "ind": "Dan mereka mendirikan",
+  "eng": "and establish"
+ },
+ "وَيُقِيمُونَ": {
+  "ind": "Dan mereka mendirikan",
+  "eng": "and establish"
+ },
+ "2|3|5": {
+  "ind": "Shalat",
+  "eng": "prayer"
+ },
+ "ٱلصَّلَوٰةَ": {
+  "ind": "Shalat",
+  "eng": "prayer"
+ },
+ "2|3|6": {
+  "ind": "Dan dari apa yang",
+  "eng": "and out of what"
+ },
+ "وَمِمَّا": {
+  "ind": "Dan dari apa yang",
+  "eng": "and out of what"
+ },
+ "2|3|7": {
+  "ind": "Kami rezekikan kepada mereka",
+  "eng": "We have provided them"
+ },
+ "رَزَقْنَٰهُمْ": {
+  "ind": "Kami rezekikan kepada mereka",
+  "eng": "We have provided them"
+ },
+ "2|3|8": {
+  "ind": "Mereka menafkahkan",
+  "eng": "they spend"
+ },
+ "يُنفِقُونَ": {
+  "ind": "Mereka menafkahkan",
+  "eng": "they spend"
+ },
+ "2|4|1": {
+  "ind": "Dan orang-orang yang",
+  "eng": "And those who"
+ },
+ "وَٱلَّذِينَ": {
+  "ind": "Dan orang-orang yang",
+  "eng": "And those who"
+ },
+ "2|4|2": {
+  "ind": "Beriman",
+  "eng": "believe"
+ },
+ "2|4|3": {
+  "ind": "Kepada apa yang",
+  "eng": "in what"
+ },
+ "بِمَآ": {
+  "ind": "Kepada apa yang",
+  "eng": "in what"
+ },
+ "2|4|4": {
+  "ind": "Diturunkan",
+  "eng": "has been revealed"
+ },
+ "أُنزِلَ": {
+  "ind": "Diturunkan",
+  "eng": "has been revealed"
+ },
+ "2|4|5": {
+  "ind": "Kepadamu",
+  "eng": "to you"
+ },
+ "إِلَيْكَ": {
+  "ind": "Kepadamu",
+  "eng": "to you"
+ },
+ "2|4|6": {
+  "ind": "Dan apa yang",
+  "eng": "and what"
+ },
+ "وَمَآ": {
+  "ind": "Dan apa yang",
+  "eng": "and what"
+ },
+ "2|4|7": {
+  "ind": "Diturunkan",
+  "eng": "was revealed"
+ },
+ "2|4|8": {
+  "ind": "Dari",
+  "eng": "from"
+ },
+ "مِن": {
+  "ind": "Dari",
+  "eng": "from"
+ },
+ "2|4|9": {
+  "ind": "Sebelummu",
+  "eng": "before you"
+ },
+ "قَبْلِكَ": {
+  "ind": "Sebelummu",
+  "eng": "before you"
+ },
+ "2|4|10": {
+  "ind": "Dan terhadap akhirat",
+  "eng": "and of the Hereafter"
+ },
+ "وَبِٱلْءَاخِرَةِ": {
+  "ind": "Dan terhadap akhirat",
+  "eng": "and of the Hereafter"
+ },
+ "2|4|11": {
+  "ind": "Mereka",
+  "eng": "they"
+ },
+ "هُمْ": {
+  "ind": "Mereka",
+  "eng": "they"
+ },
+ "2|4|12": {
+  "ind": "Yakin",
+  "eng": "are certain"
+ },
+ "يُوقِنُونَ": {
+  "ind": "Yakin",
+  "eng": "are certain"
+ },
+ "2|5|1": {
+  "ind": "Mereka itulah",
+  "eng": "Those"
+ },
+ "أُو۟لَٰٓئِكَ": {
+  "ind": "Mereka itulah",
+  "eng": "Those"
+ },
+ "2|5|2": {
+  "ind": "Di atas",
+  "eng": "upon"
+ },
+ "عَلَىٰ": {
+  "ind": "Di atas",
+  "eng": "upon"
+ },
+ "2|5|3": {
+  "ind": "Petunjuk",
+  "eng": "guidance"
+ },
+ "2|5|4": {
+  "ind": "Dari",
+  "eng": "from"
+ },
+ "مِّن": {
+  "ind": "Dari",
+  "eng": "from"
+ },
+ "2|5|5": {
+  "ind": "Tuhan mereka",
+  "eng": "their Lord"
+ },
+ "رَّبِّهِمْ": {
+  "ind": "Tuhan mereka",
+  "eng": "their Lord"
+ },
+ "2|5|6": {
+  "ind": "Dan mereka itulah",
+  "eng": "and those"
+ },
+ "وَأُو۟لَٰٓئِكَ": {
+  "ind": "Dan mereka itulah",
+  "eng": "and those"
+ },
+ "2|5|7": {
+  "ind": "Orang-orang yang",
+  "eng": "they"
+ },
+ "هُمُ": {
+  "ind": "Orang-orang yang",
+  "eng": "they"
+ },
+ "2|5|8": {
+  "ind": "Beruntung",
+  "eng": "the successful"
+ },
+ "ٱلْمُفْلِحُونَ": {
+  "ind": "Beruntung",
+  "eng": "the successful"
+ }
+}

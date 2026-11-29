@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rumah Lam — Peta Kata</title>
+  <link rel="preload" href="fonts/NotoNaskhArabic-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="mode-murid">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">ل</div>
+      <div>
+        <h1>Rumah Lam <span>Peta Kata</span></h1>
+        <p>Lisanun Arabiyun Mubin · nahwu sulit jadi warna, bentuk, dan cerita</p>
+      </div>
+    </div>
+    <div class="brand-note">Prototipe · Spec v2.4</div>
+  </header>
+
+  <section class="toolbar" aria-label="Kontrol">
+    <label>Surah
+      <select id="surahSelect"></select>
+    </label>
+    <label>Ayat
+      <select id="ayatSelect"></select>
+    </label>
+    <div class="segmented" role="group" aria-label="Mode tampilan">
+      <button type="button" data-mode="murid" class="active">Murid</button>
+      <button type="button" data-mode="guru">Guru</button>
+    </div>
+    <div class="lang-control">
+      <span>Bahasa</span>
+      <div class="segmented lang-toggle" id="langToggle" role="group" aria-label="Tampilkan bahasa"></div>
+    </div>
+    <button type="button" id="printBtn" class="ghost">Cetak kartu</button>
+    <button type="button" id="checkBtn" class="ghost">Periksa JSON</button>
+    <span id="checkBadge" class="badge">—</span>
+    <a class="ref-nav" href="beranda.html">Beranda terintegrasi →</a>
+    <a class="ref-nav" href="referensi.html">Indeks referensi →</a>
+  </section>
+
+  <main>
+    <section class="canvas-wrap">
+      <div class="canvas-head">
+        <div>
+          <strong id="canvasTitle">Al-Fatihah</strong>
+          <span id="canvasHint">Klik sebuah kartu untuk melihat siapa yang mengubah siapa.</span>
+        </div>
+        <div class="legend-mini">
+          <span><i class="dot dot-kuning"></i> dekat / jar</span>
+          <span><i class="dot dot-hijau"></i> objek / nashab</span>
+          <span><i class="dot dot-merah"></i> jazm / perintah</span>
+        </div>
+      </div>
+      <div id="canvas" class="canvas"></div>
+    </section>
+
+    <aside class="side">
+      <section class="panel" id="legendPanel">
+        <h2>Cara baca kartu</h2>
+        <div class="legend-group">
+          <h3>Bentuk <em>= apa katanya</em></h3>
+          <div class="legend-row"><i class="swatch shape-kotak"></i><span><b>Kotak</b> isim biasa & semua kata kerja</span></div>
+          <div class="legend-row"><i class="swatch shape-oval"></i><span><b>Oval</b> kata ganti, isyarah, huruf mandiri</span></div>
+          <div class="legend-row"><i class="swatch shape-daun"></i><span><b>Daun</b> Allah & kata yang tak bisa ditanwin</span></div>
+          <div class="legend-row"><i class="swatch shape-lingkaran"></i><span><b>Lingkaran</b> nomor ayat</span></div>
+        </div>
+        <div class="legend-group">
+          <h3>Latar <em>= jenis katanya</em></h3>
+          <div class="legend-row"><i class="swatch bg-coklat"></i><span><b>Coklat</b> benda / nama</span></div>
+          <div class="legend-row"><i class="swatch bg-ungu"></i><span><b>Ungu</b> kata kerja sedang / perintah</span></div>
+          <div class="legend-row"><i class="swatch bg-abu"></i><span><b>Abu</b> kata kerja lampau</span></div>
+          <div class="legend-row"><i class="swatch bg-putih"></i><span><b>Putih</b> tanpa pengaruh</span></div>
+        </div>
+        <div class="legend-group">
+          <h3>Huruf <em>= aku dipengaruhi</em></h3>
+          <div class="legend-row"><i class="swatch font-hitam">A</i><span><b>Hitam</b> tidak diubah</span></div>
+          <div class="legend-row"><i class="swatch font-hijau">A</i><span><b>Hijau</b> jadi objek</span></div>
+          <div class="legend-row"><i class="swatch font-kuning">A</i><span><b>Kuning</b> diikuti kata depan / menjadi milik</span></div>
+          <div class="legend-row"><i class="swatch font-merah">A</i><span><b>Merah</b> dipotong / perintah</span></div>
+        </div>
+        <div class="legend-group">
+          <h3>Titik kecil <em>= aku memengaruhi</em></h3>
+          <div class="legend-row"><i class="dot dot-kuning"></i><span><b>Kuning, kiri bawah</b> menempel pada kata setelahnya</span></div>
+          <div class="legend-row"><i class="dot dot-hijau"></i><span><b>Hijau, kanan atas</b> mengubah kata menjadi objek</span></div>
+          <div class="legend-row"><i class="dot dot-merah"></i><span><b>Merah, kanan atas</b> memotong kata kerja</span></div>
+        </div>
+        <div class="legend-group">
+          <h3>Kepingan <em>= bagian yang menyambung</em></h3>
+          <div class="legend-row"><i class="swatch pill-kuning"></i><span><b>Kuning</b> huruf depan yang menjarkan</span></div>
+          <div class="legend-row"><i class="swatch pill-putih"></i><span><b>Putih</b> awalan biasa (و, ف, ال)</span></div>
+          <div class="legend-row"><i class="swatch pill-coklat"></i><span><b>Coklat bertepi putih</b> akhiran & kata ganti</span></div>
+        </div>
+      </section>
+
+      <section class="panel detail" id="detailPanel">
+        <div class="empty">Pilih satu kartu di kanvas untuk melihat ceritanya.</div>
+      </section>
+    </aside>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="lang.js"></script>
+  <script src="arabic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

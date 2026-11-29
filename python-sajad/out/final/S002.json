@@ -1,0 +1,1118 @@
+{
+ "skema": "rumah-lam-alur-2",
+ "stickers": [
+  {
+   "id": "S002A001_NO",
+   "jenis": "nomor-ayat",
+   "surah": 2,
+   "ayat": 1,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "١",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S002A001W001P00030",
+   "surah": 2,
+   "ayat": 1,
+   "kata": 1,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "الٓمٓ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Alif Lam Mim",
+   "eng": "Alif Lam Meem",
+   "circles": [],
+   "irab": "huruf muqaththa'ah: mabni",
+   "catatan": "jumlah kata beda dengan Tanzil: cek teks",
+   "amil": null,
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A002_NO",
+   "jenis": "nomor-ayat",
+   "surah": 2,
+   "ayat": 2,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٢",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S002A002W001P00031",
+   "surah": 2,
+   "ayat": 2,
+   "kata": 1,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "ذَٰلِكَ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Kitab ini",
+   "eng": "That Book",
+   "circles": [],
+   "irab": "mabni: isyarah",
+   "catatan": "i'rab mabni: cek mahall; isyarah tanpa tag kasus: warna bergantung mahall",
+   "amil": null,
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A002W002P00032",
+   "surah": 2,
+   "ayat": 2,
+   "kata": 2,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱلْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍كِتَٰبُ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Al-Kitab (Al-Qur'an)",
+   "eng": "the Book",
+   "circles": [],
+   "irab": "marfu': isim",
+   "catatan": "pengikut: cek amil yang diikuti",
+   "amil": "S002A002W001P00031",
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A002W004P00034",
+   "surah": 2,
+   "ayat": 2,
+   "kata": 4,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "لَا",
+     "type": "pill",
+     "fill": "hijau"
+    },
+    {
+     "text": "رَيْبَ",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "tidak ada keraguan",
+   "eng": "no doubt",
+   "circles": [
+    "hijau"
+   ],
+   "circle": "hijau",
+   "irab": "manshub: isim",
+   "catatan": "awalan gabung لَا: cek terjemah keseluruhan frase; terjemah lama لَا: Tidak ada / No; cek terjemah keseluruhan frase",
+   "amil": "S002A002W004P00034",
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     "لَا"
+    ]
+   }
+  },
+  {
+   "id": "S002A002W006P00036",
+   "surah": 2,
+   "ayat": 2,
+   "kata": 6,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "فِي‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍هِ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    },
+    {
+     "text": "هُدًى",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "petunjuk di dalamnya",
+   "eng": "guidance in it",
+   "circles": [],
+   "irab": "marfu': isim",
+   "catatan": "awalan gabung فِيهِ: cek terjemah keseluruhan frase; terjemah lama فِيهِ: Di dalamnya / in it; cek terjemah keseluruhan frase",
+   "amil": "S002A002W006P00036",
+   "_fitur": {
+    "tanpa_sambung": [
+     1
+    ],
+    "prefiks_gabung": [
+     "فِيهِ"
+    ]
+   }
+  },
+  {
+   "id": "S002A002W007P00037",
+   "surah": 2,
+   "ayat": 2,
+   "kata": 7,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "لِّ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍لْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍مُتَّقِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍ينَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Bagi orang-orang bertakwa",
+   "eng": "for the righteous",
+   "circles": [],
+   "irab": "majrur: isim",
+   "amil": "S002A002W007P00037",
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A003_NO",
+   "jenis": "nomor-ayat",
+   "surah": 2,
+   "ayat": 3,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٣",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S002A003W001P00038",
+   "surah": 2,
+   "ayat": 3,
+   "kata": 1,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "ٱل‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "ـَّذِينَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    }
+   ],
+   "ind": "(Yaitu) orang-orang yang",
+   "eng": "Who",
+   "circles": [],
+   "irab": "mabni: maushul",
+   "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+   "amil": null,
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A003W002P00039",
+   "surah": 2,
+   "ayat": 3,
+   "kata": 2,
+   "bg": "ungu",
+   "ar": [
+    {
+     "text": "يُ‍",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    },
+    {
+     "text": "‍ؤْمِنُ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍ونَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Beriman",
+   "eng": "believe",
+   "circles": [],
+   "irab": "marfu': fi'il mudhari'",
+   "amil": null,
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A003W003P00040",
+   "surah": 2,
+   "ayat": 3,
+   "kata": 3,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "بِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍ٱلْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍غَيْبِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Kepada yang gaib",
+   "eng": "in the unseen",
+   "circles": [],
+   "irab": "majrur: isim",
+   "amil": "S002A003W003P00040",
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A003W004P00041",
+   "surah": 2,
+   "ayat": 3,
+   "kata": 4,
+   "bg": "ungu",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "يُ‍",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    },
+    {
+     "text": "‍قِيمُ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍ونَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Dan mereka mendirikan",
+   "eng": "and establish",
+   "circles": [
+    "hijau"
+   ],
+   "circle": "hijau",
+   "irab": "marfu': fi'il mudhari'",
+   "catatan": "pengikut: cek amil yang diikuti",
+   "amil": "S002A003W003P00040",
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A003W005P00042",
+   "surah": 2,
+   "ayat": 3,
+   "kata": 5,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱل‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍صَّلَوٰةَ",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "Shalat",
+   "eng": "prayer",
+   "circles": [],
+   "irab": "manshub: isim",
+   "amil": "S002A003W004P00041",
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A003W006P00043",
+   "surah": 2,
+   "ayat": 3,
+   "kata": 6,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "مِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍مَّا",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Dan dari apa yang",
+   "eng": "and out of what",
+   "circles": [],
+   "irab": "mabni: maushul",
+   "catatan": "i'rab mabni: cek mahall; kata majemuk (2 stem) tidak diatur panduan; tanpa tag kasus: warna bergantung mahall",
+   "amil": "S002A003W006P00043",
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A003W007P00044",
+   "surah": 2,
+   "ayat": 3,
+   "kata": 7,
+   "bg": "abu",
+   "ar": [
+    {
+     "text": "رَزَقْ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍نَٰ‍",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    },
+    {
+     "text": "‍هُمْ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "Kami rezekikan kepada mereka",
+   "eng": "We have provided them",
+   "circles": [],
+   "irab": "fi'il madhi",
+   "amil": null,
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A003W008P00045",
+   "surah": 2,
+   "ayat": 3,
+   "kata": 8,
+   "bg": "ungu",
+   "ar": [
+    {
+     "text": "يُ‍",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    },
+    {
+     "text": "‍نفِقُ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍ونَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Mereka menafkahkan",
+   "eng": "they spend",
+   "circles": [],
+   "irab": "marfu': fi'il mudhari'",
+   "amil": "maknawi:fa'il",
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A004_NO",
+   "jenis": "nomor-ayat",
+   "surah": 2,
+   "ayat": 4,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٤",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S002A004W001P00046",
+   "surah": 2,
+   "ayat": 4,
+   "kata": 1,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "ٱل‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "ـَّذِينَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Dan orang-orang yang",
+   "eng": "And those who",
+   "circles": [],
+   "irab": "mabni: maushul",
+   "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+   "amil": null,
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A004W002P00047",
+   "surah": 2,
+   "ayat": 4,
+   "kata": 2,
+   "bg": "ungu",
+   "ar": [
+    {
+     "text": "يُ‍",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    },
+    {
+     "text": "‍ؤْمِنُ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍ونَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Beriman",
+   "eng": "believe",
+   "circles": [],
+   "irab": "marfu': fi'il mudhari'",
+   "amil": null,
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A004W003P00048",
+   "surah": 2,
+   "ayat": 4,
+   "kata": 3,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "بِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍مَآ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Kepada apa yang",
+   "eng": "in what",
+   "circles": [],
+   "irab": "mabni: maushul",
+   "catatan": "i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+   "amil": "S002A004W003P00048",
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A004W004P00049",
+   "surah": 2,
+   "ayat": 4,
+   "kata": 4,
+   "bg": "abu",
+   "ar": [
+    {
+     "text": "أُنزِلَ",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "إِلَيْ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍كَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "diturunkan kepadamu",
+   "eng": "revealed to you",
+   "circles": [],
+   "irab": "fi'il madhi",
+   "catatan": "frasa gabung إِلَيْكَ: cek terjemah keseluruhan frase; terjemah lama إِلَيْكَ: Kepadamu / to you; cek terjemah keseluruhan frase",
+   "amil": "S002A004W004P00049",
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "gabung_belakang": [
+     "إِلَيْكَ"
+    ],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A004W006P00051",
+   "surah": 2,
+   "ayat": 4,
+   "kata": 6,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "مَآ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Dan apa yang",
+   "eng": "and what",
+   "circles": [],
+   "irab": "mabni: maushul",
+   "catatan": "pengikut: cek amil yang diikuti; i'rab mabni: cek mahall; tanpa tag kasus: warna bergantung mahall",
+   "amil": "S002A004W004P00049",
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A004W007P00052",
+   "surah": 2,
+   "ayat": 4,
+   "kata": 7,
+   "bg": "abu",
+   "ar": [
+    {
+     "text": "أُنزِلَ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Diturunkan",
+   "eng": "was revealed",
+   "circles": [],
+   "irab": "fi'il madhi",
+   "amil": null,
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A004W009P00054",
+   "surah": 2,
+   "ayat": 4,
+   "kata": 9,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "مِن",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "قَبْلِ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍كَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Sebelummu",
+   "eng": "before you",
+   "circles": [
+    "kuning"
+   ],
+   "circle": "kuning",
+   "irab": "majrur: isim",
+   "catatan": "awalan gabung مِن: cek terjemah keseluruhan frase; terjemah lama مِن: Dari / from; cek terjemah keseluruhan frase",
+   "amil": "S002A004W009P00054",
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     "مِن"
+    ]
+   }
+  },
+  {
+   "id": "S002A004W010P00055",
+   "surah": 2,
+   "ayat": 4,
+   "kata": 10,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "بِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍ٱلْ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "ءَاخِرَةِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Dan terhadap akhirat",
+   "eng": "and of the Hereafter",
+   "circles": [],
+   "irab": "majrur: isim",
+   "catatan": "tanda/harakat beda dengan Tanzil: cek naskah",
+   "amil": "S002A004W010P00055",
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A004W011P00056",
+   "surah": 2,
+   "ayat": 4,
+   "kata": 11,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "هُمْ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Mereka",
+   "eng": "they",
+   "circles": [],
+   "irab": "mabni: dhamir",
+   "catatan": "i'rab mabni: cek mahall",
+   "amil": null,
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A004W012P00057",
+   "surah": 2,
+   "ayat": 4,
+   "kata": 12,
+   "bg": "ungu",
+   "ar": [
+    {
+     "text": "يُ‍",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    },
+    {
+     "text": "‍وقِنُ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍ونَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Yakin",
+   "eng": "are certain",
+   "circles": [],
+   "irab": "marfu': fi'il mudhari'",
+   "amil": null,
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A005_NO",
+   "jenis": "nomor-ayat",
+   "surah": 2,
+   "ayat": 5,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٥",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S002A005W001P00058",
+   "surah": 2,
+   "ayat": 5,
+   "kata": 1,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "أُو۟لَٰٓئِكَ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Mereka itulah",
+   "eng": "Those",
+   "circles": [],
+   "irab": "mabni: isyarah",
+   "catatan": "i'rab mabni: cek mahall; isyarah tanpa tag kasus: warna bergantung mahall",
+   "amil": null,
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A005W003P00060",
+   "surah": 2,
+   "ayat": 5,
+   "kata": 3,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "عَلَىٰ",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "هُدًى",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "atas petunjuk",
+   "eng": "upon guidance",
+   "circles": [
+    "kuning"
+   ],
+   "circle": "kuning",
+   "irab": "majrur: isim",
+   "catatan": "awalan gabung عَلَىٰ: cek terjemah keseluruhan frase; terjemah lama عَلَىٰ: Di atas / upon; cek terjemah keseluruhan frase",
+   "amil": "S002A005W003P00060",
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     "عَلَىٰ"
+    ]
+   }
+  },
+  {
+   "id": "S002A005W005P00062",
+   "surah": 2,
+   "ayat": 5,
+   "kata": 5,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "مِّن",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "رَّبِّ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍هِمْ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dari Tuhan mereka",
+   "eng": "from their Lord",
+   "circles": [
+    "kuning"
+   ],
+   "circle": "kuning",
+   "irab": "majrur: isim",
+   "catatan": "awalan gabung مِّن: cek terjemah keseluruhan frase; terjemah lama مِّن: Dari / from; cek terjemah keseluruhan frase",
+   "amil": "S002A005W005P00062",
+   "_fitur": {
+    "tanpa_sambung": [
+     0
+    ],
+    "prefiks_gabung": [
+     "مِّن"
+    ]
+   }
+  },
+  {
+   "id": "S002A005W006P00063",
+   "surah": 2,
+   "ayat": 5,
+   "kata": 6,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "أُو۟لَٰٓئِكَ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Dan mereka itulah",
+   "eng": "and those",
+   "circles": [],
+   "irab": "mabni: isyarah",
+   "catatan": "pengikut: cek amil yang diikuti; i'rab mabni: cek mahall; isyarah tanpa tag kasus: warna bergantung mahall",
+   "amil": "S002A005W005P00062",
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A005W007P00064",
+   "surah": 2,
+   "ayat": 5,
+   "kata": 7,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "هُمُ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Orang-orang yang",
+   "eng": "they",
+   "circles": [],
+   "irab": "mabni: dhamir",
+   "catatan": "i'rab mabni: cek mahall",
+   "amil": null,
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  },
+  {
+   "id": "S002A005W008P00065",
+   "surah": 2,
+   "ayat": 5,
+   "kata": 8,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱلْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍مُفْلِحُ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍ونَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    }
+   ],
+   "ind": "Beruntung",
+   "eng": "the successful",
+   "circles": [],
+   "irab": "marfu': isim",
+   "catatan": "pengikut: cek amil yang diikuti",
+   "amil": "S002A005W007P00064",
+   "_fitur": {
+    "tanpa_sambung": [],
+    "prefiks_gabung": []
+   }
+  }
+ ],
+ "settings": {
+  "version": "Revisi 4",
+  "surah": 2,
+  "nama_surah": "Al-Baqarah",
+  "ayat_range": "1-5"
+ }
+}

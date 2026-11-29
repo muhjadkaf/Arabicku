@@ -1,0 +1,328 @@
+<!doctype html>
+<html>
+<head>
+  <script>
+    try {
+      window.localStorage.getItem('x')
+    } catch (e) {
+      const store = new Map()
+      const shim = {
+        getItem: (k) => (store.has(k) ? store.get(k) : null),
+        setItem: (k, v) => {
+          store.set(k, String(v))
+        },
+        removeItem: (k) => {
+          store.delete(k)
+        },
+        clear: () => {
+          store.clear()
+        },
+        key: (i) => Array.from(store.keys())[i] ?? null,
+        get length() {
+          return store.size
+        },
+      }
+      Object.defineProperty(window, 'localStorage', { value: shim, configurable: true })
+    }
+  </script>
+  <style>
+    /* Panel shrink-wraps its content; code.ts resizes the iframe height from
+       the 'resize' messages posted below. Width is fixed by code.ts. */
+    html, body { margin: 0; padding: 0; height: auto; min-height: 0; }
+    #plugin-root { height: auto; }
+    body { display: block; }
+    body > #plugin-root > fig-footer {
+      background-color: var(--figma-color-bg);
+      border-radius: 0 0 var(--radius-large) var(--radius-large);
+    }
+    fig-footer label { white-space: normal; }
+    fig-footer > fig-button { margin-top: var(--spacer-2, 4px); }
+    dialog.fig-fill-picker-dialog {
+      width: 300px;
+      max-width: 300px;
+      min-width: 300px;
+      max-height: none;
+      height: max-content;
+    }
+  </style>
+</head>
+<body>
+  <div id="plugin-root">
+    <fig-content>
+      <fig-group name="Isi stiker">
+        <fig-field direction="vertical">
+          <label>Teks Arab | Indonesia | Inggris</label>
+          <fig-input-text id="entries" value="كِتَابٌ | Buku | Book
+قَلَمٌ | Pena | Pen
+عِلْمٌ | Ilmu | Knowledge" multiline></fig-input-text>
+        </fig-field>
+        <fig-content padding>Tempel ayat atau teks Arab persis dari sumber tepercaya. Satu baris = satu stiker; arti boleh dikosongkan. Pisahkan dengan tanda |. Mode per kata hanya memakai teks Arab, bukan terjemahannya. Tidak menerjemahkan otomatis.</fig-content>
+        <fig-field>
+          <label>Pembagian stiker</label>
+          <fig-options id="splitMode" options="Per baris, Per kata" value="Per baris"></fig-options>
+        </fig-field>
+        <fig-field>
+          <label>Nama lembar</label>
+          <fig-input-text id="sheetName" value="Stiker Arab"></fig-input-text>
+        </fig-field>
+      </fig-group>
+      <fig-group name="Impor JSON" collapsible>
+        <fig-field direction="vertical">
+          <label>Berkas JSON Rumah Lam</label>
+          <fig-input-file id="jsonFile" accept=".json,application/json"></fig-input-file>
+        </fig-field>
+        <fig-content padding>Pilih berkas out/final/Sxxx.json dengan skema rumah-lam-alur-2. Token Arab, warna, bentuk, lingkaran, ind, eng, dan irab diambil dari berkas; tidak ada terjemahan atau teks yang dikarang otomatis.</fig-content>
+      </fig-group>
+      <fig-group name="Tampilan">
+        <fig-field>
+          <label>Bentuk</label>
+          <fig-options id="shape" options="Kotak, Lingkaran, Kapsul" value="Kotak"></fig-options>
+        </fig-field>
+        <fig-field>
+          <label>Tema</label>
+          <fig-options id="palette" options="Emas kamus, Ungu muda, Abu-abu, Putih, Warna sendiri" value="Emas kamus"></fig-options>
+        </fig-field>
+        <fig-field>
+          <label>Warna latar sendiri</label>
+          <fig-input-color id="background" value="#B57810FF" alpha="true" picker="figma-native"></fig-input-color>
+        </fig-field>
+        <fig-field>
+          <label>Warna Arab sendiri</label>
+          <fig-input-color id="foreground" value="#FFF000FF" alpha="true" picker="figma-native"></fig-input-color>
+        </fig-field>
+      </fig-group>
+      <fig-group name="Tipografi">
+        <fig-field>
+          <label>Font Arab</label>
+          <fig-input-text id="fontFamily" value="Inter"></fig-input-text>
+        </fig-field>
+        <fig-field>
+          <label>Ukuran Arab</label>
+          <fig-slider id="arabicSize" type="range" min="16" max="120" value="27" text></fig-slider>
+        </fig-field>
+        <fig-field>
+          <label>Ukuran arti</label>
+          <fig-slider id="meaningSize" type="range" min="8" max="32" value="10" text></fig-slider>
+        </fig-field>
+      </fig-group>
+      <fig-group name="Penanda" collapsible>
+        <fig-field>
+          <label>Bagian Arab yang ditandai (opsional)</label>
+          <fig-input-text id="highlight" value=""></fig-input-text>
+        </fig-field>
+        <fig-field>
+          <label>Warna penanda</label>
+          <fig-input-color id="highlightColor" value="#1AFF33FF" alpha="true" picker="figma-native"></fig-input-color>
+        </fig-field>
+      </fig-group>
+      <fig-group name="Susunan" collapsible>
+        <fig-field>
+          <label>Padding</label>
+          <fig-slider id="padding" type="range" min="4" max="60" value="12" text></fig-slider>
+        </fig-field>
+        <fig-field>
+          <label>Spacing</label>
+          <fig-slider id="gap" type="range" min="0" max="100" value="10" text></fig-slider>
+        </fig-field>
+        <fig-field>
+          <label>Lebar lembar</label>
+          <fig-slider id="rowWidth" type="range" min="250" max="3000" value="900" text></fig-slider>
+        </fig-field>
+      </fig-group>
+    </fig-content>
+    <fig-footer sticky>
+      <label id="status-build"></label>
+      <label id="status-import"></label>
+      <fig-button id="action-build" type="submit" disabled>Buat stiker</fig-button>
+      <fig-button id="action-import" type="submit" disabled>Buat dari JSON</fig-button>
+    </fig-footer>
+  </div>
+  <script>
+    // Report the shrink-wrapped panel height back to code.ts so it can resize
+    // the iframe. A ResizeObserver covers content/control changes; a
+    // MutationObserver catches the fill picker dialog opening/closing.
+    let lastReportedHeight = 0
+    let resizeRaf = 0
+
+    function measurePanelHeight() {
+      const root = document.getElementById('plugin-root')
+      if (!root) return 0
+      let h = Math.ceil(root.getBoundingClientRect().height)
+      const openDialog = document.querySelector('dialog.fig-fill-picker-dialog[open]')
+      if (openDialog) h = Math.max(h, Math.ceil(openDialog.getBoundingClientRect().bottom))
+      return h
+    }
+
+    function reportHeight() {
+      const h = measurePanelHeight()
+      if (h && h !== lastReportedHeight) {
+        lastReportedHeight = h
+        parent.postMessage({ pluginMessage: { type: 'resize', height: h } }, '*')
+      }
+    }
+
+    const pluginRoot = document.getElementById('plugin-root')
+    if (pluginRoot && typeof ResizeObserver !== 'undefined') {
+      new ResizeObserver(() => {
+        if (resizeRaf) cancelAnimationFrame(resizeRaf)
+        resizeRaf = requestAnimationFrame(reportHeight)
+      }).observe(pluginRoot)
+    }
+
+    new MutationObserver(() => {
+      if (resizeRaf) cancelAnimationFrame(resizeRaf)
+      resizeRaf = requestAnimationFrame(reportHeight)
+    }).observe(document.body, {
+      childList: true,
+      attributes: true,
+      attributeFilter: ['open'],
+      subtree: true,
+    })
+
+    function colorValue(id) {
+      const value = document.getElementById(id).value
+      const hex = String(value || '#000000FF').replace('#', '')
+      const read = (start, fallback) => {
+        const slice = hex.slice(start, start + 2)
+        const parsed = Number.parseInt(slice, 16)
+        return Number.isFinite(parsed) ? parsed / 255 : fallback
+      }
+      return { r: read(0, 0), g: read(2, 0), b: read(4, 0), a: hex.length >= 8 ? read(6, 1) : 1 }
+    }
+
+    function colorToHex(value) {
+      const color = typeof value === 'object' && value !== null ? value : {}
+      const channel = (component, fallback) => {
+        const numeric = Number(component)
+        return Math.round(Math.max(0, Math.min(1, Number.isFinite(numeric) ? numeric : fallback)) * 255)
+          .toString(16)
+          .padStart(2, '0')
+          .toUpperCase()
+      }
+      return '#' + channel(color.r, 0) + channel(color.g, 0) + channel(color.b, 0) + channel(color.a, 1)
+    }
+
+    function hasParam(values, name) {
+      return Object.prototype.hasOwnProperty.call(values, name)
+    }
+
+    function setControlValue(id, value) {
+      const input = document.getElementById(id)
+      if (!input) return
+      const next = String(value)
+      input.value = next
+      input.setAttribute('value', next)
+    }
+
+    function setPanelParams(values) {
+      if (typeof values !== 'object' || values === null) return
+      if (hasParam(values, "entries")) setControlValue("entries", values.entries)
+      if (hasParam(values, "splitMode")) setControlValue("splitMode", values.splitMode)
+      if (hasParam(values, "sheetName")) setControlValue("sheetName", values.sheetName)
+      if (hasParam(values, "shape")) setControlValue("shape", values.shape)
+      if (hasParam(values, "palette")) setControlValue("palette", values.palette)
+      if (hasParam(values, "background")) setControlValue("background", colorToHex(values.background))
+      if (hasParam(values, "foreground")) setControlValue("foreground", colorToHex(values.foreground))
+      if (hasParam(values, "fontFamily")) setControlValue("fontFamily", values.fontFamily)
+      if (hasParam(values, "arabicSize")) setControlValue("arabicSize", values.arabicSize)
+      if (hasParam(values, "meaningSize")) setControlValue("meaningSize", values.meaningSize)
+      if (hasParam(values, "highlight")) setControlValue("highlight", values.highlight)
+      if (hasParam(values, "highlightColor")) setControlValue("highlightColor", colorToHex(values.highlightColor))
+      if (hasParam(values, "padding")) setControlValue("padding", values.padding)
+      if (hasParam(values, "gap")) setControlValue("gap", values.gap)
+      if (hasParam(values, "rowWidth")) setControlValue("rowWidth", values.rowWidth)
+    }
+
+    function currentParams() {
+      return {
+        entries: String(document.getElementById('entries').value),
+        splitMode: String(document.getElementById('splitMode').value),
+        sheetName: String(document.getElementById('sheetName').value),
+        shape: String(document.getElementById('shape').value),
+        palette: String(document.getElementById('palette').value),
+        background: colorValue('background'),
+        foreground: colorValue('foreground'),
+        fontFamily: String(document.getElementById('fontFamily').value),
+        arabicSize: Number(document.getElementById('arabicSize').value),
+        meaningSize: Number(document.getElementById('meaningSize').value),
+        highlight: String(document.getElementById('highlight').value),
+        highlightColor: colorValue('highlightColor'),
+        padding: Number(document.getElementById('padding').value),
+        gap: Number(document.getElementById('gap').value),
+        rowWidth: Number(document.getElementById('rowWidth').value),
+      }
+    }
+
+    function post(message) {
+      parent.postMessage({ pluginMessage: message }, '*')
+    }
+
+    document.getElementById('action-build').addEventListener('click', () => {
+      post({ type: 'action', id: "build", params: currentParams() })
+    })
+    document.getElementById('action-import').addEventListener('click', () => {
+      post({ type: 'action', id: "import", params: currentParams() })
+    })
+
+    // Read the selected out/final/Sxxx.json in the UI (only the UI can use
+    // browser file APIs), then hand the text to code.ts for validation.
+    const jsonFile = document.getElementById('jsonFile')
+    let lastJsonKey = ''
+    async function handleJsonFile() {
+      const files = jsonFile.files || []
+      const file = files[0]
+      if (!file) return
+      const key = file.name + ':' + file.size + ':' + file.lastModified
+      if (key === lastJsonKey) return
+      lastJsonKey = key
+      try {
+        let text
+        if (typeof file.text === 'function') {
+          text = await file.text()
+        } else {
+          text = await new Promise((resolve, reject) => {
+            const reader = new FileReader()
+            reader.onload = () => resolve(String(reader.result || ''))
+            reader.onerror = () => reject(reader.error)
+            reader.readAsText(file)
+          })
+        }
+        post({ type: 'json-file', name: file.name, text: text })
+      } catch (error) {
+        const status = document.getElementById('status-import')
+        if (status) status.textContent = 'Gagal membaca berkas: ' + (error && error.message ? error.message : String(error))
+      }
+    }
+    jsonFile.addEventListener('change', handleJsonFile)
+    jsonFile.addEventListener('input', handleJsonFile)
+
+    window.addEventListener('message', (event) => {
+      const msg = event.data && event.data.pluginMessage
+      if (!msg) return
+      if (msg.type === 'params-change') {
+        setPanelParams(msg.params)
+        return
+      }
+      // code.ts pushes per-action enabled state, button label, and status here.
+      if (msg.type === 'action-state' && msg.actions) {
+        const rows = [
+          { id: 'build', statusId: 'status-build' },
+          { id: 'import', statusId: 'status-import' },
+        ]
+        for (const row of rows) {
+          const a = msg.actions[row.id]
+          const button = document.getElementById('action-' + row.id)
+          if (a && button) {
+            if (a.enabled === false) button.setAttribute('disabled', '')
+            else button.removeAttribute('disabled')
+            if (typeof a.label === 'string') button.textContent = a.label
+          }
+          const status = document.getElementById(row.statusId)
+          if (a && status && typeof a.status === 'string') status.textContent = a.status
+        }
+      }
+    })
+  </script>
+  <!-- Values are restored by code.ts before figma.showUI paints. -->
+</body>
+</html>

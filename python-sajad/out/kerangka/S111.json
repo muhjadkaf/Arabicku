@@ -1,0 +1,1241 @@
+{
+ "skema": "rumah-lam-alur-2",
+ "stickers": [
+  {
+   "id": "S111A001_NO",
+   "jenis": "nomor-ayat",
+   "surah": 111,
+   "ayat": 1,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "١",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S111A001W001P77349",
+   "surah": 111,
+   "ayat": 1,
+   "kata": 1,
+   "bg": "abu",
+   "ar": [
+    {
+     "text": "تَبَّتْ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "تَبَّتْ",
+    "grup": "fiil madhi",
+    "pos": "V",
+    "lemma": "تَبَّ",
+    "akar": "تبب",
+    "status": "madhi",
+    "tag": [
+     "PERF",
+     "VF:1",
+     "3FS"
+    ],
+    "segmen": [
+     {
+      "teks": "تَبَّتْ",
+      "pos": "V",
+      "tag": [
+       "PERF",
+       "VF:1",
+       "3FS"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A001W002P77350",
+   "surah": 111,
+   "ayat": 1,
+   "kata": 2,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "يَدَآ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "يَدَآ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "يَد",
+    "akar": "يدي",
+    "status": "marfu",
+    "tag": [
+     "FD",
+     "NOM"
+    ],
+    "segmen": [
+     {
+      "teks": "يَدَآ",
+      "pos": "N",
+      "tag": [
+       "FD",
+       "NOM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A001W003P77351",
+   "surah": 111,
+   "ayat": 1,
+   "kata": 3,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "أَبِى",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "أَبِى",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "أَب",
+    "akar": "أبو",
+    "status": "majrur",
+    "tag": [
+     "MS",
+     "GEN"
+    ],
+    "segmen": [
+     {
+      "teks": "أَبِى",
+      "pos": "N",
+      "tag": [
+       "MS",
+       "GEN"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A001W004P77352",
+   "surah": 111,
+   "ayat": 1,
+   "kata": 4,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "لَهَبٍ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "لَهَبٍ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "لَهَب",
+    "akar": "لهب",
+    "status": "majrur",
+    "tag": [
+     "M",
+     "INDEF",
+     "GEN"
+    ],
+    "segmen": [
+     {
+      "teks": "لَهَبٍ",
+      "pos": "N",
+      "tag": [
+       "M",
+       "INDEF",
+       "GEN"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A001W005P77353",
+   "surah": 111,
+   "ayat": 1,
+   "kata": 5,
+   "bg": "abu",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "تَبَّ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "وَتَبَّ",
+    "grup": "fiil madhi",
+    "pos": "V",
+    "lemma": "تَبَّ",
+    "akar": "تبب",
+    "status": "madhi",
+    "tag": [
+     "PERF",
+     "VF:1",
+     "3MS"
+    ],
+    "segmen": [
+     {
+      "teks": "وَ",
+      "pos": "P",
+      "tag": [
+       "CONJ",
+       "PREF"
+      ]
+     },
+     {
+      "teks": "تَبَّ",
+      "pos": "V",
+      "tag": [
+       "PERF",
+       "VF:1",
+       "3MS"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A002_NO",
+   "jenis": "nomor-ayat",
+   "surah": 111,
+   "ayat": 2,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٢",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S111A002W001P77354",
+   "surah": 111,
+   "ayat": 2,
+   "kata": 1,
+   "bg": "abu",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "مَآ",
+     "type": "pill",
+     "fill": "putih"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "مَآ",
+    "grup": "huruf",
+    "pos": "P",
+    "lemma": "ما",
+    "akar": null,
+    "status": "mabni",
+    "tag": [
+     "NEG"
+    ],
+    "segmen": [
+     {
+      "teks": "مَآ",
+      "pos": "P",
+      "tag": [
+       "NEG"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A002W002P77355",
+   "surah": 111,
+   "ayat": 2,
+   "kata": 2,
+   "bg": "abu",
+   "ar": [
+    {
+     "text": "أَغْنَىٰ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "أَغْنَىٰ",
+    "grup": "fiil madhi",
+    "pos": "V",
+    "lemma": "أَغْنَى",
+    "akar": "غني",
+    "status": "madhi",
+    "tag": [
+     "PERF",
+     "VF:1",
+     "3MS"
+    ],
+    "segmen": [
+     {
+      "teks": "أَغْنَىٰ",
+      "pos": "V",
+      "tag": [
+       "PERF",
+       "VF:1",
+       "3MS"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A002W003P77356",
+   "surah": 111,
+   "ayat": 2,
+   "kata": 3,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "عَنْ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍هُ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "عَنْهُ",
+    "grup": "huruf",
+    "pos": "P",
+    "lemma": "عَن",
+    "akar": null,
+    "status": "mabni",
+    "tag": [
+     "P"
+    ],
+    "segmen": [
+     {
+      "teks": "عَنْ",
+      "pos": "P",
+      "tag": [
+       "P"
+      ]
+     },
+     {
+      "teks": "هُ",
+      "pos": "N",
+      "tag": [
+       "PRON",
+       "SUFF",
+       "3MS"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A002W004P77357",
+   "surah": 111,
+   "ayat": 2,
+   "kata": 4,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "مَالُ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍هُۥ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "مَالُهُۥ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "مال",
+    "akar": "مول",
+    "status": "marfu",
+    "tag": [
+     "M",
+     "NOM"
+    ],
+    "segmen": [
+     {
+      "teks": "مَالُ",
+      "pos": "N",
+      "tag": [
+       "M",
+       "NOM"
+      ]
+     },
+     {
+      "teks": "هُۥ",
+      "pos": "N",
+      "tag": [
+       "PRON",
+       "SUFF",
+       "3MS"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A002W005P77358",
+   "surah": 111,
+   "ayat": 2,
+   "kata": 5,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "مَا",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle",
+    "warna"
+   ],
+   "_fitur": {
+    "teks": "وَمَا",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "ما",
+    "akar": null,
+    "status": "mabni",
+    "tag": [
+     "REL"
+    ],
+    "segmen": [
+     {
+      "teks": "وَ",
+      "pos": "P",
+      "tag": [
+       "CONJ",
+       "PREF"
+      ]
+     },
+     {
+      "teks": "مَا",
+      "pos": "N",
+      "tag": [
+       "REL"
+      ]
+     }
+    ]
+   },
+   "_ragu": [
+    {
+     "jenis": "mahall",
+     "alasan": "tanpa tag kasus: warna bergantung mahall"
+    }
+   ]
+  },
+  {
+   "id": "S111A002W006P77359",
+   "surah": 111,
+   "ayat": 2,
+   "kata": 6,
+   "bg": "abu",
+   "ar": [
+    {
+     "text": "كَسَبَ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "كَسَبَ",
+    "grup": "fiil madhi",
+    "pos": "V",
+    "lemma": "كَسَبَ",
+    "akar": "كسب",
+    "status": "madhi",
+    "tag": [
+     "PERF",
+     "VF:1",
+     "3MS"
+    ],
+    "segmen": [
+     {
+      "teks": "كَسَبَ",
+      "pos": "V",
+      "tag": [
+       "PERF",
+       "VF:1",
+       "3MS"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A003_NO",
+   "jenis": "nomor-ayat",
+   "surah": 111,
+   "ayat": 3,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٣",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S111A003W001P77360",
+   "surah": 111,
+   "ayat": 3,
+   "kata": 1,
+   "bg": "ungu",
+   "ar": [
+    {
+     "text": "سَ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍يَصْلَىٰ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "سَيَصْلَىٰ",
+    "grup": "fiil mudhari",
+    "pos": "V",
+    "lemma": "يَصْلَى",
+    "akar": "صلي",
+    "status": "marfu",
+    "tag": [
+     "IMPF",
+     "VF:1",
+     "3MS",
+     "MOOD:IND"
+    ],
+    "segmen": [
+     {
+      "teks": "سَ",
+      "pos": "P",
+      "tag": [
+       "FUT",
+       "PREF"
+      ]
+     },
+     {
+      "teks": "يَصْلَىٰ",
+      "pos": "V",
+      "tag": [
+       "IMPF",
+       "VF:1",
+       "3MS",
+       "MOOD:IND"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A003W002P77361",
+   "surah": 111,
+   "ayat": 3,
+   "kata": 2,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "نَارًا",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "نَارًا",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "نار",
+    "akar": "نور",
+    "status": "manshub",
+    "tag": [
+     "F",
+     "INDEF",
+     "ACC"
+    ],
+    "segmen": [
+     {
+      "teks": "نَارًا",
+      "pos": "N",
+      "tag": [
+       "F",
+       "INDEF",
+       "ACC"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A003W003P77362",
+   "surah": 111,
+   "ayat": 3,
+   "kata": 3,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ذَاتَ",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "ذَاتَ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "ذُو",
+    "akar": null,
+    "status": "manshub",
+    "tag": [
+     "FS",
+     "ACC"
+    ],
+    "segmen": [
+     {
+      "teks": "ذَاتَ",
+      "pos": "N",
+      "tag": [
+       "FS",
+       "ACC"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A003W004P77363",
+   "surah": 111,
+   "ayat": 3,
+   "kata": 4,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "لَهَبٍ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "لَهَبٍ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "لَهَب",
+    "akar": "لهب",
+    "status": "majrur",
+    "tag": [
+     "M",
+     "INDEF",
+     "GEN"
+    ],
+    "segmen": [
+     {
+      "teks": "لَهَبٍ",
+      "pos": "N",
+      "tag": [
+       "M",
+       "INDEF",
+       "GEN"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A004_NO",
+   "jenis": "nomor-ayat",
+   "surah": 111,
+   "ayat": 4,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٤",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S111A004W001P77364",
+   "surah": 111,
+   "ayat": 4,
+   "kata": 1,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "ٱمْرَأَتُ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍هُۥ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "وَٱمْرَأَتُهُۥ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "امْرَأَت",
+    "akar": "مرأ",
+    "status": "marfu",
+    "tag": [
+     "F",
+     "NOM"
+    ],
+    "segmen": [
+     {
+      "teks": "وَ",
+      "pos": "P",
+      "tag": [
+       "CONJ",
+       "PREF"
+      ]
+     },
+     {
+      "teks": "ٱمْرَأَتُ",
+      "pos": "N",
+      "tag": [
+       "F",
+       "NOM"
+      ]
+     },
+     {
+      "teks": "هُۥ",
+      "pos": "N",
+      "tag": [
+       "PRON",
+       "SUFF",
+       "3MS"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A004W002P77365",
+   "surah": 111,
+   "ayat": 4,
+   "kata": 2,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "حَمَّالَةَ",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "حَمَّالَةَ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "حَمّالَة",
+    "akar": "حمل",
+    "status": "manshub",
+    "tag": [
+     "ACT_PCPL",
+     "VF:1",
+     "FS",
+     "ACC"
+    ],
+    "segmen": [
+     {
+      "teks": "حَمَّالَةَ",
+      "pos": "N",
+      "tag": [
+       "ACT_PCPL",
+       "VF:1",
+       "FS",
+       "ACC"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A004W003P77366",
+   "surah": 111,
+   "ayat": 4,
+   "kata": 3,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱلْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍حَطَبِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "ٱلْحَطَبِ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "حَطَب",
+    "akar": "حطب",
+    "status": "majrur",
+    "tag": [
+     "M",
+     "GEN"
+    ],
+    "segmen": [
+     {
+      "teks": "ٱلْ",
+      "pos": "P",
+      "tag": [
+       "DET",
+       "PREF"
+      ]
+     },
+     {
+      "teks": "حَطَبِ",
+      "pos": "N",
+      "tag": [
+       "M",
+       "GEN"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A005_NO",
+   "jenis": "nomor-ayat",
+   "surah": 111,
+   "ayat": 5,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٥",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S111A005W001P77367",
+   "surah": 111,
+   "ayat": 5,
+   "kata": 1,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "فِى",
+     "type": "pill",
+     "fill": "kuning"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "فِى",
+    "grup": "huruf",
+    "pos": "P",
+    "lemma": "فِي",
+    "akar": null,
+    "status": "mabni",
+    "tag": [
+     "P"
+    ],
+    "segmen": [
+     {
+      "teks": "فِى",
+      "pos": "P",
+      "tag": [
+       "P"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A005W002P77368",
+   "surah": 111,
+   "ayat": 5,
+   "kata": 2,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "جِيدِ",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "هَا",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "جِيدِهَا",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "جِيد",
+    "akar": "جيد",
+    "status": "majrur",
+    "tag": [
+     "M",
+     "GEN"
+    ],
+    "segmen": [
+     {
+      "teks": "جِيدِ",
+      "pos": "N",
+      "tag": [
+       "M",
+       "GEN"
+      ]
+     },
+     {
+      "teks": "هَا",
+      "pos": "N",
+      "tag": [
+       "PRON",
+       "SUFF",
+       "3FS"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A005W003P77369",
+   "surah": 111,
+   "ayat": 5,
+   "kata": 3,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "حَبْلٌ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "حَبْلٌ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "حَبْل",
+    "akar": "حبل",
+    "status": "marfu",
+    "tag": [
+     "M",
+     "INDEF",
+     "NOM"
+    ],
+    "segmen": [
+     {
+      "teks": "حَبْلٌ",
+      "pos": "N",
+      "tag": [
+       "M",
+       "INDEF",
+       "NOM"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A005W004P77370",
+   "surah": 111,
+   "ayat": 5,
+   "kata": 4,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "مِّن",
+     "type": "pill",
+     "fill": "kuning"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "مِّن",
+    "grup": "huruf",
+    "pos": "P",
+    "lemma": "مِن",
+    "akar": null,
+    "status": "mabni",
+    "tag": [
+     "P"
+    ],
+    "segmen": [
+     {
+      "teks": "مِّن",
+      "pos": "P",
+      "tag": [
+       "P"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S111A005W005P77371",
+   "surah": 111,
+   "ayat": 5,
+   "kata": 5,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "مَّسَدٍۭ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "_isi_ai": [
+    "ind",
+    "eng",
+    "amil",
+    "irab",
+    "circle"
+   ],
+   "_fitur": {
+    "teks": "مَّسَدٍۭ",
+    "grup": "isim",
+    "pos": "N",
+    "lemma": "مَسَد",
+    "akar": "مسد",
+    "status": "majrur",
+    "tag": [
+     "M",
+     "INDEF",
+     "GEN"
+    ],
+    "segmen": [
+     {
+      "teks": "مَّسَدٍۭ",
+      "pos": "N",
+      "tag": [
+       "M",
+       "INDEF",
+       "GEN"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

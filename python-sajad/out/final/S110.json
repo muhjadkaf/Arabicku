@@ -1,0 +1,475 @@
+{
+ "skema": "rumah-lam-alur-2",
+ "stickers": [
+  {
+   "id": "S110A001_NO",
+   "jenis": "nomor-ayat",
+   "surah": 110,
+   "ayat": 1,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "١",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S110A001W001P77330",
+   "surah": 110,
+   "ayat": 1,
+   "kata": 1,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "إِذَا",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "apabila",
+   "eng": "when",
+   "irab": "ظَرْفُ زَمَانٍ مَبْنِيٌّ عَلَى السُّكُونِ فِي مَحَلِّ نَصْبٍ",
+   "amil": null
+  },
+  {
+   "id": "S110A001W002P77331",
+   "surah": 110,
+   "ayat": 1,
+   "kata": 2,
+   "bg": "abu",
+   "ar": [
+    {
+     "text": "جَآءَ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "telah datang",
+   "eng": "comes",
+   "irab": "فِعْلٌ مَاضٍ مَبْنِيٌّ عَلَى الْفَتْحِ",
+   "amil": null
+  },
+  {
+   "id": "S110A001W003P77332",
+   "surah": 110,
+   "ayat": 1,
+   "kata": 3,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "نَصْرُ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "pertolongan",
+   "eng": "the help",
+   "irab": "فَاعِلٌ مَرْفُوعٌ وَعَلَامَةُ رَفْعِهِ الضَّمَّةُ الظَّاهِرَةُ",
+   "amil": "S110A001W002P77331"
+  },
+  {
+   "id": "S110A001W004P77333",
+   "surah": 110,
+   "ayat": 1,
+   "kata": 4,
+   "bg": "coklat",
+   "shape": "daun",
+   "ar": [
+    {
+     "text": "ٱللَّهِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Allah",
+   "eng": "of Allah",
+   "irab": "مُضَافٌ إِلَيْهِ مَجْرُورٌ وَعَلَامَةُ جَرِّهِ الْكَسْرَةُ الظَّاهِرَةُ",
+   "amil": "S110A001W003P77332"
+  },
+  {
+   "id": "S110A001W005P77334",
+   "surah": 110,
+   "ayat": 1,
+   "kata": 5,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "ٱلْ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍فَتْحُ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "dan kemenangan",
+   "eng": "and the victory",
+   "irab": "مَعْطُوفٌ عَلَى (نَصْرُ) مَرْفُوعٌ وَعَلَامَةُ رَفْعِهِ الضَّمَّةُ الظَّاهِرَةُ",
+   "amil": "S110A001W003P77332"
+  },
+  {
+   "id": "S110A002_NO",
+   "jenis": "nomor-ayat",
+   "surah": 110,
+   "ayat": 2,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٢",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S110A002W001P77335",
+   "surah": 110,
+   "ayat": 2,
+   "kata": 1,
+   "bg": "abu",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "رَأَيْ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍تَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    }
+   ],
+   "ind": "dan engkau melihat",
+   "eng": "and you see",
+   "irab": "الْوَاوُ حَرْفُ عَطْفٍ، وَ(رَأَيْتَ) فِعْلٌ مَاضٍ مَبْنِيٌّ عَلَى السُّكُونِ، وَالتَّاءُ ضَمِيرٌ مُتَّصِلٌ فِي مَحَلِّ رَفْعٍ فَاعِلٌ",
+   "amil": null
+  },
+  {
+   "id": "S110A002W002P77336",
+   "surah": 110,
+   "ayat": 2,
+   "kata": 2,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "ٱل‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍نَّاسَ",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "manusia",
+   "eng": "the people",
+   "irab": "مَفْعُولٌ بِهِ مَنْصُوبٌ وَعَلَامَةُ نَصْبِهِ الْفَتْحَةُ الظَّاهِرَةُ",
+   "amil": "S110A002W001P77335"
+  },
+  {
+   "id": "S110A002W003P77337",
+   "surah": 110,
+   "ayat": 2,
+   "kata": 3,
+   "bg": "ungu",
+   "ar": [
+    {
+     "text": "يَدْخُلُ‍",
+     "type": "text",
+     "color": "hitam"
+    },
+    {
+     "text": "‍ونَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hitam"
+    }
+   ],
+   "ind": "mereka masuk",
+   "eng": "entering",
+   "irab": "فِعْلٌ مُضَارِعٌ مَرْفُوعٌ بِثُبُوتِ النُّونِ، وَالْوَاوُ ضَمِيرٌ مُتَّصِلٌ فِي مَحَلِّ رَفْعٍ فَاعِلٌ",
+   "amil": "maknawi:tajarrud"
+  },
+  {
+   "id": "S110A002W004P77338",
+   "surah": 110,
+   "ayat": 2,
+   "kata": 4,
+   "bg": "coklat",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "فِى",
+     "type": "pill",
+     "fill": "kuning"
+    }
+   ],
+   "ind": "ke dalam",
+   "eng": "into",
+   "irab": "حَرْفُ جَرٍّ مَبْنِيٌّ عَلَى السُّكُونِ",
+   "amil": null
+  },
+  {
+   "id": "S110A002W005P77339",
+   "surah": 110,
+   "ayat": 2,
+   "kata": 5,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "دِينِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "agama",
+   "eng": "religion",
+   "irab": "اسْمٌ مَجْرُورٌ بـِ (فِي) وَعَلَامَةُ جَرِّهِ الْكَسْرَةُ الظَّاهِرَةُ",
+   "amil": "S110A002W004P77338"
+  },
+  {
+   "id": "S110A002W006P77340",
+   "surah": 110,
+   "ayat": 2,
+   "kata": 6,
+   "bg": "coklat",
+   "shape": "daun",
+   "ar": [
+    {
+     "text": "ٱللَّهِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Allah",
+   "eng": "of Allah",
+   "irab": "مُضَافٌ إِلَيْهِ مَجْرُورٌ وَعَلَامَةُ جَرِّهِ الْكَسْرَةُ الظَّاهِرَةُ",
+   "amil": "S110A002W005P77339"
+  },
+  {
+   "id": "S110A002W007P77341",
+   "surah": 110,
+   "ayat": 2,
+   "kata": 7,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "أَفْوَاجًا",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "berbondong-bondong",
+   "eng": "in multitudes",
+   "irab": "حَالٌ مَنْصُوبٌ وَعَلَامَةُ نَصْبِهِ الْفَتْحَةُ الظَّاهِرَةُ",
+   "amil": "S110A002W003P77337"
+  },
+  {
+   "id": "S110A003_NO",
+   "jenis": "nomor-ayat",
+   "surah": 110,
+   "ayat": 3,
+   "bg": "coklat",
+   "shape": "lingkaran",
+   "border": "putih",
+   "ind": "",
+   "eng": "",
+   "ar": [
+    {
+     "text": "٣",
+     "type": "text",
+     "color": "hitam"
+    }
+   ]
+  },
+  {
+   "id": "S110A003W001P77342",
+   "surah": 110,
+   "ayat": 3,
+   "kata": 1,
+   "bg": "ungu",
+   "ar": [
+    {
+     "text": "فَ‍",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "‍سَبِّحْ",
+     "type": "text",
+     "color": "merah"
+    }
+   ],
+   "ind": "maka bertasbihlah",
+   "eng": "then exalt",
+   "irab": "الْفَاءُ رَابِطَةٌ لِجَوَابِ الشَّرْطِ، وَ(سَبِّحْ) فِعْلُ أَمْرٍ مَبْنِيٌّ عَلَى السُّكُونِ، وَالْفَاعِلُ ضَمِيرٌ مُسْتَتِرٌ وُجُوبًا تَقْدِيرُهُ أَنْتَ",
+   "amil": null
+  },
+  {
+   "id": "S110A003W002P77343",
+   "surah": 110,
+   "ayat": 3,
+   "kata": 2,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "بِ‍",
+     "type": "pill",
+     "fill": "kuning"
+    },
+    {
+     "text": "‍حَمْدِ",
+     "type": "text",
+     "color": "kuning"
+    }
+   ],
+   "ind": "dengan memuji",
+   "eng": "with praise",
+   "irab": "الْبَاءُ حَرْفُ جَرٍّ، وَ(حَمْدِ) اسْمٌ مَجْرُورٌ بِالْبَاءِ وَعَلَامَةُ جَرِّهِ الْكَسْرَةُ الظَّاهِرَةُ",
+   "amil": null
+  },
+  {
+   "id": "S110A003W003P77344",
+   "surah": 110,
+   "ayat": 3,
+   "kata": 3,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "رَبِّ‍",
+     "type": "text",
+     "color": "kuning"
+    },
+    {
+     "text": "‍كَ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "kuning"
+    }
+   ],
+   "ind": "Tuhanmu",
+   "eng": "(of) your Lord",
+   "irab": "مُضَافٌ إِلَيْهِ مَجْرُورٌ وَعَلَامَةُ جَرِّهِ الْكَسْرَةُ الظَّاهِرَةُ، وَالْكَافُ ضَمِيرٌ مُتَّصِلٌ فِي مَحَلِّ جَرٍّ مُضَافٌ إِلَيْهِ",
+   "amil": "S110A003W002P77343"
+  },
+  {
+   "id": "S110A003W004P77345",
+   "surah": 110,
+   "ayat": 3,
+   "kata": 4,
+   "bg": "ungu",
+   "ar": [
+    {
+     "text": "وَ",
+     "type": "pill",
+     "fill": "putih"
+    },
+    {
+     "text": "ٱسْتَغْفِرْ",
+     "type": "text",
+     "color": "merah"
+    },
+    {
+     "text": "هُ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "dan mohonlah ampunan-Nya",
+   "eng": "and ask His forgiveness",
+   "irab": "مَعْطُوفٌ عَلَى (سَبِّحْ) فِعْلُ أَمْرٍ مَبْنِيٌّ عَلَى السُّكُونِ، وَالْهَاءُ ضَمِيرٌ مُتَّصِلٌ فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ",
+   "amil": "S110A003W001P77342"
+  },
+  {
+   "id": "S110A003W005P77346",
+   "surah": 110,
+   "ayat": 3,
+   "kata": 5,
+   "bg": "abu",
+   "shape": "oval",
+   "ar": [
+    {
+     "text": "إِنَّ‍",
+     "type": "pill",
+     "fill": "hijau"
+    },
+    {
+     "text": "‍هُۥ",
+     "type": "pill",
+     "fill": "coklat",
+     "border": "putih",
+     "color": "hijau"
+    }
+   ],
+   "ind": "sungguh Dia",
+   "eng": "indeed, He",
+   "irab": "(إِنَّ) حَرْفُ تَوْكِيدٍ وَنَصْبٍ، وَالْهَاءُ ضَمِيرٌ مُتَّصِلٌ فِي مَحَلِّ نَصْبٍ اسْمُ (إِنَّ)",
+   "amil": null
+  },
+  {
+   "id": "S110A003W006P77347",
+   "surah": 110,
+   "ayat": 3,
+   "kata": 6,
+   "bg": "abu",
+   "ar": [
+    {
+     "text": "كَانَ",
+     "type": "text",
+     "color": "hitam"
+    }
+   ],
+   "ind": "adalah",
+   "eng": "is",
+   "irab": "فِعْلٌ مَاضٍ نَاقِصٌ مَبْنِيٌّ عَلَى الْفَتْحِ، وَاسْمُهَا ضَمِيرٌ مُسْتَتِرٌ تَقْدِيرُهُ هُوَ",
+   "amil": null
+  },
+  {
+   "id": "S110A003W007P77348",
+   "surah": 110,
+   "ayat": 3,
+   "kata": 7,
+   "bg": "coklat",
+   "ar": [
+    {
+     "text": "تَوَّابًۢا",
+     "type": "text",
+     "color": "hijau"
+    }
+   ],
+   "ind": "Maha Penerima Taubat",
+   "eng": "Oft-Returning",
+   "irab": "خَبَرُ (كَانَ) مَنْصُوبٌ وَعَلَامَةُ نَصْبِهِ الْفَتْحَةُ الظَّاهِرَةُ",
+   "amil": "S110A003W006P77347"
+  }
+ ]
+}
