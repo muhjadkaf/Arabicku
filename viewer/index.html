@@ -171,7 +171,7 @@
             </div>
             <details open style="margin-bottom:12px"><summary><b>Konfigurasi GitHub</b></summary>
               <div class="two" style="margin-top:10px">
-                <div class="field"><label>Owner GitHub</label><input id="ghOwner" placeholder="mis. aarus-hessian"></div>
+                <div class="field"><label>Owner GitHub</label><input id="ghOwner" value="Muhjadkaf" placeholder="Muhjadkaf"></div>
                 <div class="field"><label>Repo</label><input id="ghRepo" value="arabicku" placeholder="arabicku"></div>
                 <div class="field"><label>Base branch</label><input id="ghBase" value="main"></div>
                 <div class="field"><label>Path data</label><input id="ghPath" value="viewer/referensi-data.js"></div>
@@ -331,7 +331,7 @@
       var a = document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='referensi-data-draft.json'; a.click(); URL.revokeObjectURL(a.href);
     };
 
-    function cfg(){ return Object.assign({owner:'',repo:'arabicku',base:'main',path:'viewer/referensi-data.js',token:''}, mode.getCfg()); }
+    function cfg(){ return Object.assign({owner:'Muhjadkaf',repo:'arabicku',base:'main',path:'viewer/referensi-data.js',token:''}, mode.getCfg()); }
     function loadCfg(){ var c=cfg(); $('ghOwner').value=c.owner||''; $('ghRepo').value=c.repo||''; $('ghBase').value=c.base||'main'; $('ghPath').value=c.path||'viewer/referensi-data.js'; $('ghToken').value=c.token||''; }
     $('saveCfg').onclick=function(){ mode.setCfg({owner:$('ghOwner').value.trim(),repo:$('ghRepo').value.trim(),base:$('ghBase').value.trim()||'main',path:$('ghPath').value.trim()||'viewer/referensi-data.js',token:$('ghToken').value.trim()}); msg($('ghMsg'),'Konfigurasi disimpan di browser ini.','ok'); };
 
