@@ -19,3 +19,5 @@ venv/
 
 # Local temp/output not needed
 **/sh_*.out
+
+offline/
