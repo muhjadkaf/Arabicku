@@ -42,7 +42,11 @@
     .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.hidden{display:none!important}
     table{width:100%;border-collapse:collapse} td,th{border-bottom:1px solid #eadfc8;padding:8px;text-align:left;font-size:13px;vertical-align:top}
     code.k{background:#fff1c9;padding:1px 5px;border-radius:6px}
-    @media (max-width:1000px){.hero,.grid,.cards,.two{grid-template-columns:1fr}.frame{min-height:70vh}}
+    .pintu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+    .pintu .card{border-top:4px solid var(--coklat)} .pintu .card:nth-child(2){border-top-color:#7a4a07} .pintu .card:nth-child(3){border-top-color:#c58a1a} .pintu .card:nth-child(4){border-top-color:#2b2114}
+    .live{margin-top:16px;padding:18px;border-radius:14px;background:#2b2114;color:#f7f0df;display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}
+    .live p{color:#e4dccd;margin:6px 0 0} .live .btn{background:#fff;color:#2b2114;border-color:#fff}
+    @media (max-width:1000px){.hero,.grid,.cards,.two,.pintu,.live{grid-template-columns:1fr}.frame{min-height:70vh}}
   </style>
 </head>
 <body>
@@ -93,12 +97,30 @@
         </div>
       </div>
       <div class="cards">
-        <div class="card" style="border-top:4px solid var(--kuning)"><h3>Latihan Berlevel ★</h3><p>Enam pintu interaktif dari warna stiker sampai pasangan Arab–Indonesia. XP, seri, dan progres tersimpan di browser.</p><div class="actions"><button class="btn primary" data-go="latihan">Main sekarang</button></div></div>
+        <div class="card" style="border-top:4px solid var(--kuning)"><h3>Latihan Berlevel</h3><p>Enam pintu interaktif dari warna stiker sampai pasangan Arab–Indonesia. XP, seri, dan progres tersimpan di browser.</p><div class="actions"><button class="btn primary" data-go="latihan">Main sekarang</button></div></div>
         <div class="card"><h3>Peta Kata v2.4</h3><p>Kanvas ayat, warna i'rab, bentuk, relasi amil, mode Murid/Guru lama.</p><div class="actions"><button class="btn" data-go="viewer">Buka</button></div></div>
         <div class="card"><h3>Peta Kata Baru</h3><p>Simpul kata, kisah, paket, misi, dan navigasi rumah hidup.</p><div class="actions"><button class="btn" data-go="peta">Buka</button></div></div>
         <div class="card"><h3>Indeks Referensi</h3><p>Kosakata, kalimat, pola, dan <b>penggunaan dalam korpus</b> dengan highlight.</p><div class="actions"><button class="btn" data-go="referensi">Buka</button></div></div>
         <div class="card"><h3>Katalog &amp; Promo</h3><p>Produk digital/fisik/live, daftar minat uji coba via TikTok.</p><div class="actions"><a class="btn" href="katalog.html">Buka</a></div></div>
         <div class="card"><h3>Ruang Guru</h3><p>Edit kosakata per entri, tambah referensi, lalu simpan ke repo lewat GitHub API.</p><div class="actions"><button class="btn" data-go="guru">Buka</button></div></div>
+      </div>
+
+      <div class="panel" style="padding:18px;margin-top:16px">
+        <div class="badge">Empat pintu Rumah Lam</div>
+        <div class="pintu">
+          <div class="card"><h3>Cara</h3><p class="muted">Bagaimana ia bekerja? Huruf, kata, kalimat, warna.</p></div>
+          <div class="card"><h3>Ruh</h3><p class="muted">Mengapa ini penting? Arah, niat, makna.</p></div>
+          <div class="card"><h3>Jiwa</h3><p class="muted">Siapa yang terlibat? Murid, guru, Syekh Lam.</p></div>
+          <div class="card"><h3>Jasad</h3><p class="muted">Apa wujudnya? Stiker, binder, poster, kartu.</p></div>
+        </div>
+        <div class="live">
+          <div>
+            <div class="badge" style="background:#fff3bf;color:#5b4300;border-color:#d8b100">Live &amp; daftar minat</div>
+            <h3 style="margin:8px 0 0;color:#fff">Belajar bareng di TikTok</h3>
+            <p>Kanal <a href="https://www.tiktok.com/@abudzarrmuhammad" target="_blank" rel="noopener noreferrer" style="color:#ffd75e">@abudzarrmuhammad</a> untuk konten singkat, live mengajar, dan daftar minat uji coba. Jangan jual sebelum uji coba.</p>
+          </div>
+          <div class="actions"><a class="btn" href="https://www.tiktok.com/@abudzarrmuhammad" target="_blank" rel="noopener noreferrer">Buka TikTok</a><a class="btn" href="katalog.html" style="background:transparent;color:#fff;border-color:#fff">Lihat Katalog</a></div>
+        </div>
       </div>
     </section>
 
