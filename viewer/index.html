@@ -17,8 +17,8 @@
     .seg button{border:0;background:transparent;padding:8px 12px;cursor:pointer;color:var(--muted)}
     .seg button.active{background:var(--coklat);color:#fff;font-weight:700}
     .nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-    .nav button{border:1px solid var(--line);background:#fff;padding:8px 12px;border-radius:999px;cursor:pointer}
-    .nav button.active{background:#2b2114;color:#fff;border-color:#2b2114}
+    .nav button,.nav a{border:1px solid var(--line);background:#fff;padding:8px 12px;border-radius:999px;cursor:pointer;text-decoration:none;color:var(--ink);font:inherit}
+    .nav button.active,.nav a.active{background:#2b2114;color:#fff;border-color:#2b2114}
     .badge{display:inline-block;padding:3px 8px;border-radius:999px;font-size:11px;font-weight:700;border:1px solid var(--line);background:#fff}
     .badge.guru{background:#fff3bf;border-color:#d8b100;color:#6b5200}.badge.murid{background:#e9f7ec;border-color:#84c28f;color:#225a2b}
     main.wrap{padding-top:18px;padding-bottom:28px}
@@ -67,6 +67,7 @@
         <button type="button" data-view="paket">Paket</button>
         <button type="button" data-view="kisah">Kisah</button>
         <button type="button" data-view="kontak">Kontak</button>
+        <a href="katalog.html">Katalog</a>
         <button type="button" data-view="guru">Ruang Guru</button>
       </nav>
     </div>
@@ -96,6 +97,7 @@
         <div class="card"><h3>Peta Kata v2.4</h3><p>Kanvas ayat, warna i'rab, bentuk, relasi amil, mode Murid/Guru lama.</p><div class="actions"><button class="btn" data-go="viewer">Buka</button></div></div>
         <div class="card"><h3>Peta Kata Baru</h3><p>Simpul kata, kisah, paket, misi, dan navigasi rumah hidup.</p><div class="actions"><button class="btn" data-go="peta">Buka</button></div></div>
         <div class="card"><h3>Indeks Referensi</h3><p>Kosakata, kalimat, pola, dan <b>penggunaan dalam korpus</b> dengan highlight.</p><div class="actions"><button class="btn" data-go="referensi">Buka</button></div></div>
+        <div class="card"><h3>Katalog &amp; Promo</h3><p>Produk digital/fisik/live, daftar minat uji coba via TikTok.</p><div class="actions"><a class="btn" href="katalog.html">Buka</a></div></div>
         <div class="card"><h3>Ruang Guru</h3><p>Edit kosakata per entri, tambah referensi, lalu simpan ke repo lewat GitHub API.</p><div class="actions"><button class="btn" data-go="guru">Buka</button></div></div>
       </div>
     </section>
@@ -144,14 +146,17 @@
       <div class="panel" style="padding:22px">
         <div class="badge">Kontak & uji coba</div>
         <h2 style="margin:8px 0 6px">Bergabung dalam uji coba</h2>
-        <p class="muted">Kami membuka uji coba gratis, bukan toko. Situs ini berada di <code class="k">lam.lokal.or.id</code>. Kanal pendaftaran masih menunggu keputusan; kami tidak mengarang alamat atau tautan.</p>
+        <p class="muted">Kami membuka daftar minat/uji coba, bukan toko. Kanal utama saat ini: TikTok. E-mail belum diputuskan — kami tidak mengarang alamat.</p>
         <table>
           <tbody>
-            <tr><th>E-mail</th><td><code class="k">[email pending]</code> — usulan: <code class="k">mail@lam.lokal.or.id [usulan, belum diputuskan]</code></td></tr>
-            <tr><th>TikTok</th><td><code class="k">[akun sudah ada, tautan menunggu keputusan]</code></td></tr>
+            <tr><th>TikTok</th><td><a href="https://www.tiktok.com/@abudzarrmuhammad" target="_blank" rel="noopener noreferrer">@abudzarrmuhammad</a> — live, DM, daftar minat.</td></tr>
+            <tr><th>E-mail</th><td><code class="k">[email pending]</code> <span class="muted">(usulan: mail@lam.lokal.or.id — belum diputuskan)</span></td></tr>
             <tr><th>Formulir</th><td><code class="k">[menunggu keputusan]</code></td></tr>
           </tbody>
         </table>
+        <div class="actions" style="margin-top:12px">
+          <a class="btn primary" href="https://www.tiktok.com/@abudzarrmuhammad" target="_blank" rel="noopener noreferrer">Buka TikTok @abudzarrmuhammad</a>
+        </div>
         <div class="warn" style="margin-top:12px">Jangan jual sebelum uji coba. Setelah satu uji coba terdokumentasi, kami umumkan cara daftar yang tetap.</div>
       </div>
     </section>

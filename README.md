@@ -1,49 +1,46 @@
-# Arabicku / Rumah Lam
+# Arabicku — Rumah Lam
 
-Repo ini berisi website dan materi **Rumah Lam** (Arabicku) — "Arab itu bukan tembok pemisah. Ia rumah hidup."
+> "Arab itu bukan tembok pemisah. Ia rumah hidup."
 
-## Struktur utama
+Repo tunggal untuk website **`lam.lokal.or.id`** (Rumah Lam / Lembaga Lam): Peta Kata, latihan, referensi korpus, narasi, dan alat Guru.
 
-- `viewer/` — situs statis yang dipublish (GitHub Pages / Cloudflare assets).
-  - `index.html` — **Beranda terintegrasi** (homepage).
-  - `peta-v24.html` — Peta Kata v2.4 (viewer lama).
-  - `peta-baru.html` — Peta Kata baru (simpul/kisah/paket).
-  - `referensi.html` — Indeks Referensi + penggunaan dalam korpus.
-  - `beranda.html` — salinan beranda.
-  - `rumah.html` — landing narasi.
-  - `mode.js` — status mode Murid/Guru.
-  - `.nojekyll`, `CNAME` — konfigurasi GitHub Pages/custom domain.
-- `situs/` — sumber landing/peta baru (salinan kerja).
-- `python-sajad/` — pipeline data/referensi.
-- `web-app/` — aset/data pendukung.
-- Dokumen rancangan: `Rancangan-Narasi-Lembaga-Lam.md`, `Spesifikasi-Peta-Kata.md`, `Naskah-Bab3-Rumah-Lam.md`.
+## Status
+- **Deploy target**: GitHub Pages (GitHub Actions, folder `viewer/`). Cloudflare `wrangler.jsonc` legacy sampai DNS dipindah.
+- **Domain**: `lam.lokal.or.id` (`viewer/CNAME`).
+- **Prinsip**: jangan jual sebelum uji coba; data jujur `Terverifikasi` / `Usulan/[RAGU]`; warna = alat belajar, bukan fatwa.
+
+## Struktur repo
+
+| Path | Peran |
+|---|---|
+| `viewer/` | **Situs web yang dipublish** (GitHub Pages). Beranda terintegrasi + semua fitur. |
+| `python-sajad/` | Pipeline QAC/data, audit, tes, output `out/final/`, plugin Figma lokal. |
+| `situs/` | Sumber konten landing/katalog lama (referensi merge); **bukan sumber deploy**. |
+| `web-app/` | Prototipe Flutter Penganalisis Stiker (sebagian). |
+| `figma-hosted-draft/` | Draf plugin Figma generatif (perlu sinkron palet v2.4). |
+| `docs/` | Spec, narasi, rencana, keputusan, arsip. Lihat [`docs/README.md`](docs/README.md). |
+| `.github/workflows/pages.yml` | Deploy `viewer/` ke GitHub Pages. |
+
+## Fitur web (`viewer/`)
+- **Beranda terintegrasi** (`index.html`): Peta Kata v2.4, Peta Kata Baru, Latihan, Indeks Referensi, Paket, Kisah, Kontak, Ruang Guru.
+- **Peta Kata v2.4** (`peta-v24.html`): 7 dataset, mode Murid/Guru, ID/EN/ع, deep link, cetak, periksa JSON.
+- **Latihan** (`latihan.html`): 6 level, XP/streak, localStorage.
+- **Indeks Referensi** (`referensi.html`): kosakata/kalimat/pola, penggunaan korpus.
+- **Peta Kata Baru** (`peta-baru.html`): prototipe 3 simpul, label jujur.
+- **Ruang Guru**: edit kosakata + tambah kalimat, simpan PR via GitHub API (PAT di browser, bukan di repo).
 
 ## Jalankan lokal
 
 ```powershell
 python -m http.server 8123 --directory viewer
+# buka http://localhost:8123/
 ```
 
-Buka `http://localhost:8123/`.
-
-## Deploy GitHub Pages
-
-1. Push repo ke GitHub (nama repo: `arabicku`).
-2. Settings → Pages → **Build and deployment: GitHub Actions** (workflow `Deploy viewer to GitHub Pages` sudah ada).
-3. Custom domain: `lam.lokal.or.id` (file `viewer/CNAME` sudah disiapkan).
-4. Atur DNS domain ke GitHub Pages.
-
 ## Mode Guru (GitHub PR)
+1. Buka beranda, pilih mode **Guru**.
+2. Isi Owner/Repo/Branch/Path. Default: `Muhjadkaf/arabicku`, `main`, `viewer/referensi-data.js`.
+3. Pakai Fine-grained PAT dengan izin **Contents: Read/Write** dan **Pull requests: Read/Write** untuk repo target.
+4. Tes koneksi, edit, lalu Simpan ke GitHub (commit/PR).
 
-Di `index.html` / beranda, pilih mode **Guru**:
-- Guru login dengan **GitHub Fine-grained PAT** (disimpan di localStorage browser).
-- Edit kosakata / tambah referensi kalimat.
-- Klik **Simpan ke GitHub (commit/PR)** — app membuat branch, commit `viewer/referensi-data.js`, dan membuka PR.
-
-Token perlu izin: **Contents: Read/Write**, **Pull requests: Read/Write**, pada repo `arabicku`.
-
-## Catatan
-
-- Jangan jual sebelum uji coba.
-- Badge data jujur: Jalur A `Terverifikasi`, Jalur B `Usulan/[RAGU]`.
-- Jangan commit token/secret ke repo.
+## Keputusan F0
+Lihat [`docs/decisions/0001-repo-satu.md`](docs/decisions/0001-repo-satu.md).
