@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pintu Stiker — Latihan Berlevel | Rumah Lam</title>
+  <meta name="description" content="Permainan berlevel Rumah Lam: mengenali warna stiker, kode nahwu, kata benda, kata kerja, dan kosakata Al-Qur'an secara interaktif.">
+  <link rel="stylesheet" href="latihan.css">
+</head>
+<body>
+  <a class="skip-link" href="#konten" style="position:absolute;left:12px;top:-80px;z-index:99;background:#fff;color:#241b14;padding:8px 14px;border-radius:8px">Lewati ke permainan</a>
+
+  <header class="top">
+    <div class="wrap">
+      <div class="top-row">
+        <a class="brand" href="index.html">
+          <span class="mark" aria-hidden="true">ل</span>
+          <span><b>Pintu Stiker</b><small>Rumah Lam · latihan berlevel</small></span>
+        </a>
+        <div class="top-stats">
+          <span class="stat" id="statLevel">Level 1 / 6</span>
+          <span class="stat" id="statBenar">Benar 0</span>
+          <span class="stat" id="statStreak">Seri 0</span>
+          <span class="stat xp" id="statXp">XP 0</span>
+          <button class="kembali" id="resetBtn" type="button">Ulangi</button>
+          <a class="kembali" href="index.html">Keluar</a>
+        </div>
+      </div>
+      <div class="level-track" id="levelTrack" aria-label="Progres level"></div>
+      <div class="progress" aria-hidden="true"><i id="progressFill"></i></div>
+    </div>
+  </header>
+
+  <main class="wrap" id="konten">
+    <section class="panel" aria-labelledby="judulLevel">
+      <div id="permainan">
+        <span class="kicker" id="kickerLevel">Level 1 · Pintu Cara</span>
+        <h1 id="judulLevel">Kenali warna stiker</h1>
+        <p class="muted" id="instruksi">Pilih maksud warna latar pada kartu stiker.</p>
+        <div class="soal-grid">
+          <div class="panggung" id="panggung" aria-live="polite"></div>
+          <div>
+            <div class="pilihan" id="pilihan" role="group" aria-label="Jawaban"></div>
+            <div class="umpan" id="umpan" role="status" aria-live="polite" hidden></div>
+            <button class="btn lanjut" id="lanjutBtn" type="button" hidden>Lanjut →</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="selesai" id="selesai" hidden>
+        <div class="medali" aria-hidden="true">🏅</div>
+        <h1 id="selesaiJudul">Enam pintu sudah dilewati</h1>
+        <p class="muted" id="selesaiTeks">Kosakata, warna, dan kode nahwu sudah dikenalkan satu per satu.</p>
+        <div class="ringkasan" id="ringkasan"></div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:18px">
+          <button class="btn" id="mainLagi" type="button">Main lagi</button>
+          <a class="btn sec" href="index.html">Kembali ke beranda</a>
+        </div>
+      </div>
+    </section>
+    <p class="small muted" style="text-align:center;margin-top:14px">
+      Semua contoh diambil dari korpus Rumah Lam. Warna = alat belajar, bukan fatwa.
+    </p>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="arabic.js"></script>
+  <script src="latihan.js"></script>
+</body>
+</html>

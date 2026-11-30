@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rumah Lam — Beranda Terintegrasi</title>
-  <meta name="description" content="Beranda terintegrasi Rumah Lam: Peta Kata, Referensi, dan mode Murid/Guru.">
+  <meta name="description" content="Beranda terintegrasi Rumah Lam: Latihan stiker berlevel, Peta Kata, Indeks Referensi, dan mode Murid/Guru.">
   <style>
     :root{--coklat:#B57810;--ungu:#E1BEE7;--kuning:#FFE600;--hijau:#03FF13;--merah:#FF0606;--bg:#fbf7ef;--panel:#fffdf8;--line:#dccfb6;--ink:#2b2114;--muted:#695d4b;--radius:14px;--shadow:0 8px 24px rgba(68,45,12,.08)}
     *{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;background:linear-gradient(180deg,#fffaf0,#f4ead8);color:var(--ink)}
@@ -24,7 +24,7 @@
     main.wrap{padding-top:18px;padding-bottom:28px}
     .panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
     .hero{padding:22px;display:grid;grid-template-columns:1.3fr .9fr;gap:18px}.hero h2{margin:0 0 8px;font-size:clamp(28px,4vw,44px);line-height:1.1}.hero p{color:var(--muted);line-height:1.7}
-    .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}.card{padding:14px;border:1px solid var(--line);border-radius:12px;background:#fff}.card h3{margin:0 0 6px;font-size:15px}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:16px}.card{padding:14px;border:1px solid var(--line);border-radius:12px;background:#fff}.card h3{margin:0 0 6px;font-size:15px}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
     .view{display:none}.view.active{display:block}
     .frame{width:100%;min-height:78vh;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
     .grid{display:grid;grid-template-columns:320px 1fr;gap:14px}.side,.content{padding:14px}
@@ -49,7 +49,7 @@
   <header class="top">
     <div class="wrap">
       <div class="row">
-        <div class="brand"><div class="mark">ل</div><div><h1>Rumah Lam</h1><p>Beranda terintegrasi · Peta Kata · Referensi · Murid/Guru</p></div></div>
+        <div class="brand"><div class="mark">ل</div><div><h1>Rumah Lam</h1><p>Beranda terintegrasi · Latihan stiker berlevel · Peta Kata · Referensi · Murid/Guru</p></div></div>
         <div class="row" style="justify-content:flex-end">
           <span id="modeBadge" class="badge murid">Mode Murid</span>
           <div class="seg" role="group" aria-label="Mode pengguna">
@@ -62,6 +62,7 @@
         <button type="button" data-view="home" class="active">Beranda</button>
         <button type="button" data-view="viewer">Peta Kata (v2.4)</button>
         <button type="button" data-view="peta">Peta Kata Baru</button>
+        <button type="button" data-view="latihan">Latihan Berlevel</button>
         <button type="button" data-view="referensi">Indeks Referensi</button>
         <button type="button" data-view="paket">Paket</button>
         <button type="button" data-view="kisah">Kisah</button>
@@ -77,9 +78,10 @@
         <div>
           <div class="badge">lam.lokal.or.id · GitHub Pages siap statis</div>
           <h2>Arab itu bukan tembok pemisah. Ia rumah hidup.</h2>
-          <p>Beranda ini menggabungkan semua fitur yang sudah ada: Peta Kata, Referensi korpus, dan Peta Kata Baru. Mode <b>Murid</b> untuk belajar/jelajah; mode <b>Guru</b> untuk mengedit kosakata dan menambah referensi lalu menyimpan lewat GitHub API (commit/PR).</p>
+          <p>Beranda ini menggabungkan semua fitur: <b>Latihan Berlevel</b> (warna stiker, kode huruf, lingkaran, klasifikasi kata, kode nahwu, pasangan kosakata), Peta Kata, dan Referensi korpus. Mode <b>Murid</b> untuk belajar/jelajah; mode <b>Guru</b> untuk mengedit kosakata dan menyimpan lewat GitHub API (commit/PR).</p>
           <div class="actions">
-            <button class="btn primary" data-go="referensi">Buka Referensi</button>
+            <button class="btn primary" data-go="latihan">Main Latihan Stiker</button>
+            <button class="btn" data-go="referensi">Buka Referensi</button>
             <button class="btn" data-go="viewer">Buka Peta Kata</button>
             <button class="btn" data-go="guru">Buka Ruang Guru</button>
           </div>
@@ -90,6 +92,7 @@
         </div>
       </div>
       <div class="cards">
+        <div class="card" style="border-top:4px solid var(--kuning)"><h3>Latihan Berlevel ★</h3><p>Enam pintu interaktif dari warna stiker sampai pasangan Arab–Indonesia. XP, seri, dan progres tersimpan di browser.</p><div class="actions"><button class="btn primary" data-go="latihan">Main sekarang</button></div></div>
         <div class="card"><h3>Peta Kata v2.4</h3><p>Kanvas ayat, warna i'rab, bentuk, relasi amil, mode Murid/Guru lama.</p><div class="actions"><button class="btn" data-go="viewer">Buka</button></div></div>
         <div class="card"><h3>Peta Kata Baru</h3><p>Simpul kata, kisah, paket, misi, dan navigasi rumah hidup.</p><div class="actions"><button class="btn" data-go="peta">Buka</button></div></div>
         <div class="card"><h3>Indeks Referensi</h3><p>Kosakata, kalimat, pola, dan <b>penggunaan dalam korpus</b> dengan highlight.</p><div class="actions"><button class="btn" data-go="referensi">Buka</button></div></div>
@@ -97,6 +100,7 @@
       </div>
     </section>
 
+    <section id="view-latihan" class="view"><div class="panel" style="padding:10px"><iframe class="frame" src="latihan.html" title="Latihan Berlevel Pintu Stiker"></iframe></div></section>
     <section id="view-viewer" class="view"><div class="panel" style="padding:10px"><iframe class="frame" src="peta-v24.html" title="Peta Kata v2.4"></iframe></div></section>
     <section id="view-peta" class="view"><div class="panel" style="padding:10px"><iframe class="frame" src="peta-baru.html" title="Peta Kata Baru"></iframe></div></section>
     <section id="view-referensi" class="view"><div class="panel" style="padding:10px"><iframe class="frame" src="referensi.html" title="Indeks Referensi"></iframe></div></section>
@@ -243,7 +247,7 @@
     var mode = window.RumahLamMode;
     var state = { view: 'home', selected: -1, filter: '' };
     var $ = function(id){ return document.getElementById(id); };
-    var views = ['home','viewer','peta','referensi','paket','kisah','kontak','guru'];
+    var views = ['home','latihan','viewer','peta','referensi','paket','kisah','kontak','guru'];
 
     function setMode(m){
       mode.set(m);

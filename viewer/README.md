@@ -11,7 +11,8 @@ sini sebagai halaman tambahan; aplikasi lama Spec v2.4 tetap menjadi root:
 
 | URL live | File lokal | Isi |
 |---|---|---|
-| `https://lam.lokal.or.id/` | `index.html` | Aplikasi Peta Kata lama (Spec v2.4) — **tidak diubah** |
+| `https://lam.lokal.or.id/` | `index.html` | Beranda terintegrasi: latihan berlevel, Peta Kata, referensi, Murid/Guru |
+| `https://lam.lokal.or.id/latihan.html` | `latihan.html` | **Pintu Stiker** — permainan berlevel (warna, huruf, lingkaran, klasifikasi, kode nahwu, pasangan) |
 | `https://lam.lokal.or.id/rumah.html` | `rumah.html` | Landing baru: tagline, empat pintu, paket A1–A8 uji coba, kisah |
 | `https://lam.lokal.or.id/peta-baru.html` | `peta-baru.html` | Prototipe Peta Kata integrasi (simpul, kartu hidup, misi, kisah) |
 | `https://lam.lokal.or.id/referensi.html` | `referensi.html` | Indeks referensi (seperti sebelumnya) |
@@ -25,8 +26,9 @@ proyek dengan `npx wrangler deploy` (butuh login Cloudflare).
 python -m http.server 8123 --directory "C:\Users\semua\Desktop\Lembaga-Lam\viewer"
 ```
 
-Buka `http://localhost:8123/index.html`. Bisa juga dibuka langsung sebagai file, karena data
-disematkan di `data.js` (tidak memakai `fetch`).
+Buka `http://localhost:8123/index.html` untuk beranda, atau
+`http://localhost:8123/latihan.html` untuk langsung masuk ke permainan. Bisa juga dibuka
+langsung sebagai file, karena data disematkan di `data.js` (tidak memakai `fetch`).
 
 ## Versi offline (tanpa internet / tanpa server)
 
@@ -48,7 +50,15 @@ kedua HTML itu.
 
 ## Isi
 
-- `index.html` — kanvas ayat RTL, legenda lima kanal, panel detail (root / aplikasi lama).
+- `index.html` — **beranda terintegrasi**: kartu pintu + iframe untuk latihan, Peta Kata v2.4 (`peta-v24.html`), Peta Kata Baru, referensi, dan Ruang Guru. Kanvas ayat RTL lama tetap tersedia lewat tab **Peta Kata (v2.4)**.
+- `latihan.html` + `latihan.css` + `latihan.js` — **Pintu Stiker**: permainan berlevel yang memakai data asli `data.js` (4364 stiker). Enam level:
+  1. warna latar stiker (coklat = benda/nama, ungu = kata kerja sedang/perintah, abu = kata kerja lampau);
+  2. warna tulisan (hitam, hijau, kuning, merah) memakai pemetaan mode Murid di `app.js`;
+  3. lingkaran pengaruh (hijau, kuning, merah);
+  4. klasifikasi kata benda vs kata kerja;
+  5. kode i'rab → golongan (kata benda, kata kerja, nama diri, kata ganti);
+  6. pasangan Arab–Indonesia.
+  XP (+10 per jawaban benar), seri/streak, dan progres level disimpan di `localStorage` dengan kunci `rumah-lam-pintu-stiker-v1`. Tombol **Ulangi** menghapus progres.
 - `rumah.html` — **halaman baru**: landing satu website (salinan `../situs/index.html`, tautan diarahkan ke `peta-baru.html`).
 - `peta-baru.html` — **halaman baru**: prototipe Peta Kata interaktif (salinan `../situs/peta-kata.html`, canonical `/peta-baru.html`).
 - `styles.css` — bentuk kartu, palet, pill, circle, cetak A4.
@@ -70,6 +80,7 @@ gabungan menerjemahkan seluruh rentang posisinya, dan 59 koreksi audit multi-age
 
 ## Yang bisa dicoba
 
+0. Klik **Main Latihan Stiker** di beranda (atau buka `latihan.html`). Jawab lima soal per level untuk naik pintu; level 6 memasangkan empat kata Arab dengan artinya. XP, seri, dan progres tersimpan di browser.
 1. Pilih **Al-Fatihah**, **Al-Baqarah 1–5**, **Yunus**, **Yusuf**, **Ibrahim**, **Muhammad**, atau **Khutbah Sayyidah Fatimah**, lalu pilih ayat/paragraf. Klik kartu penanda paragraf untuk melihat terjemah paragrafnya.
 2. Klik kartu: kartu sumber (`amil`) berlapis hijau, kata yang diubahnya berlapis kuning.
 3. Ganti **Murid / Guru**. Mode Murid memakai "aku dipengaruhi / aku memengaruhi"; mode Guru
