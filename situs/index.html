@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rumah Lam | Arab itu bukan tembok pemisah. Ia rumah hidup.</title>
-  <meta name="description" content="Arab itu bukan tembok pemisah. Ia rumah hidup. Lembaga Lam membantu anak, orang tua, guru, dan pesantren belajar bahasa Arab dari usia bahasa nol lewat empat pintu: Cara, Ruh, Jiwa, Jasad — stiker, warna, dan ayat terverifikasi.">
+  <meta name="description" content="Arab itu bukan tembok pemisah. Ia rumah hidup. Lembaga Lam membantu anak, orang tua, guru, dan pesantren belajar bahasa Arab lewat Peta Kata, stiker, binder, poster, kartu, modul digital, dan live di TikTok @abudzarrmuhammad.">
   <meta name="theme-color" content="#B57810">
   <meta property="og:title" content="Rumah Lam | Arab itu bukan tembok pemisah. Ia rumah hidup.">
   <meta property="og:description" content="Lembaga Lam membantu anak, orang tua, guru, dan pesantren belajar bahasa Arab dari usia bahasa nol lewat empat pintu: Cara, Ruh, Jiwa, Jasad — stiker, warna, dan ayat terverifikasi.">
@@ -179,6 +179,20 @@
     .btn:hover { background: #5d300b; color: #fff; border-color: #5d300b; }
     .btn.second { background: transparent; color: var(--akcent); }
     .btn.second:hover { background: #f4ecdc; color: #5d300b; }
+    .btn.tiktok { background: #111; border-color: #111; color: #fff; }
+    .btn.tiktok:hover { background: #000; border-color: #000; color: #fff; }
+    .nav-list a.tau { color: var(--akcent); }
+    .pintu-link { display: inline-block; margin-top: 10px; font-size: 0.86rem; font-weight: 700; }
+
+    .live-panel {
+      background: #2f271d; color: #f7f0df; border-radius: 16px; padding: 26px;
+      display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 22px; align-items: center; margin-top: 22px;
+    }
+    .live-panel h3 { color: #fff; font-size: 1.35rem; }
+    .live-panel p { color: #e4dccd; margin-bottom: 8px; }
+    .live-panel p:last-child { margin-bottom: 0; }
+    .live-panel .btn.tiktok { background: #fff; color: #111; border-color: #fff; }
+    .live-panel .btn.tiktok:hover { background: #ffd75e; color: #111; border-color: #ffd75e; }
 
     .rumah {
       background: var(--card);
@@ -387,10 +401,12 @@
         <ul class="nav-list">
           <li><a href="index.html" aria-current="page">Beranda</a></li>
           <li><a href="peta-kata.html">Peta Kata</a></li>
+          <li><a href="katalog.html">Katalog</a></li>
+          <li><a href="#peta-rumah">Peta Rumah</a></li>
+          <li><a class="tau" href="https://www.tiktok.com/@abudzarrmuhammad" target="_blank" rel="noopener noreferrer">Live TikTok ↗</a></li>
           <li><a href="#paket">Paket</a></li>
           <li><a href="#kisah">Kisah</a></li>
           <li><a href="#catatan">Catatan</a></li>
-          <li><a href="#demo">Demo</a></li>
           <li><a href="#kontak">Kontak</a></li>
         </ul>
       </nav>
@@ -405,8 +421,9 @@
         <p class="lead">Lembaga Lam membantu siapa pun — mulai dari usia bahasa nol — masuk lewat empat pintu: tangan, makna, pola, dan bentuk. Tanpa harus menghafal aturan lebih dulu.</p>
         <p class="muted small">Kami tidak menanyakan "apakah aturannya sudah dihafal?" Kami menanyakan "apakah ia sudah punya usia bahasa?"</p>
         <div class="hero-actions">
-          <a class="btn" href="peta-kata.html">Lihat Peta Kata</a>
-          <a class="btn second" href="#misi">Coba satu misi</a>
+          <a class="btn" href="peta-kata.html">Jelajah Peta Kata</a>
+          <a class="btn second" href="katalog.html">Lihat katalog</a>
+          <a class="btn tiktok" href="https://www.tiktok.com/@abudzarrmuhammad" target="_blank" rel="noopener noreferrer">Tanya di TikTok ↗</a>
         </div>
       </div>
       <figure class="rumah" aria-label="Ilustrasi Rumah Lam dengan empat pintu">
@@ -445,8 +462,9 @@
     </section>
 
     <section id="pintu" aria-labelledby="pintu-judul">
-      <span class="kicker">Rumah hidup</span>
-      <h2 id="pintu-judul">Empat pintu, satu rumah</h2>
+      <span id="peta-rumah" aria-hidden="true"></span>
+      <span class="kicker">Peta Rumah Lam</span>
+      <h2 id="pintu-judul">Peta Rumah Lam: empat pintu, satu jalur belajar</h2>
       <p class="lead">Buku teks mengajarkan aturan sebelum anak sempat merasa. Di Rumah Lam, perasaan datang lebih dulu; aturan menyusul setelah ia punya tempat untuk menempel.</p>
 
       <div class="empat">
@@ -455,24 +473,28 @@
           <h3>Cara</h3>
           <p>Bagian bahasa yang <em>dilakukan</em>: tangan, mata, telinga, mulut. Di balik pintu ini ada gimnasium bahasa dengan 4 guru, 16 kompetensi, 64 langkah, 21 kuartet, dan 84 kartu.</p>
           <p class="small muted">Pemetaan usia 0–5 tahun memakai pintu kinestetik ini.</p>
+          <a class="pintu-link" href="peta-kata.html">Buka pintu Cara di Peta Kata →</a>
         </article>
         <article class="kartu ruh">
           <span class="badge badge-tunggu">Jilid 2 · [menunggu keputusan]</span>
           <h3>Ruh</h3>
           <p>Ruh bahasa yang <em>diserap</em>: makna. Terjemahan sudah tercetak di stiker, tapi pembukaannya resmi masuk Jilid 2.</p>
           <p class="small muted">Isi jilid dan usia pembacanya belum ditulis. Kami tidak mengisi perkiraan.</p>
+          <a class="pintu-link" href="katalog.html#digital">Lihat produk digital →</a>
         </article>
         <article class="kartu jiwa">
           <span class="badge badge-tunggu">Jilid 3 · [menunggu keputusan]</span>
           <h3>Jiwa</h3>
           <p>Jiwa bahasa yang <em>dilatih</em>: pola, wazan, dan konteks yang dikenali dari pengulangan contoh.</p>
           <p class="small muted">Isi jilid dan usia pembacanya belum ditulis. Kami tidak mengisi perkiraan.</p>
+          <a class="pintu-link" href="katalog.html#layanan">Lihat layanan live →</a>
         </article>
         <article class="kartu jasad">
           <span class="badge badge-tunggu">Jilid 4 · [menunggu keputusan]</span>
           <h3>Harta Karun Khazanah Jasad</h3>
           <p>Wujud bahasa di dalam alat peraga: katalog teknis stiker, lingkaran pengaruh, kepingan, binder, dan kartu.</p>
           <p class="small muted">Nama jilid sudah diputuskan; katalog akhirnya masih menunggu keputusan.</p>
+          <a class="pintu-link" href="katalog.html#fisik">Lihat produk fisik →</a>
         </article>
       </div>
       <p class="small muted" style="margin-top:18px">Landasan Bab 1 §1.9 (Sweller, Krashen, Reber, Paivio, heutagogi, Montessori, Gattegno) menunjukkan arah, bukan bukti bahwa metode ini pasti berhasil. Buktinya akan kami kumpulkan lewat uji coba.</p>
@@ -481,7 +503,7 @@
     <section id="paket" aria-labelledby="paket-judul">
       <span class="kicker">Alat peraga</span>
       <h2 id="paket-judul">Paket belajar</h2>
-      <p>Semua paket di bawah <strong>sedang disiapkan / uji coba</strong>. Ini bukan katalog jualan: uji coba perdana baru berjalan informal dengan 1–5 murid dan belum terdokumentasi. Belum ada checkout, belum ada pembayaran.</p>
+      <p>Tabel ini merangkum paket yang <strong>sedang disiapkan / uji coba</strong>. Versi yang lebih lengkap — dengan status, kategori digital/fisik, dan tombol tanya — ada di <a href="katalog.html">katalog daftar minat</a>. Belum ada checkout atau pembayaran daring.</p>
 
       <table class="tabel-paket">
         <caption class="small muted" style="text-align:left;margin-bottom:8px">Status paket mengikuti fase uji coba, bukan jadwal produksi massal.</caption>
@@ -499,10 +521,11 @@
       </table>
 
       <div class="hero-actions">
-        <a class="btn" href="#kontak">Daftar uji coba gratis</a>
+        <a class="btn" href="katalog.html">Lihat katalog &amp; daftar minat</a>
+        <a class="btn tiktok" href="https://www.tiktok.com/@abudzarrmuhammad" target="_blank" rel="noopener noreferrer">Tanya via TikTok ↗</a>
         <a class="btn second" href="#misi">Coba satu misi dulu</a>
       </div>
-      <p class="small muted" style="margin-top:14px">Jangan jual sebelum uji coba. Toko baru dibuka setelah satu uji coba sukses dan produk terbukti dipakai anak nyata.</p>
+      <p class="small muted" style="margin-top:14px">Jangan jual sebelum uji coba. Toko dibuka setelah satu uji coba sukses dan produk terbukti dipakai anak nyata; sampai saat itu, katalog memakai daftar minat via DM TikTok.</p>
     </section>
 
     <section id="jalur" aria-labelledby="jalur-judul">
@@ -569,27 +592,56 @@
         </div>
         <div>
           <p class="small muted">Kondisi hari ini: prototipe fisik berupa stiker kata dan binder portofolio; uji coba 1–5 murid secara informal dan belum terdokumentasi. Tim kecil pendidik, tanpa modal, tanpa akun, tanpa pembayaran.</p>
-          <p class="small muted">Aset digital yang sudah ada: akun TikTok untuk live mengajar. Tautannya masih menunggu keputusan.</p>
+          <p class="small muted">Aset digital yang sudah ada: akun TikTok untuk live mengajar — <a href="https://www.tiktok.com/@abudzarrmuhammad" target="_blank" rel="noopener noreferrer">@abudzarrmuhammad</a>. Jadwal live dan daftar minat memakai kanal ini.</p>
         </div>
+      </div>
+    </section>
+
+    <section id="live" aria-labelledby="live-judul">
+      <span class="kicker">Belajar bareng di TikTok</span>
+      <h2 id="live-judul">Live: satu misi, satu sesi, satu pertanyaan</h2>
+      <p>Kanal <a href="https://www.tiktok.com/@abudzarrmuhammad" target="_blank" rel="noopener noreferrer">tiktok.com/@abudzarrmuhammad</a> dipakai untuk dua hal: konten singkat yang bisa ditonton ulang, dan live mengajar tempat orang tua, guru, serta anak bertanya langsung. Live bukan panggung ceramah aturan; pendamping hanya menyiapkan medan.</p>
+
+      <div class="dua-jalur">
+        <article class="jalur a">
+          <span class="badge">Di live</span>
+          <h3>Satu misi saja</h3>
+          <p>Anak mengambil satu kartu, mencocokkan warna, lalu menceritakan apa yang ia temukan. Pertanyaan masuk lewat kolom komentar atau DM.</p>
+          <p class="small muted">Contoh misi: <span lang="ar" dir="rtl">رَجُلٌ</span> + lingkaran hijau, lalu cari varian yang warnanya cocok.</p>
+        </article>
+        <article class="jalur b">
+          <span class="badge badge-jujur">Sesudah live</span>
+          <h3>Dibawa pulang</h3>
+          <p>Penonton bisa membuka Peta Kata, menyimpan hasil ke binder digital, lalu memilih produk fisik atau digital yang ingin ditanyakan.</p>
+          <p class="small muted">Semua permintaan diparkir sebagai daftar minat, bukan checkout.</p>
+        </article>
+      </div>
+
+      <div class="live-panel">
+        <div>
+          <h3>Ikut sesi berikutnya</h3>
+          <p>Jadwal live diumumkan di akun TikTok. Kalau Anda guru/pesantren, sebutkan kebutuhan Anda saat DM supaya sesi bisa disiapkan dengan contoh yang relevan.</p>
+          <p class="small">Satu pertanyaan yang bagus hari ini lebih berguna daripada modul tebal yang belum dipakai anak.</p>
+        </div>
+        <a class="btn tiktok" href="https://www.tiktok.com/@abudzarrmuhammad" target="_blank" rel="noopener noreferrer">Buka TikTok Live ↗</a>
       </div>
     </section>
 
     <section id="kontak" aria-labelledby="kontak-judul">
       <span class="kicker">Bergabung dalam uji coba</span>
-      <h2 id="kontak-judul">Kontak &amp; pendaftaran uji coba</h2>
-      <p>Kami membuka uji coba gratis, bukan toko. Situs ini sudah berada di <code>lam.lokal.or.id</code>; kanal pendaftarannya masih menunggu keputusan, jadi kami tidak mengarang alamat atau tautan.</p>
+      <h2 id="kontak-judul">Kontak &amp; daftar minat</h2>
+      <p>Kami membuka daftar minat uji coba, bukan checkout. Kanalnya sudah jelas: DM TikTok. Sebut produk yang Anda lihat di <a href="katalog.html">katalog</a> atau pertanyaan yang muncul setelah menonton live.</p>
       <ul class="footer-list" style="color:var(--muted)">
+        <li>TikTok: <a href="https://www.tiktok.com/@abudzarrmuhammad" target="_blank" rel="noopener noreferrer">tiktok.com/@abudzarrmuhammad</a> — untuk live, DM, dan daftar minat</li>
         <li>E-mail: <code>[email pending]</code> — usulan: <code>mail@lam.lokal.or.id [usulan, belum diputuskan]</code></li>
-        <li>TikTok: <code>[akun sudah ada, tautan menunggu keputusan]</code></li>
-        <li>Formulir langganan: <code>[menunggu keputusan]</code></li>
+        <li>Formulir langganan: <code>[menunggu keputusan]</code>; untuk sekarang pakai DM TikTok</li>
       </ul>
       <div class="hero-actions">
-        <button class="btn" id="daftarBtn" type="button" aria-expanded="false" aria-controls="daftarNote">Daftar uji coba gratis</button>
+        <a class="btn tiktok" href="https://www.tiktok.com/@abudzarrmuhammad" target="_blank" rel="noopener noreferrer">Daftar minat via TikTok ↗</a>
+        <a class="btn second" href="katalog.html">Lihat katalog dulu</a>
         <a class="btn second" href="#atas">Kembali ke atas</a>
       </div>
-      <div class="petunjuk daftar-note" id="daftarNote" hidden>
-        <p><strong>Terima kasih.</strong> Pendaftaran belum dibuka karena kanal kontak masih menunggu keputusan. Untuk sementara, kunjungi kanal TikTok kami — tautannya juga masih menunggu keputusan. Setelah satu uji coba terdokumentasi, kami umumkan cara daftar yang tetap.</p>
-      </div>
+      <p class="small muted" style="margin-top:14px">Belum ada pembayaran daring. Setelah satu uji coba terdokumentasi, kami umumkan cara pemesanan yang tetap.</p>
     </section>
   </main>
 
@@ -599,11 +651,11 @@
       <p>Metode Lisanun Arabiyun Mubin · dibangun oleh tim pendidik kecil · metode masih dalam uji coba.</p>
       <p class="small">"Arab itu bukan tembok pemisah. Ia rumah hidup."</p>
       <ul class="footer-list small">
+        <li>TikTok: <a href="https://www.tiktok.com/@abudzarrmuhammad" target="_blank" rel="noopener noreferrer">tiktok.com/@abudzarrmuhammad</a></li>
         <li>E-mail: <code>[email pending]</code> · usulan: <code>mail@lam.lokal.or.id [usulan, belum diputuskan]</code></li>
-        <li>TikTok: <code>[akun sudah ada, tautan menunggu keputusan]</code></li>
-        <li>Navigasi: <a href="index.html">Beranda</a> · <a href="peta-kata.html">Peta Kata</a> · <a href="#paket">Paket</a> · <a href="#kisah">Kisah</a> · <a href="#catatan">Catatan</a> · <a href="#demo">Demo</a> · <a href="#kontak">Kontak</a></li>
+        <li>Navigasi: <a href="index.html">Beranda</a> · <a href="peta-kata.html">Peta Kata</a> · <a href="katalog.html">Katalog</a> · <a href="#peta-rumah">Peta Rumah</a> · <a href="#live">Live TikTok</a> · <a href="#paket">Paket</a> · <a href="#kisah">Kisah</a> · <a href="#catatan">Catatan</a> · <a href="#kontak">Kontak</a></li>
       </ul>
-      <p class="small">Jangan jual sebelum uji coba. Halaman ini tidak memuat pembayaran, analytics pihak ketiga, atau akun pengguna.</p>
+      <p class="small">Jangan jual sebelum uji coba. Daftar minat memakai DM TikTok; halaman ini tidak memuat pembayaran, analytics pihak ketiga, atau akun pengguna.</p>
     </div>
   </footer>
 
@@ -643,7 +695,6 @@
       }
 
       bindReveal('petunjukBtn', 'petunjukIsi');
-      bindReveal('daftarBtn', 'daftarNote');
     }());
   </script>
 </body>

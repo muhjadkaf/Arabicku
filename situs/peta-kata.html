@@ -69,9 +69,7 @@
   }
   nav a:hover{background:#35281B}
   nav a[aria-current="page"]{background:var(--kuning);color:#150D04;border-color:var(--kuning);font-weight:700}
-  nav a[aria-disabled="true"]{color:var(--abu);border-style:dashed}
   nav a small{font-size:.7rem;color:var(--abu)}
-  nav a[aria-disabled="true"] small{color:#C7BBD0}
 
   /* Intro + pencarian */
   .intro{padding:26px 0 20px;max-width:960px}
@@ -93,6 +91,12 @@
   .tombol.utama{background:var(--kuning);color:#150D04;border-color:var(--kuning)}
   .tombol.utama:hover{background:#FFEF55}
   .tombol.kecil{padding:6px 10px;font-size:.82rem}
+  .tombol.tiktok{background:#111;color:#fff;border-color:#111}
+  .tombol.tiktok:hover{background:#000}
+  .rumah-mini{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 0;font-size:.85rem;color:var(--abu)}
+  .rumah-mini a{padding:5px 10px;border:1px dashed var(--garis);border-radius:999px;text-decoration:none;color:var(--tulis-redup);background:#1A130D}
+  .rumah-mini a:hover{border-color:var(--kuning);color:var(--kuning)}
+  .rumah-mini a[aria-current="page"]{border-color:var(--kuning);color:var(--kuning);background:#2A2016;font-weight:700}
   .pesan{margin:10px 0 0;min-height:1.5em;color:var(--tulis-redup)}
   .pesan.peringatan{color:var(--merah);font-weight:700}
   .pesan.baik{color:var(--hijau)}
@@ -292,11 +296,12 @@
       <ul>
         <li><a href="index.html">Beranda</a></li>
         <li><a href="peta-kata.html" aria-current="page">Peta Kata</a></li>
-        <li><a href="#" aria-disabled="true" data-segera="Paket">Paket <small>segera</small></a></li>
-        <li><a href="#" aria-disabled="true" data-segera="Kisah">Kisah <small>segera</small></a></li>
-        <li><a href="#" aria-disabled="true" data-segera="Catatan">Catatan <small>segera</small></a></li>
-        <li><a href="#" aria-disabled="true" data-segera="Demo">Demo <small>segera</small></a></li>
-        <li><a href="#" aria-disabled="true" data-segera="Kontak">Kontak <small>segera</small></a></li>
+        <li><a href="katalog.html">Katalog</a></li>
+        <li><a href="index.html#peta-rumah">Peta Rumah</a></li>
+        <li><a href="https://www.tiktok.com/@abudzarrmuhammad" target="_blank" rel="noopener noreferrer">Live TikTok ↗</a></li>
+        <li><a href="index.html#kisah">Kisah</a></li>
+        <li><a href="index.html#catatan">Catatan</a></li>
+        <li><a href="index.html#kontak">Kontak</a></li>
       </ul>
     </nav>
   </div>
@@ -321,6 +326,13 @@
       <button class="chip" type="button" data-query="lelaki">lelaki</button>
       <button class="chip" type="button" data-query="بسم">بسم (tanpa harakat)</button>
     </p>
+    <nav class="rumah-mini" aria-label="Peta Rumah Lam">
+      <span>Peta Rumah Lam:</span>
+      <a href="peta-kata.html" aria-current="page">Cara</a>
+      <a href="index.html#peta-rumah">Ruh</a>
+      <a href="katalog.html#layanan">Jiwa</a>
+      <a href="katalog.html#fisik">Jasad</a>
+    </nav>
   </section>
 
   <div class="layout">
@@ -400,7 +412,8 @@
         <button class="tombol utama" type="button" id="cta-misi">Coba misi ini</button>
         <button class="tombol" type="button" id="cta-binder">Simpan ke binder</button>
         <button class="tombol" type="button" id="cta-pendamping">Bacakan pendamping</button>
-        <button class="tombol" type="button" id="cta-paket">Lihat di paket</button>
+        <a class="tombol" id="cta-paket" href="katalog.html">Lihat katalog</a>
+        <a class="tombol tiktok" href="https://www.tiktok.com/@abudzarrmuhammad" target="_blank" rel="noopener noreferrer">Tanya di TikTok ↗</a>
       </div>
     </section>
 
@@ -429,7 +442,11 @@
 </main>
 
 <footer>
-  <div class="wrap">Rumah Lam · Metode Lisanun Arabiyun Mubin · Peta Kata adalah pratinjau mandiri yang dibuka dari <code>file://</code>. Sumber: naskah Bab 1 §1.7 dan S001 Jalur A (Tanzil + QAC). Halaman paket/kisah/catatan/demo/kontak sedang disiapkan.</div>
+  <div class="wrap">Rumah Lam · Metode Lisanun Arabiyun Mubin · Sumber: naskah Bab 1 §1.7 dan S001 Jalur A (Tanzil + QAC).
+    <a href="katalog.html">Katalog produk &amp; daftar minat</a> ·
+    <a href="https://www.tiktok.com/@abudzarrmuhammad" target="_blank" rel="noopener noreferrer">TikTok @abudzarrmuhammad</a> ·
+    <a href="index.html#peta-rumah">Peta Rumah Lam</a>.
+  </div>
 </footer>
 
 <dialog id="misi-dialog" aria-labelledby="misi-title">
@@ -835,24 +852,12 @@
   function simpanBinder(){ toast('Tersimpan di binder digital (pratinjau)'); }
   document.getElementById('cta-binder').addEventListener('click', simpanBinder);
   document.getElementById('misi-simpan').addEventListener('click', simpanBinder);
-  document.getElementById('cta-paket').addEventListener('click', function(){
-    var n = NODES[state.node];
-    toast('Tautan paket: ' + n.paket.join(' · ') + ' — halaman paket segera hadir.');
-  });
   document.getElementById('cta-pendamping').addEventListener('click', function(){
     var n = NODES[state.node];
     el.pendampingTeks.textContent = '“' + KUTIPAN + '” — Syekh Lam. Di ' + n.adeganNama + ', pendamping cukup menyiapkan medan: ' + n.relasi + '.';
     el.pendamping.hidden = false;
     aktifTab('kisah', false);
     el.pendamping.scrollIntoView({block:'nearest'});
-  });
-
-  /* ---- Tautan "segera" ---- */
-  document.querySelectorAll('a[aria-disabled="true"]').forEach(function(a){
-    a.addEventListener('click', function(ev){
-      ev.preventDefault();
-      toast('Halaman ' + a.getAttribute('data-segera') + ' segera hadir. Belum ada tautan kosong di sini.');
-    });
   });
 
   /* ---- Zoom & geser peta ringan ---- */
