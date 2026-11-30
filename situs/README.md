@@ -1,6 +1,8 @@
-# situs/ — Rumah Lam (satu website)
+# situs/ — Referensi konten (bukan sumber deploy)
 
-Folder ini berisi website Rumah Lam. CSS dan JavaScript masing-masing ada di dalam filenya sendiri (inline di `index.html`, `peta-kata.html`, dan `katalog.html`); tidak ada CDN, tidak ada dependensi, tidak perlu internet.
+> **Status F1c:** Folder ini **bukan sumber deploy**. Situs live dilayani dari `viewer/` via GitHub Pages (`lam.lokal.or.id`). Konten terbaik dari sini sudah/akan digabung ke `viewer/`. Pertahankan folder ini sebagai referensi desain/konten sampai migrasi selesai.
+
+Folder ini berisi draf website Rumah Lam. CSS dan JavaScript masing-masing ada di dalam filenya sendiri (inline di `index.html`, `peta-kata.html`, dan `katalog.html`); tidak ada CDN, tidak ada dependensi, tidak perlu internet.
 
 ## Cara membuka
 
